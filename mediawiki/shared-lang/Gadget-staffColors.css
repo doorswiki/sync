@@ -81,3 +81,145 @@
 	color: var(--staff-colors-bots) !important;
 	text-shadow: 0 1px 5px rgba(var(--staff-colors-bots),.3) !important;
 }
+
+/* Staff Profile Badges */
+/** Author: Aeywoo (Original by Caburum) **/
+/** Source: Among Us Wiki (https://among-us.fandom.com/wiki/MediaWiki:Badges.css) **/
+/*** This script will only be used on Staff Members in the following groups: wiki-representative, bot, bureaucrat, sysop/administrator, content-moderator, threadmoderator, rollback ***/
+
+/* Bureaucrats */
+.rootpage-User_Aeywoo .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Aeywoo .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Crystalite13 .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-Usr_blog_Crystalite13 .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Efflorescized .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Efflorescized .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Woowzers .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Woowzers .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after {
+	content: url("https://static.wikitide.net/doorswiki/7/7b/Staff_Icon_Bureaucrat.svg");
+	display: inline-block;
+	margin-left: 8px;
+	margin-right: 2px;
+	height: 24px;
+	width: 24px;
+}
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Aeywoo"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Crystalite13"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Efflorescized"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Woowzers"]::after {
+	content: "";
+	background-image: url("https://static.wikitide.net/doorswiki/7/7b/Staff_Icon_Bureaucrat.svg");
+}
+
+/* DOORS Developers (Not Miraheze Staff) */
+.rootpage-User_Redibles .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Redibles .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_LSplashYeet .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_LSplashYeet .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after {
+	content: url("https://static.wikitide.net/doorswiki/d/d8/Staff_Icon_Developer.svg");
+	display: inline-block;
+	margin-left: 8px;
+	margin-right: 2px;
+	height: 24px;
+	width: 24px;
+}
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Redibles"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:LSplashYeet"]::after {
+	content: "";
+	background-image: url("https://static.wikitide.net/doorswiki/d/d8/Staff_Icon_Developer.svg");
+}
+
+/* Administrators */
+.rootpage-User_RealGravity .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_RealGravbity .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Splatched .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Splatched .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after {
+	content: url("https://static.wikitide.net/doorswiki/3/3f/Staff_Icon_Administrator.svg");
+	display: inline-block;
+	margin-left: 8px;
+	margin-right: 2px;
+	height: 24px;
+	width: 24px;
+}
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:RealGravity"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Splatched"]::after {
+	content: "";
+	background-image: url("https://static.wikitide.net/doorswiki/3/3f/Staff_Icon_Administrator.svg");
+}
+
+/* Moderators */
+.rootpage-User_-almondfodder- .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_-almondfodder- .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Ethanplexx .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Ethanplexx .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_JaimeGN .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_JaimeGN .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Wisardknight .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Wisardknight .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after {
+	content: url("https://static.wikitide.net/doorswiki/1/1c/Staff_Icon_Moderator.svg");
+	display: inline-block;
+	margin-left: 8px;
+	margin-right: 2px;
+	height: 24px;
+	width: 24px;
+}
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:-almondfodder-"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Ethanplexx"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:JaimeGN"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Wisardknight"]::after {
+	content: "";
+	background-image: url("https://static.wikitide.net/doorswiki/1/1c/Staff_Icon_Moderator.svg");
+}
+
+/* Rollbackers */
+.rootpage-User_Emmitt .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Emmitt .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_Noobyguy775 .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_Noobyguy775 .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after {
+	content: url("https://static.wikitide.net/doorswiki/5/53/Staff_Icon_Rollbacker.svg");
+	display: inline-block;
+	margin-left: 8px;
+	margin-right: 2px;
+	height: 24px;
+	width: 24px;
+}
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Emmitt"]::after,
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:Noobyguy775"]::after {
+	content: "";
+	background-image: url("https://static.wikitide.net/doorswiki/5/53/Staff_Icon_Rollbacker.svg");
+}
+
+/* DoorsWiki - Bot */
+.rootpage-User_DoorsWiki .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after,
+.rootpage-User_blog_DoorsWiki .profile-masthead .profile-identitybox .profile-header .profile-header-attributes h1::after {
+	content: url("https://static.wikitide.net/doorswiki/3/38/Staff_Icon_Bot.svg");
+	display: inline-block;
+	margin-left: 8px;
+	margin-right: 2px;
+	height: 24px;
+	width: 24px;
+}
+:is([class^="mw-userlink"], .edit-info-user, .lastEdited > a)[href="/wiki/User:DoorsWiki"]::after {
+	content: "";
+	background-image: url("https://static.wikitide.net/doorswiki/3/38/Staff_Icon_Bot.svg");
+}
+
+/*** Custom username badges ***/
+.listusers-result-table-rows td > a::after,
+[class^="mw-userlink"]::after,
+.edit-info-user::after,
+.lastEdited > a::after {
+	display: inline-block;
+	margin-left: 6px;
+	width: 16px;
+	height: 16px;
+	background-size: cover;
+	vertical-align: sub;
+}
+
+.edit-info-user::after {
+	margin-left: 0;
+	width: 12px;
+	height: 12px;
+	transform: translate(0px, -1px);
+}

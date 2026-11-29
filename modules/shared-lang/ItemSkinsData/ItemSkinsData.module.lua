@@ -3296,12 +3296,12 @@ local data = {
 		designer = nil,
 		added = nil,
 		chroma = {
-			stardust = 0,
+			stardust = 20,
 			variants = {
 				{
 					name = 'Evil',
 					color = '#d8787e',
-					description = nil
+					description = 'Beams out Evil Byte\'s face in red.',
 				},
 			}
 		},

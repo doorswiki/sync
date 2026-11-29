@@ -1,7 +1,8 @@
 {
 	"settings": {
 		"section": "visual",
-		"default": true
+		"default": true,
+		"hidden": true
 	},
 	"module": {
 		"pages": [
