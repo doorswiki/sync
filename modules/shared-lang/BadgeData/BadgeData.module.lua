@@ -1176,7 +1176,7 @@ Items = {
 {
 	title = 'Girl Dinner',
 	text = 'This and some Vitamins.',
-	directions = 'Have a full [[Inventory|hotbar]] of [[Items#Food|edibles items]].',
+	directions = 'Have a full [[Inventory|hotbar]] of unqiue [[Items#Food|edibles items]].',
 	tutorial = 'Have a full inventory of six [[Items#Food|food items]] like [[Bread]] or [[Cheese]], or other edible items such as [[Vitamins]] and the [[Starlight Bottle]]. Every item must be unique from one another. As this achievement requires visiting multiple floors, using the [[Leftovers]] to store food in a [[Rift]] is greatly advised.',
 	references = nil,
 	rewards = nil,
@@ -1184,6 +1184,19 @@ Items = {
 	hidden = false,
 	obtainable = true, 
 	id = '501147464076214',
+	oldVersions = {
+		{
+			title = 'Girl Dinner',
+			text = 'This and some Vitamins.',
+			directions = 'Have a full [[Inventory|hotbar]] of [[Items#Food|edibles items]].',
+			tutorial = nil,
+			references = nil,
+			rewards = nil,
+			secret = false,
+			hidden = true,
+			obtainable = true
+		}
+	},
 },
 {
 	title = 'Pizza Time',
@@ -2026,8 +2039,8 @@ Battle = {
 {
 	title = 'Winner Winner',
 	text = 'You\'re a loser who sits and cries!',
-	directions = 'Win 10 rounds of [[BATTLE Mode]].',
-	tutorial = 'Win 10 rounds of [[Battle Mode]] in 1st place, each with at least one other player.',
+	directions = 'Win 10 full-lobby rounds of [[BATTLE Mode]].',
+	tutorial = 'Win 10 rounds of [[Battle Mode]] in 1st place, each with a full lobby (8 players).',
 	references = nil,
 	rewards = {
 		Knob = 100,
@@ -2036,6 +2049,21 @@ Battle = {
 	hidden = false,
 	obtainable = true, 
 	id = nil,
+	oldVersions = {
+		{
+			title = 'Winner Winner',
+			text = 'You\'re a loser who sits and cries!',
+			directions = 'Win 10 rounds of [[BATTLE Mode]].',
+			tutorial = nil,
+			references = nil,
+			rewards = {
+				Knob = 100,
+			},
+			secret = true,
+			hidden = false,
+			obtainable = true
+		}
+	},
 },
 {
 	title = 'In Plain Sight 2',

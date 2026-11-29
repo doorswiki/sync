@@ -592,7 +592,7 @@ return {
 	color = false
 },
 ['Hashtag'] = {
-	icon = 'Hashtag icon.png',
+	icon = 'Hashtag icon.svg',
 	color = false
 },
 ['Hazards'] = {
