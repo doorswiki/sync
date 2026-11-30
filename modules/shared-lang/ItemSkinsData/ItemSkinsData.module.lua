@@ -4312,27 +4312,27 @@ local data = {
 			variants = {
 				{
 					name = 'Gunslinger',
-					color = 'fff790',
+					color = '#fff790',
 					description = 'Crucifixion color is yellow.',
 				},
 				{
 					name = 'Ribbons',
-					color = 'ff95d8',
+					color = '#ff95d8',
 					description = 'Crucifixion color is pink.',
 				},
 				{
 					name = 'Timeless',
-					color = 'fff5e8',
+					color = '#fff5e8',
 					description = 'Crucifixion color is red.',
 				},
 				{
 					name = 'Warrior',
-					color = '7e92ef',
+					color = '#7e92ef',
 					description = 'Crucifixion color is blue.',
 				},
 				{
 					name = 'Witch',
-					color = '8c6a90',
+					color = '#8c6a90',
 					description = 'Crucifixion color is purple.',
 				},
 			}
@@ -4969,27 +4969,27 @@ local data = {
 			variants = {
 				{
 					name = 'Gunslinger',
-					color = 'fff790',
+					color = '#fff790',
 					description = 'Crucifixion color is yellow.',
 				},
 				{
 					name = 'Ribbons',
-					color = 'ff95d8',
+					color = '#ff95d8',
 					description = 'Crucifixion color is pink.',
 				},
 				{
 					name = 'Timeless',
-					color = 'fff5e8',
+					color = '#fff5e8',
 					description = 'Crucifixion color is red.',
 				},
 				{
 					name = 'Warrior',
-					color = '7e92ef',
+					color = '#7e92ef',
 					description = 'Crucifixion color is blue.',
 				},
 				{
 					name = 'Witch',
-					color = '8c6a90',
+					color = '#8c6a90',
 					description = 'Crucifixion color is purple.',
 				},
 			}
@@ -5578,27 +5578,27 @@ local data = {
 			variants = {
 				{
 					name = 'Gunslinger',
-					color = 'fff790',
+					color = '#fff790',
 					description = 'Crucifixion color is yellow.',
 				},
 				{
 					name = 'Ribbons',
-					color = 'ff95d8',
+					color = '#ff95d8',
 					description = 'Crucifixion color is pink.',
 				},
 				{
 					name = 'Timeless',
-					color = 'fff5e8',
+					color = '#fff5e8',
 					description = 'Crucifixion color is red.',
 				},
 				{
 					name = 'Warrior',
-					color = '7e92ef',
+					color = '#7e92ef',
 					description = 'Crucifixion color is blue.',
 				},
 				{
 					name = 'Witch',
-					color = '8c6a90',
+					color = '#8c6a90',
 					description = 'Crucifixion color is purple.',
 				},
 			}
@@ -8481,27 +8481,27 @@ local data = {
 			variants = {
 				{
 					name = 'Gunslinger',
-					color = 'fff790',
+					color = '#fff790',
 					description = 'Crucifixion color is yellow.',
 				},
 				{
 					name = 'Ribbons',
-					color = 'ff95d8',
+					color = '#ff95d8',
 					description = 'Crucifixion color is pink.',
 				},
 				{
 					name = 'Timeless',
-					color = 'fff5e8',
+					color = '#fff5e8',
 					description = 'Crucifixion color is red.',
 				},
 				{
 					name = 'Warrior',
-					color = '7e92ef',
+					color = '#7e92ef',
 					description = 'Crucifixion color is blue.',
 				},
 				{
 					name = 'Witch',
-					color = '8c6a90',
+					color = '#8c6a90',
 					description = 'Crucifixion color is purple.',
 				},
 			}
