@@ -12,4 +12,4 @@
 [[zh:DOORS Wiki]]
 </div><!--
 
--->{{#html:Snowflake fall}}
+-->{{#ifeq: {{CURRENTMONTH}} | 12 | {{#html:Snowflake fall}} |}}
