@@ -266,7 +266,7 @@ end
 -- Renders a single skin entry.
 local function buildSkin(itemName, skinName, skinData)
 	return table.concat({
-		'<div class="skin">',
+		'<div class="skin" id="' .. itemName .. ' ' .. skinName .. '">',
 			'<div class="skin-title">',
 				not skinData.obtainable
 					-- Icon, red text + tooltip for unobtainable skins

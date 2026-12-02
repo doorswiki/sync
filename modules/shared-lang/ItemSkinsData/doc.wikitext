@@ -50,6 +50,9 @@ local data = {
 		-- Any extra description details are accepted
 		-- Especially if item originally misses description in-game
 		description = 'Beams out the number 3. Sound effects are celebration\'y.',
+		
+		-- Color the skin uses on daily deals card
+		color = '#f34253'
 
 		-- Designer name; nil renders as "Unknown"
 		designer = 'Lightning_Splash',
