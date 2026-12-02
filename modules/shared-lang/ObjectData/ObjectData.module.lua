@@ -1476,7 +1476,7 @@ return {
 },
 ['Retro Key'] = {
 	icon = 'Retro Key icon.png',
-	link = 'Key',
+	link = 'Retro Key',
 	plural = 'Retro Keys',
 	color = false
 },
