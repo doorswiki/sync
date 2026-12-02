@@ -482,7 +482,7 @@ Optional file at the repository root (override with `excluded_pages_path`). It l
 - Keys are site `id` values from `wikiwire.toml`. `"*"` applies the entries to every site.
 - A trailing `/*` matches that page and all of its subpages, at any depth.
 - Other entries are exact titles; as on MediaWiki, the first letter is case-insensitive and the rest is case-sensitive.
-- Rules match the final wiki title, so localized `/doc` subpages (such as `/opis` on Polish wikis) are covered too.
+- Rules match the final wiki title, so localized `/doc` subpages (such as `/opis` on Polish wikis and `/Doku` on German wikis) are covered too.
 - Excluded pages are skipped completely: no write, no delete, and no read. A copy that already exists on the wiki is left untouched.
 - An unknown site id or malformed JSON fails the run instead of being silently ignored.
 

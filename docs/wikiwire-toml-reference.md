@@ -122,7 +122,7 @@ shared_groups = ["lang", "public"]
 
 Before syncing, WikiWire queries each target wiki's content language through `action=query&meta=siteinfo&siprop=general` (the `lang` field, which reflects `$wgPageViewLanguage`).
 
-On Polish wikis (`lang = "pl"`), a page title whose final subpage is `/doc` is synced under `/opis` instead. The repository file name stays the same (for example `templates/shared-lang/Icons/doc.wikitext`); only the wiki title is rewritten. Other wikis keep `/doc`.
+On Polish wikis (`lang = "pl"`), a page title whose final subpage is `/doc` is synced under `/opis` instead; on German wikis (`lang = "de"`), it is synced under `/Doku` instead (case sensitive). The repository file name stays the same (for example `templates/shared-lang/Icons/doc.wikitext`); only the wiki title is rewritten. Other wikis keep `/doc`.
 
 No configuration is required. If the language cannot be determined, the title is left unchanged.
 
@@ -143,7 +143,7 @@ An optional `excluded-pages.json` at the repository root lists page titles that 
 - Keys are site ids from `wikiwire.toml`. `"*"` applies the entries to every site.
 - A trailing `/*` matches that page and all of its subpages, at any depth.
 - Other entries are exact titles. As on MediaWiki, the first letter is case-insensitive and the rest is case-sensitive.
-- Rules are matched against the final wiki title, so `/doc` and its localized aliases (such as `/opis`) are covered.
+- Rules are matched against the final wiki title, so `/doc` and its localized aliases (such as `/opis` on Polish wikis and `/Doku` on German wikis) are covered.
 - Excluding a page leaves any copy that already exists on the wiki untouched; it is not deleted.
 - An unknown site id or malformed JSON fails the run instead of being ignored.
 

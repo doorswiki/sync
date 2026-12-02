@@ -175,10 +175,12 @@ function is_zero_sha(sha : string | undefined) : boolean {
     return !sha || /^0+$/.test(sha);
 };
 
-// Polish wikis (content language "pl") reject documentation subpages named
-// `/doc` and use `/opis` instead. The repo keeps the upstream `doc.wikitext`
-// filename; only the wiki title is rewritten for such wikis.
-const DOC_SUBPAGE_BY_LANGUAGE : Record<string, string> = { pl: 'opis' };
+// Some wikis reject documentation subpages named `/doc` and use a localized
+// name instead: Polish wikis (content language "pl") use `/opis`, German wikis
+// (content language "de") use `/Doku` (case sensitive). The repo keeps the
+// upstream `doc.wikitext` filename; only the wiki title is rewritten for such
+// wikis.
+const DOC_SUBPAGE_BY_LANGUAGE : Record<string, string> = { pl: 'opis', de: 'Doku' };
 
 function rewrite_doc_subpage(title : string, language : string | null) : string {
     const alias = language ? DOC_SUBPAGE_BY_LANGUAGE[language] : undefined;
