@@ -32,3 +32,9 @@ id = "pl"
 host = "pl.doorsgame.wiki"
 api = "https://pl.doorsgame.wiki/w/api.php"
 shared_groups = ["lang"]
+
+[[sites]]
+id = "de"
+host = "dedoors.miraheze.org"
+api = "https://dedoors.miraheze.org/w/api.php"
+shared_groups = ["lang"]
