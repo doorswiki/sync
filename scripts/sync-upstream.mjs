@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const WIKIWIRE_UA = 'WikiWire/1.0 (https://github.com/doorswiki/wikiwire; github-actions; doorswiki)';
+const WIKIWIRE_UA = 'WikiWire/1.0 (https://github.com/doorswiki/sync; github-actions; doorswiki)';
 
 // Overridable for local testing against a fake MediaWiki instance.
 const UPSTREAM_API = process.env.UPSTREAM_API || 'https://doorsgame.wiki/w/api.php';

@@ -1,0 +1,63 @@
+name: Sync config main -> sync
+
+# When configuration on `main` changes, copy it down to `sync` and trigger
+# WikiWire. Copy-down only; we never `git merge main`, because `main` no
+# longer contains synced content roots or `scripts/pages.json`.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'wikiwire.toml'
+      - 'excluded-pages.json'
+      - '.wikiwireignore'
+      - 'scripts/sync-upstream.mjs'
+      - 'action.yml'
+      - '.github/workflows/wikiwire.yml'
+      - '.github/workflows/sync-config.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-config-main-to-sync
+  cancel-in-progress: false
+
+jobs:
+  propagate:
+    runs-on: ubuntu-latest
+    name: Copy config from main to sync
+    steps:
+      - name: Checkout sync
+        uses: actions/checkout@v4
+        with:
+          ref: sync
+          fetch-depth: 0
+
+      - name: Copy config from main
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          # copy-down only (no `git merge main`; main has no content roots)
+          for f in wikiwire.toml excluded-pages.json .wikiwireignore scripts/sync-upstream.mjs action.yml; do
+            if git cat-file -e "origin/main:$f" 2>/dev/null; then
+              git checkout origin/main -- "$f"
+            fi
+          done
+          if git cat-file -e "origin/main:.github" 2>/dev/null; then
+            git checkout origin/main -- .github
+          fi
+
+      - name: Commit and push to sync
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No config changes to propagate."
+            exit 0
+          fi
+          git commit -m "chore: sync config from main"
+          # pushing sync triggers wikiwire.yml
+          git push origin sync
