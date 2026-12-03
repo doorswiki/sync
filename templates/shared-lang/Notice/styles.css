@@ -1,0 +1,114 @@
+.doors-mbox {
+	background: oklch(from var(--color-surface-1) l c h / 70%);
+	border-radius: var(--border-radius-medium);
+	border: var(--border-subtle);
+	box-shadow: 0 6px 12px rgba(0,0,0,.3);
+	margin-block: var(--space-md);
+	display: flex;
+	align-items: center;
+	padding: var(--space-sm);
+	position: relative;
+    transition: var(--transition-hover) border-radius;
+}
+
+.doors-mbox.mbox-high {
+	background: oklch(from var(--background-color-destructive-subtle) l c h / 70%);
+    --mbox-bg: var(--background-color-destructive-subtle)
+}
+
+.doors-mbox.mbox-medium {
+	background: var(--mbox-bg-opaque);
+	--mbox-bg-opaque: oklch(from var(--background-color-warning-subtle) calc(l + 0.05) calc(c + 0.03) h / 70%);
+    --mbox-bg: var(--background-color-warning-subtle)
+}
+
+.doors-mbox.mbox-green {
+	background: oklch(from var(--background-color-success-subtle) l c h / 70%);
+    --mbox-bg: var(--background-color-success-subtle);
+}
+
+.doors-mbox.mbox-blue {
+	background: oklch(from var(--background-color-warning-subtle) l c 250 / 70%);
+    --mbox-bg: oklch(from var(--background-color-warning-subtle) l c 250);
+}
+
+.doors-mbox.mbox-purple {
+	background: oklch(from var(--background-color-warning-subtle) l c 340 / 70%);
+    --mbox-bg: oklch(from var(--background-color-warning-subtle) l c 340);
+}
+
+.doors-mbox-additional {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	margin-inline: -1px;
+	box-sizing: border-box;
+	border-radius: 0 0 var(--border-radius-medium) var(--border-radius-medium);
+	background: var(--mbox-bg, var(--color-surface-1));
+	padding: var(--space-sm);
+	opacity: 0;
+	visibility: hidden;
+    transform: translateY(-10px);
+    box-shadow: 0 6px 12px rgba(0,0,0,.3);
+    transition: var(--transition-hover) opacity, var(--transition-hover) transform;
+	z-index: 10;
+}
+
+.doors-mbox.mbox-has-content:hover {
+	border-radius: var(--border-radius-medium) var(--border-radius-medium) 0 0;
+}
+
+.doors-mbox.mbox-has-content:hover .mbox-down img {
+	transform: rotate(0);
+}
+
+.doors-mbox.mbox-has-content:hover .doors-mbox-additional {
+	opacity: 1;
+	visibility: visible;
+    transform: translateY(0);
+	border: var(--border-subtle);
+}
+
+.doors-mbox-icon img {
+	display: block;
+	width: var(--font-size-xx-large);
+	height: auto;
+	margin-right: var(--space-sm);
+}
+
+.doors-mbox .mbox-down {
+	margin-left: auto;
+}
+
+.doors-mbox .mbox-down img {
+	display: block;
+	width: var(--font-size-x-large);
+	height: auto;
+	opacity: var(--opacity-icon-base);
+	transform: rotate3d(1, 0, 0, 180deg);
+	transition: var(--transition-hover) transform;
+}
+
+.doors-compact-mbox {
+    background-color: rgba(106,33,33,0.2); 
+    border: var(--border-subtle); 
+    border-radius: var(--border-radius-medium); 
+    box-shadow: 0 6px 12px rgba(0,0,0,.3);
+   	margin-block: var(--space-md);
+    width: fit-content; 
+    padding: var(--space-xs) var(--space-md); 
+    font-size: var(--font-size-small);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.doors-mbox:has(~ .doors-mbox),
+.doors-compact-mbox:has(~ .doors-compact-mbox) {
+	margin-block-end: var(--space-xs)!important;
+}
+
+.doors-mbox ~ .doors-mbox,
+.doors-compact-mbox ~ .doors-compact-mbox {
+	margin-block-start: var(--space-xs)!important
+}

@@ -127,6 +127,8 @@
   "Template:ItemSkins": "templates/shared-lang/ItemSkins/ItemSkins.wikitext",
   "Template:ItemSkins/doc": "templates/shared-lang/ItemSkins/doc.wikitext",
   "Template:ItemSkins/styles.css": "templates/shared-lang/ItemSkins/styles.css",
+  "Template:Notice": "templates/shared-lang/Notice/Notice.wikitext",
+  "Template:Notice/styles.css": "templates/shared-lang/Notice/styles.css",
   "Template:Obj": "templates/shared-lang/Obj/Obj.wikitext",
   "Template:Timeline styles": "templates/shared-lang/Timeline styles/Timeline styles.wikitext",
   "Template:Timeline styles/styles.css": "templates/shared-lang/Timeline styles/styles.css",

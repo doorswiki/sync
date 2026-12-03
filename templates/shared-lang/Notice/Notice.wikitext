@@ -1,0 +1,10 @@
+{{#switch: {{lc:{{{type|}}}}}
+| #default = <div class="doors-mbox {{{class|}}} {{#if: {{{content|{{{subtitle|}}}}}} | mbox-has-content}}">
+<div class="doors-mbox-icon">[[File:{{{image|{{{icon|Exclamation icon.png}}}}}}|24px|link=|class={{{imageClass|{{{iconClass|}}}}}}]]</div>
+{{#if: {{{title|}}} | <div>{{{title|}}}</div> {{#if: {{{content|{{{subtitle|}}}}}} | [[File:Chevron icon.svg|x20px|link=|class=mbox-down invertinvert]] }}}} 
+
+{{#if: {{{content|{{{subtitle|}}}}}} | <div class="doors-mbox-additional">{{{content|{{{subtitle|}}}}}}</div> }}
+</div>
+| compact = <div class="doors-compact-mbox">{{{content}}}</div>
+}}<templatestyles src="Notice/styles.css"/>
+<noinclude>{{Documentation}}</noinclude>
