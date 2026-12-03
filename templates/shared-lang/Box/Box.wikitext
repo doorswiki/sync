@@ -1,5 +1,0 @@
-{{Notice
-| image = Bulb icon.png
-| imageClass = invertinvert
-| title = {{{1}}}
-}}<noinclude>{{Documentation}}</noinclude>
