@@ -176,7 +176,7 @@ jobs:
       # merge ancestor (so fork edits survive) and to find deleted pages.
       - name: Sync files to production MediaWiki
         if: always() && !cancelled()
-        uses: doorswiki/wikiwire@main
+        uses: doorswiki/sync@main
         with:
           sync_all: override
           base_sha: ${{ steps.sync_base.outputs.sha }}
