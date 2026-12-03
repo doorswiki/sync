@@ -132,7 +132,7 @@
   "Template:Obj": "templates/shared-lang/Obj/Obj.wikitext",
   "Template:Timeline styles": "templates/shared-lang/Timeline styles/Timeline styles.wikitext",
   "Template:Timeline styles/styles.css": "templates/shared-lang/Timeline styles/styles.css",
-  "Template:Username": "templates/shared-lang/Username/Username.wikitext",
+  "Template:Username": "templates/shared-lang/Username/Username.template.wikitext",
   "Template:USERNAME": "templates/shared-lang/USERNAME/USERNAME.wikitext",
   "User talk:DoorsWiki": "user_talk/shared-lang/DoorsWiki/DoorsWiki.wikitext",
   "User:DoorsWiki": "users/shared-lang/DoorsWiki/DoorsWiki.wikitext"
