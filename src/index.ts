@@ -175,6 +175,17 @@ function is_zero_sha(sha : string | undefined) : boolean {
     return !sha || /^0+$/.test(sha);
 };
 
+// Order sync output by repo root: html -> mediawiki -> templates -> modules,
+// then everything else (pages, users, user_talk, ...). Unknown/extra roots
+// keep their original relative order because Array.prototype.sort is stable.
+const SYNC_ROOT_ORDER = ['html', 'mediawiki', 'templates', 'modules'] as const;
+
+function sync_root_rank(file : string) : number {
+    const root = file.split('/')[0];
+    const rank = SYNC_ROOT_ORDER.indexOf(root as typeof SYNC_ROOT_ORDER[number]);
+    return rank === -1 ? SYNC_ROOT_ORDER.length : rank;
+};
+
 // Some wikis reject documentation subpages named `/doc` and use a localized
 // name instead: Polish wikis (content language "pl") use `/opis`, German wikis
 // (content language "de") use `/Doku` (case sensitive). The repo keeps the
@@ -234,7 +245,7 @@ function sync_begin(header : string) : void {
 };
 
 function sync_log(message : string) : void {
-    core.info(sync_grouping ? `â””â”€ ${message}` : `WikiWire: ${message}`);
+    core.info(sync_grouping ? `└─ ${message}` : `WikiWire: ${message}`);
 };
 
 function walk_files(dir : string, workspace : string, out : string[]) : void {
@@ -664,6 +675,11 @@ async function run() : Promise<void> {
         jobs.splice(0, jobs.length, ...kept);
     };
 
+    // Group the sync by repo root: html -> mediawiki -> templates -> modules
+    // -> everything else. Stable sort preserves the existing order within a
+    // group (including the per-site jobs generated for shared files).
+    jobs.sort((a, b) => sync_root_rank(a.file) - sync_root_rank(b.file));
+
     // Upstream page moves are mirrored by the fork as redirect files: a repo
     // file that is just `#REDIRECT [[SomePage]]` means the page was moved upstream.
     // When the fork still holds the pre-move content at the old title, that
@@ -735,7 +751,7 @@ async function run() : Promise<void> {
     const base_octokit = process.env.GITHUB_TOKEN ? github.getOctokit(process.env.GITHUB_TOKEN) : null;
     const base_content_cache = new Map<string, string | null>();
 
-    // Prefer local git history â€” needs no GitHub token nor extra API permissions.
+    // Prefer local git history — needs no GitHub token nor extra API permissions.
     const base_local = (file : string) : string | null => {
         if (!base_ref || is_zero_sha(base_ref)) return null;
 
@@ -746,7 +762,7 @@ async function run() : Promise<void> {
         if (!base_ref || is_zero_sha(base_ref)) { return null };
         if (base_content_cache.has(file)) { return base_content_cache.get(file) ?? null };
 
-        // 1. Local git (no token needed â€” the checkout needs to contain base_ref)
+        // 1. Local git (no token needed — the checkout needs to contain base_ref)
         const local = base_local(file);
         if (local !== null) {
             base_content_cache.set(file, local);
@@ -1020,7 +1036,7 @@ async function run() : Promise<void> {
                 completed += 1;
             } catch (err : unknown) {
                 const msg = err instanceof Error ? err.message : String(err);
-                core.error(`â””â”€ ${msg} on ${job.site_cfg.id}; continuing remaining jobs`);
+                core.error(`└─ ${msg} on ${job.site_cfg.id}; continuing remaining jobs`);
                 if (err instanceof mw_page_error) {
                     page_failures.push({ error: err, site_id: job.site_cfg.id });
                 } else {
