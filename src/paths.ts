@@ -227,13 +227,33 @@ export function map_repo_path(relative_path : string, options: { css_content_mod
     if (parts.length === 0) { return null };
 
     const root = parts[0];
-    if (root !== 'modules' && root !== 'templates' && root !== 'mediawiki' && root !== 'pages' && root !== 'users' && root !== 'user' && root !== 'user_talk' && root !== 'user-talk') { return null };
+    if (root !== 'modules' && root !== 'templates' && root !== 'mediawiki' && root !== 'pages' && root !== 'users' && root !== 'user' && root !== 'user_talk' && root !== 'user-talk' && root !== 'html') { return null };
 
     const path_segment = parts[1];
     const is_shared = parse_shared_path_segment(path_segment) !== null;
 
     if (root === 'mediawiki' && parts.length === 3) {
         return map_mediawiki_flat_file(parts[2], is_shared, css_content_model, ignore_content_model_errors, relative_path);
+    };
+
+    // `Html` namespace pages (content model `html`): repo file `<name>.html`
+    // under `html/<path_segment>/` -> `Html:<name>`. The `Html` namespace has
+    // no subpages and `<name>` must not contain `/`. `.html` files are
+    // produced by `scripts/sync-upstream.mjs` for `Html:*` upstream pages.
+    if (root === 'html') {
+        if (parts.length < 3) {
+            throw new Error( `WikiWire: path too shallow (need html/<path_segment>/<name>.html): ${relative_path}` );
+        };
+        const rest = parts.slice(2).join('/');
+        if (!rest.endsWith('.html')) {
+            if (ignore_content_model_errors) { return null };
+            throw new Error( `WikiWire content model error: unsupported html subfile: ${relative_path} (allowed under html/: .html)` );
+        };
+        const name = rest.slice(0, -'.html'.length);
+        if (name.length === 0 || name.includes('/')) {
+            throw new Error( `WikiWire: invalid Html page name: ${relative_path}` );
+        };
+        return { is_shared, title: `Html:${name}`, content_model: 'html', kind: 'page' };
     };
 
     if (parts.length < 4) {

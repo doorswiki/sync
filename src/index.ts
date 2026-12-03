@@ -100,7 +100,7 @@ export function isValidLuaModule(text : string) : boolean {
 
 import type { Ignore } from 'ignore';
 
-const REPO_ROOTS = ['modules', 'templates', 'mediawiki', 'pages', 'users', 'user_talk'] as const;
+const REPO_ROOTS = ['modules', 'templates', 'mediawiki', 'pages', 'users', 'user_talk', 'html'] as const;
 
 type push_payload = { after ?: string; before ?: string; pusher ?: { name ?: string } };
 
