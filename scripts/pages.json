@@ -96,6 +96,7 @@
   "Module:Object": "modules/shared-lang/Object/Object.module.lua",
   "Module:ObjectData": "modules/shared-lang/ObjectData/ObjectData.module.lua",
   "Module:ObjectData/doc": "modules/shared-lang/ObjectData/doc.wikitext",
+  "Module:TodaysDealsData": "modules/shared-lang/TodaysDealsData/TodaysDealsData.module.lua",
   "Module:Transcluder": "modules/shared-lang/Transcluder/Transcluder.module.lua",
   "Template:Badge/styles.css": "templates/shared-lang/Badge/styles.css",
   "Template:Box": "templates/shared-lang/Box/Box.wikitext",
