@@ -12,6 +12,19 @@ const DRY_RUN = process.env.SYNC_UPSTREAM_DRY_RUN === '1';
 
 const PAGES_FILE = path.join(REPO_ROOT, 'scripts', 'pages.json');
 
+// Namespaces imported in full (every page), in addition to `pages.json`
+// entries. `Html` is the MediaWiki HTML content-model namespace used for
+// site-JS pages on the Official DOORS Wiki (doorsgame.wiki).
+const AUTO_IMPORT_NAMESPACES = ['Html'];
+
+// Repo destination prefix for auto-discovered namespace pages. NOTE: this
+// `html` root is not syncable by WikiWire yet; these files are imported for
+// reference/review and are not re-published to any site.
+const AUTO_IMPORT_ROOT_PREFIX = 'html/shared-lang';
+
+// File extension used for auto-discovered `Html` namespace pages.
+const AUTO_IMPORT_EXTENSION = 'html';
+
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -213,6 +226,44 @@ class MediaWikiClient {
 
     return out;
   }
+
+  // Numeric id of a namespace by name/canonical name (case-insensitive) or id
+  // string. Returns null when the wiki has no such namespace.
+  async namespaceId(namespace) {
+    const data = await this.post({ action: 'query', meta: 'siteinfo', siprop: 'namespaces' });
+    const namespaces = data.query?.namespaces ?? {};
+    const wanted = String(namespace).toLowerCase();
+
+    for (const ns of Object.values(namespaces)) {
+      if (String(ns.id) === String(namespace)) { return ns.id; }
+      if (String(ns.name ?? '').toLowerCase() === wanted) { return ns.id; }
+      if (String(ns.canonical ?? '').toLowerCase() === wanted) { return ns.id; }
+    }
+
+    return null;
+  }
+
+  // Every page title in a namespace, following apcontinue paging.
+  async listNamespacePages(namespace) {
+    const id = await this.namespaceId(namespace);
+    if (id === null) {
+      console.warn(`[WARN] Upstream wiki has no "${namespace}" namespace; skipping auto-import`);
+      return [];
+    }
+
+    const out = [];
+    let apcontinue;
+
+    do {
+      const params = { action: 'query', list: 'allpages', apnamespace: String(id), aplimit: '500' };
+      if (apcontinue !== undefined) { params.apcontinue = apcontinue; }
+      const data = await this.post(params);
+      for (const page of data.query?.allpages ?? []) { out.push(page.title); }
+      apcontinue = data.continue?.apcontinue;
+    } while (apcontinue !== undefined);
+
+    return out;
+  }
 }
 
 function rel(relPath) {
@@ -243,6 +294,23 @@ function saveManifest(manifest) {
   fs.writeFileSync(PAGES_FILE, `${JSON.stringify(sorted, null, 2)}\n`, 'utf8');
 }
 
+function safeFileName(name) {
+  // Strip filesystem-unsafe characters (MediaWiki already disallows most of
+  // these in titles) and Windows trailing dots/spaces; never return empty.
+  const cleaned = name
+    .replace(/[<>:"/\\|?*\x00-\x1F]/g, '_')
+    .replace(/[. ]+$/g, '');
+  return cleaned.length > 0 ? cleaned : '_';
+}
+
+function repoPathForAutoImport(title, namespace) {
+  const prefix = `${namespace}:`;
+  const rest = title.toLowerCase().startsWith(prefix.toLowerCase())
+    ? title.slice(prefix.length)
+    : title;
+  return `${AUTO_IMPORT_ROOT_PREFIX}/${safeFileName(rest)}.${AUTO_IMPORT_EXTENSION}`;
+}
+
 function writeIfDifferent(filePath, content) {
   const existing = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8') : null;
   if (existing !== null && normalizeNewlines(existing) === normalizeNewlines(content)) {
@@ -262,7 +330,6 @@ async function main() {
   const password = process.env.WIKI_PASSWORD || '';
 
   const manifest = loadManifest();
-  const titles = Object.keys(manifest);
 
   console.log(`Connecting to English upstream wiki (${UPSTREAM_API})...`);
   console.log(`User-Agent: ${WIKIWIRE_UA}`);
@@ -270,6 +337,22 @@ async function main() {
 
   const upstreamClient = new MediaWikiClient(UPSTREAM_API, username, password);
   await upstreamClient.login();
+
+  // Auto-import every page in selected namespaces (e.g. all `Html:` pages),
+  // in addition to `pages.json`. Discovered pages are recorded in the
+  // manifest so upstream deletions remove the repo copy on a later run.
+  for (const namespace of AUTO_IMPORT_NAMESPACES) {
+    const discovered = await upstreamClient.listNamespacePages(namespace);
+    let added = 0;
+    for (const title of discovered) {
+      if (Object.hasOwn(manifest, title)) { continue; }
+      manifest[title] = repoPathForAutoImport(title, namespace);
+      added++;
+    }
+    console.log(`Auto-importing ${discovered.length} page(s) from ${namespace} namespace (${added} newly discovered)...`);
+  }
+
+  const titles = Object.keys(manifest);
 
   console.log(`Querying ${titles.length} pages from upstream (batched)...`);
 

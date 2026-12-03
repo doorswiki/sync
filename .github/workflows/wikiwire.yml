@@ -19,6 +19,9 @@ on:
       - 'users/*'
       - 'user_talk/**'
       - 'user_talk/*'
+      # Imported `Html:` pages (not synced out; see scripts/sync-upstream.mjs)
+      - 'html/**'
+      - 'html/*'
       # Code/manifest changes should also run the sync so a pending or failed
       # deploy is retried immediately.
       - 'scripts/**'
@@ -147,7 +150,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A -- modules/ templates/ mediawiki/ pages/ users/ user_talk/ scripts/pages.json
+          git add -A -- modules/ templates/ mediawiki/ pages/ users/ user_talk/ html/ scripts/pages.json
           if git diff --staged --quiet; then
             echo "No upstream changes detected in repository."
             exit 0

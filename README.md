@@ -571,8 +571,8 @@ This repository imports a set of pages from an upstream wiki (doorsgame.wiki), c
 
 ## The import pipeline
 
-* `scripts/pages.json` — the manifest. A JSON object whose keys are upstream page titles (`"MediaWiki:Common.css"`, `"Module:AboutDoors"`, ...) and whose values are repository paths. Every key must map to a path under `modules/`, `templates/`, `mediawiki/`, `pages/`, `users/`, or `user_talk/` so the result is syncable by WikiWire.
-* `scripts/sync-upstream.mjs` — reads the manifest, fetches every listed page from the upstream API (MediaWiki Action API), and updates the repository files to match. It is idempotent: pages whose content has not changed produce no diff and no commit.
+* `scripts/pages.json` - the manifest. A JSON object whose keys are upstream page titles (`"MediaWiki:Common.css"`, `"Module:AboutDoors"`, ...) and whose values are repository paths. Every key must map to a path under `modules/`, `templates/`, `mediawiki/`, `pages/`, `users/`, or `user_talk/` so the result is syncable by WikiWire. Auto-imported `Html:` pages (see below) map to `html/`, which is imported for reference only and not re-published.
+* `scripts/sync-upstream.mjs` - reads the manifest, fetches every listed page from the upstream API (MediaWiki Action API), and updates the repository files to match. It is idempotent: pages whose content has not changed produce no diff and no commit. In addition to manifest entries, it auto-imports **every** page in the `Html` namespace (`Html:*`, content model `html`, e.g. site-JS pages on the Official DOORS Wiki) under `html/shared-lang/`, discovering them via `action=query&list=allpages`; discovered pages are added to `scripts/pages.json`, and upstream additions/deletions are picked up automatically. These `html/` files are imported for reference and are **not** synced back out to any wiki.
 * The workflow `.github/workflows/wikiwire.yml` runs the importer every four hours and then deploys everything committed since the last successful deploy in the same run. A user push that changes synced content also triggers it.
 
 ## What the importer does with each page

@@ -1,0 +1,19 @@
+<includeonly><div class="imagecard">[[File:{{#switch: {{{1|}}}
+| The Hotel = Hotel Image1.png
+| The Mines = TheMinesFeaturedArticles.png
+| Entities = 2MajorEntities2RecurringEntitiesIconic.png
+| Containers = Dresser.png
+| LSPLASH = LSPLASH Icon.png
+| Soundtrack = Doors Soundtrack.jpg
+| Items = Items icon.svg
+| Crucifix = Crucifix icon.png
+| Meld = Meld_growing_inside_of_a_Hotel_room_using_the_admin_panel..png
+| The Basements = The_Basements_location,_bottom_floor.png
+| Lore = Asset_painting_room60_spacetime.png
+| Paintings = TallPaintingBro.png
+| {{{1|}}}.png
+}}|600px|link={{{1|}}}|class=featuredimg|alt=Featured image]]</div>
+<div style="position: absolute; top: 15px; text-align: left">
+<div class="home-card__label">Reader's pick</div>
+<div class="home-card__header">{{{1|}}}</div>
+</div></includeonly><noinclude>{{Documentation}}</noinclude>
