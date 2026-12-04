@@ -88,11 +88,12 @@ jobs:
         run: |
           set -euo pipefail
 
-          override="$BASE_SHA_INPUT"
-          deployed="$(cat .wikiwire-deployed 2>/dev/null || true)"
-          if [ -n "$deployed" ] && ! git rev-parse --verify --quiet "${deployed}^{commit}" >/dev/null 2>&1; then
-            echo "::warning::Ignoring invalid deployed-revision state: $deployed"
-            deployed=""
+          event_base=""
+          if [ "${{ github.event_name }}" = "push" ]; then
+            event_base="${{ github.event.before }}"
+          fi
+          if [ -n "$event_base" ] && ! git rev-parse --verify --quiet "${event_base}^{commit}" >/dev/null 2>&1; then
+            event_base=""
           fi
 
           # Bootstrap fallback when no state exists yet: the parent of the most
@@ -104,41 +105,13 @@ jobs:
             bootstrap="$(git rev-parse --verify --quiet "${last_content}^" || true)"
           fi
 
-          pick_older() {
-            a="$1"; b="$2"
-            if [ -z "$a" ]; then echo "$b"; return; fi
-            if [ -z "$b" ]; then echo "$a"; return; fi
-            if git merge-base --is-ancestor "$a" "$b"; then echo "$a"; return; fi
-            if git merge-base --is-ancestor "$b" "$a"; then echo "$b"; return; fi
-            echo "$b"
-          }
-
-          if [ -n "$override" ]; then
-            echo "sha=$override" >> "$GITHUB_OUTPUT"
-            echo "Using the explicit base range starting at $override."
-          elif [ -n "$deployed" ]; then
-            echo "sha=$deployed" >> "$GITHUB_OUTPUT"
-            echo "Using the last successful deploy ($deployed) as the merge base."
-          else
-            event_base=""
-            if [ "${{ github.event_name }}" = "push" ]; then
-              event_base="${{ github.event.before }}"
-            fi
-            if [ -n "$event_base" ] && ! git rev-parse --verify --quiet "${event_base}^{commit}" >/dev/null 2>&1; then
-              event_base=""
-            fi
-
-            base="$(pick_older "$event_base" "$bootstrap")"
-            if [ -z "$base" ]; then
-              # No usable base: leave it empty so the action does a conservative
-              # two-way sync of every page instead of a no-op merge against HEAD.
-              echo "sha=" >> "$GITHUB_OUTPUT"
-              echo "::warning::No deployed-revision state or history found; syncing every page without a merge base."
-            else
-              echo "sha=$base" >> "$GITHUB_OUTPUT"
-              echo "::warning::No deployed-revision state found; bootstrapping from $base."
-            fi
-          fi
+          node scripts/deployed-state.mjs base \
+            --state .wikiwire-deployed \
+            --config wikiwire.toml \
+            --override "$BASE_SHA_INPUT" \
+            --event-base "$event_base" \
+            --bootstrap "$bootstrap" \
+            --output "$GITHUB_OUTPUT"
 
       - name: Fetch and apply upstream pages
         id: upstream
@@ -178,38 +151,37 @@ jobs:
       # in the commit range. The recorded base is still used as the three-way
       # merge ancestor (so fork edits survive) and to find deleted pages.
       - name: Sync files to production MediaWiki
+        id: deploy
         if: always() && !cancelled()
         uses: doorswiki/sync@main
         with:
+          # The workflow always checks out `sync`; name it explicitly so
+          # scheduled runs (whose event ref is the repository default branch)
+          # are not skipped by the action's per-site `default_branch` guard.
+          ref: sync
           sync_all: override
           base_sha: ${{ steps.sync_base.outputs.sha }}
           delete_removed: true
           username: DoorsWiki@WikiWire
           password: ${{ secrets.WIKI_PASSWORD }}
 
-      # Only save the deployed revision when every page succeeded, so a partial
-      # failure is retried by the next run instead of being skipped. A queued
-      # run for an older commit must not move the pointer backwards.
+      # Advance only the sites that reached an acceptable state. A failed site
+      # keeps its previous revision, so the next run still sees every change it
+      # missed while already-deployed sites remain up to date. Runs even when the
+      # deploy step failed so successful sites are not re-checked from scratch.
       - name: Record deployed revision
         id: record_deploy
-        if: success()
+        if: always() && !cancelled()
+        env:
+          SITE_STATUS: ${{ steps.deploy.outputs.site_status }}
         run: |
           set -euo pipefail
           head="$(git rev-parse HEAD)"
-          current="$(cat .wikiwire-deployed 2>/dev/null || true)"
-          if [ -n "$current" ] && [ "$current" != "$head" ] && git merge-base --is-ancestor "$head" "$current" 2>/dev/null; then
-            echo "::warning::Not advancing the deployed revision: $head is older than $current."
-            echo "save=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          if [ "$current" = "$head" ]; then
-            echo "Deployed revision $head is already recorded."
-            echo "save=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          echo "$head" > .wikiwire-deployed
-          echo "save=true" >> "$GITHUB_OUTPUT"
-          echo "Recorded deployed revision $head."
+          node scripts/deployed-state.mjs record \
+            --state .wikiwire-deployed \
+            --config wikiwire.toml \
+            --head "$head" \
+            --output "$GITHUB_OUTPUT"
 
       - name: Save deployed revision
         if: steps.record_deploy.outputs.save == 'true'

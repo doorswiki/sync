@@ -12,6 +12,7 @@ on:
       - 'excluded-pages.json'
       - '.wikiwireignore'
       - 'scripts/sync-upstream.mjs'
+      - 'scripts/deployed-state.mjs'
       - 'action.yml'
       - '.github/workflows/wikiwire.yml'
       - '.github/workflows/sync-config.yml'
@@ -39,7 +40,7 @@ jobs:
           set -euo pipefail
           git fetch origin main
           # copy-down only (no `git merge main`; main has no content roots)
-          for f in wikiwire.toml excluded-pages.json .wikiwireignore scripts/sync-upstream.mjs action.yml; do
+          for f in wikiwire.toml excluded-pages.json .wikiwireignore scripts/sync-upstream.mjs scripts/deployed-state.mjs action.yml; do
             if git cat-file -e "origin/main:$f" 2>/dev/null; then
               git checkout origin/main -- "$f"
             fi
@@ -59,5 +60,6 @@ jobs:
             exit 0
           fi
           git commit -m "chore: sync config from main"
-          # pushing sync triggers wikiwire.yml
+          # A push made with GITHUB_TOKEN does not trigger another workflow, so
+          # the next WikiWire run (push or 4-hour schedule) picks this up.
           git push origin sync

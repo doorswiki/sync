@@ -122,6 +122,58 @@ type sync_job = {
     base_file ?: string;
 };
 
+type failure_category = 'connectivity' | 'auth' | 'namespace/content-model' | 'edit';
+
+type site_stats = {
+    attempted : number;
+    succeeded : number;
+    failed : number;
+    excluded : number;
+    skipped_ref : number;
+    categories : Record<failure_category, number>;
+};
+
+function new_site_stats() : site_stats {
+    return {
+        attempted: 0,
+        succeeded: 0,
+        failed: 0,
+        excluded: 0,
+        skipped_ref: 0,
+        categories: { connectivity: 0, auth: 0, 'namespace/content-model': 0, edit: 0 },
+    };
+};
+
+// Classify a failed page job so the deployment summary can distinguish a wiki
+// that is down from a permissions/content-model problem or an ordinary edit
+// failure. Keep the buckets broad: the goal is to make the next step obvious.
+function categorize_failure(err : unknown) : failure_category {
+    const message = err instanceof Error ? err.message : String(err);
+    const code = err instanceof mw_page_error ? err.code : '';
+
+    if (/not JSON|HTTP error|fetch failed|ECONN|ETIMEDOUT|ENOTFOUND|EAI_AGAIN|Cloudflare|network/i.test(message)) {
+        return 'connectivity';
+    };
+
+    if (
+        /login failed|missing credentials|session dropped|badtoken|assertuserfailed|notoken|notauthorized|permissiondenied/i.test(message) ||
+        code === 'badtoken' || code === 'notoken' || code === 'assertuserfailed'
+    ) {
+        return 'auth';
+    };
+
+    if (
+        /content model|contentmodel|namespace/i.test(message) ||
+        code === 'badcontentmodel' || code === 'invalid-contentmodel' ||
+        code === 'changecontentmodel-cannot-convert' || code === 'nochangecontentmodel' ||
+        code === 'protectednamespace' || code === 'protectednamespace-interface'
+    ) {
+        return 'namespace/content-model';
+    };
+
+    return 'edit';
+};
+
 const REDIRECT_LINE_RE = /^\s*#\s*redirect\s*\[\[([^\]]+)\]\]\s*$/i;
 
 function parse_redirect_target(text : string | null) : string | null {
@@ -548,6 +600,15 @@ async function run() : Promise<void> {
     const input_base_sha = core.getInput('base_sha').trim();
     const input_head_sha = core.getInput('head_sha').trim();
 
+    // Scheduled/workflow_dispatch runs check out `sync` explicitly, but the
+    // GitHub context ref is the repository's default branch. Let the workflow
+    // name the branch it is deploying so the per-site `default_branch` guard
+    // does not silently skip every job.
+    const input_ref = core.getInput('ref').trim();
+    const target_ref = input_ref.length === 0
+        ? github.context.ref
+        : (input_ref.startsWith('refs/') ? input_ref : `refs/heads/${input_ref}`);
+
     if (!sync_all && !input_base_sha && github.context.eventName !== 'push') { throw new Error( 'WikiWire: No context/commit data provideed. Use `sync_all: "override"` when the event is not a `push` (e.g. workflow_dispatch), or pass `base_sha` explicitly.' ); };
 
     const workspace = process.env.GITHUB_WORKSPACE || process.cwd();
@@ -565,6 +626,99 @@ async function run() : Promise<void> {
 
     const { sites, shared : shared_enabled, common : common_enabled, ignore_content_model_errors, delete_removed : config_delete_removed, infer_page_existence, push_attribution, path_to_site } = load_config(full_config);
     const attribution = push_attribution ? push_attribution_suffix() : '';
+
+    const site_stats_by_id = new Map<string, site_stats>();
+    for (const site_id of sites.keys()) { site_stats_by_id.set(site_id, new_site_stats()); };
+
+    function stats_for(site_id : string) : site_stats {
+        let stats = site_stats_by_id.get(site_id);
+
+        if (!stats) {
+            stats = new_site_stats();
+            site_stats_by_id.set(site_id, stats);
+        };
+
+        return stats;
+    };
+
+    function site_status_for(site_id : string) : string {
+        const stats = stats_for(site_id);
+
+        if (stats.failed > 0) return 'failed';
+        if (stats.skipped_ref > 0 && stats.attempted === 0) return 'skipped-ref';
+        if (input_dry) return 'dry-run';
+        if (stats.attempted > 0) return 'success';
+        if (stats.excluded > 0) return 'excluded';
+
+        return 'skipped';
+    };
+
+    // A per-site summary makes multi-wiki failures obvious: which sites
+    // actually deployed, which were intentionally excluded, and whether a
+    // failure was connectivity, authentication, namespace/content-model, or
+    // an ordinary edit error. The same JSON is exposed as the `site_status`
+    // output so the workflow can advance per-site deployed revisions.
+    async function emit_deployment_summary() : Promise<void> {
+        const rows : string[][] = [];
+        const table : Array<Array<{ data : string; header ?: boolean }>> = [[
+            { data: 'Site', header: true },
+            { data: 'Status', header: true },
+            { data: 'Synced', header: true },
+            { data: 'Failed', header: true },
+            { data: 'Excluded', header: true },
+            { data: 'Failure categories', header: true },
+        ]];
+
+        for (const site_id of sites.keys()) {
+            const stats = stats_for(site_id);
+            const categories = (Object.entries(stats.categories) as Array<[failure_category, number]>)
+                .filter(([, count]) => count > 0)
+                .map(([category, count]) => `${category} (${count})`)
+                .join(', ') || '-';
+
+            const row = [
+                site_id,
+                site_status_for(site_id),
+                String(stats.succeeded),
+                String(stats.failed),
+                String(stats.excluded),
+                categories,
+            ];
+
+            rows.push(row);
+            table.push(row.map((data) => ({ data })));
+        };
+
+        core.info('WikiWire deployment summary:');
+        core.info('site\tstatus\tsynced\tfailed\texcluded\tfailure categories');
+
+        for (const row of rows) { core.info(row.join('\t')); };
+
+        core.summary.addHeading('WikiWire deployment summary', 3).addTable(table);
+
+        // The summary file is a convenience; a runner without a writable
+        // summary path must not fail an otherwise successful deployment.
+        try {
+            await core.summary.write();
+        } catch (err : unknown) {
+            const msg = err instanceof Error ? err.message : String(err);
+            core.warning(`WikiWire: unable to write the job summary: ${msg}`);
+        };
+
+        const output : Record<string, unknown> = {};
+        for (const site_id of sites.keys()) {
+            const stats = stats_for(site_id);
+            output[site_id] = {
+                status: site_status_for(site_id),
+                synced: stats.succeeded,
+                failed: stats.failed,
+                excluded: stats.excluded,
+                categories: stats.categories,
+            };
+        };
+
+        core.setOutput('site_status', JSON.stringify(output));
+    };
     const delete_removed = input_delete_removed || config_delete_removed;
 
     for (const cred_site_id of site_creds_map.keys()) {
@@ -606,10 +760,11 @@ async function run() : Promise<void> {
 
             if (kind === 'edit' && !fs.existsSync(full_file)) { core.info(`WikiWire: skip missing or removed file ${file}`); continue };
 
-            const ref = github.context.ref;
+            const ref = target_ref;
 
             for (const site_cfg of shared_targets.targets) {
                 if (site_cfg.default_branch && ref !== `refs/heads/${site_cfg.default_branch}`) {
+                    stats_for(site_cfg.id).skipped_ref += 1;
                     core.info( `WikiWire: skip ${file} for site ${site_cfg.id} (ref ${ref} is not refs/heads/${site_cfg.default_branch})` );
                     continue;
                 };
@@ -629,8 +784,8 @@ async function run() : Promise<void> {
         const site_cfg = path_to_site.get(path_segment);
         if (!site_cfg) { throw new Error( `WikiWire: unknown path segment "${path_segment}" in ${file} (add [[sites]] whose id or host matches this directory name)` ); };
 
-        const ref = github.context.ref;
-        if (site_cfg.default_branch && ref !== `refs/heads/${site_cfg.default_branch}`) { core.info(`WikiWire: skipping ${file} (ref ${ref} is not refs/heads/${site_cfg.default_branch})`); continue };
+        const ref = target_ref;
+        if (site_cfg.default_branch && ref !== `refs/heads/${site_cfg.default_branch}`) { stats_for(site_cfg.id).skipped_ref += 1; core.info(`WikiWire: skipping ${file} (ref ${ref} is not refs/heads/${site_cfg.default_branch})`); continue };
 
         const full_file = path.join(workspace, file);
         if (kind === 'edit' && !fs.existsSync(full_file)) { core.info(`WikiWire: skipping missing or removed file ${file}`); continue };
@@ -669,6 +824,7 @@ async function run() : Promise<void> {
             if (!is_title_excluded(excluded, job.site_cfg.id, job.mapped.title)) return true;
 
             core.info(`WikiWire: excluded ${job.mapped.title} on ${job.site_cfg.id} (${excluded_pages_path})`);
+            stats_for(job.site_cfg.id).excluded += 1;
             return false;
         });
 
@@ -743,7 +899,7 @@ async function run() : Promise<void> {
         };
     };
 
-    if (jobs.length === 0) { core.info('WikiWire: nothing to sync'); return };
+    if (jobs.length === 0) { core.info('WikiWire: nothing to sync'); await emit_deployment_summary(); return };
 
     // The previous revision of each file is the common ancestor for the merge.
     // Without it we cannot tell a repo-side edit/deletion from a wiki-side edit.
@@ -856,6 +1012,7 @@ async function run() : Promise<void> {
                     core.info(`WikiWire: [dry-run] would restore ${b_job.mapped.title} on ${site_id} by merging ${a_job.mapped.title} into it, then make ${a_job.mapped.title} <= ${a_job.file} a redirect`);
                     skip_move_jobs.add(a_job);
                     skip_move_jobs.add(b_job);
+                    stats_for(site_id).attempted += 1;
                     completed += 1;
                     continue;
                 };
@@ -868,6 +1025,8 @@ async function run() : Promise<void> {
                 // No localized pre-move content to rescue: behave like today's flow.
                 if (!a_remote || parse_redirect_target(a_remote) !== null) {
                     sync_log(`${a_job.mapped.title} on ${site_id} is already a redirect; nothing to restore to ${b_job.mapped.title}`);
+                    stats_for(site_id).attempted += 1;
+                    stats_for(site_id).succeeded += 1;
                     continue;
                 };
 
@@ -887,6 +1046,8 @@ async function run() : Promise<void> {
                 if (open !== close) {
                     sync_log(`skipping page move ${a_job.mapped.title} -> ${b_job.mapped.title} on ${site_id}: merged page has unbalanced <div> tags (${open} opened, ${close} closed)`);
                     core.warning(`WikiWire: skipped page move ${a_job.mapped.title} -> ${b_job.mapped.title} on ${site_id}; resolve manually`);
+                    stats_for(site_id).attempted += 1;
+                    stats_for(site_id).succeeded += 1;
                     continue;
                 };
 
@@ -908,10 +1069,15 @@ async function run() : Promise<void> {
 
                 skip_move_jobs.add(a_job);
                 skip_move_jobs.add(b_job);
+                stats_for(site_id).attempted += 1;
+                stats_for(site_id).succeeded += 1;
                 completed += 1;
             } catch (err : unknown) {
                 const msg = err instanceof Error ? err.message : String(err);
                 core.error(`WikiWire: ${msg} on ${site_id}; page move skipped`);
+                stats_for(site_id).attempted += 1;
+                stats_for(site_id).failed += 1;
+                stats_for(site_id).categories[categorize_failure(err)] += 1;
                 if (err instanceof mw_page_error) {
                     page_failures.push({ error: err, site_id });
                 } else {
@@ -930,6 +1096,7 @@ async function run() : Promise<void> {
     try {
         for (let job_index = 0; job_index < jobs.length; job_index++) {
             const job = jobs[job_index];
+            const stats = stats_for(job.site_cfg.id);
 
             if (skip_move_jobs.has(job)) { continue };
             const dry = input_dry || job.site_cfg.dry_run;
@@ -939,6 +1106,7 @@ async function run() : Promise<void> {
                 if (job.kind === 'delete') {
                     if (dry) {
                         core.info( `WikiWire: [dry-run] would delete ${job.mapped.title} on ${job.site_cfg.id} <= ${job.file}${attribution}` );
+                        stats.attempted += 1;
                         completed += 1;
                         continue;
                     };
@@ -957,11 +1125,14 @@ async function run() : Promise<void> {
                     };
 
                     completed += 1;
+                    stats.attempted += 1;
+                    stats.succeeded += 1;
                     continue;
                 };
 
                 if (dry) {
                     core.info( `WikiWire: [dry-run] would edit ${job.mapped.title} on ${job.site_cfg.id} <= ${job.file}${attribution}` );
+                    stats.attempted += 1;
                     completed += 1;
                     continue;
                 };
@@ -1003,6 +1174,8 @@ async function run() : Promise<void> {
                 // already has the merged text so it only costs one read.
                 if (page_exists_on_wiki && remote_text !== null && text.replace(/\r\n/g, '\n') === remote_text.replace(/\r\n/g, '\n')) {
                     sync_log(`${job.mapped.title} on ${job.site_cfg.id} is already up to date`);
+                    stats.attempted += 1;
+                    stats.succeeded += 1;
                     completed += 1;
                     continue;
                 };
@@ -1015,6 +1188,8 @@ async function run() : Promise<void> {
                     if (open !== close) {
                         sync_log(`skipping ${job.mapped.title} on ${job.site_cfg.id}: unbalanced <div> tags (${open} opened, ${close} closed)`);
                         core.warning(`WikiWire: ${job.file} on ${job.site_cfg.id} has unbalanced <div> tags and was not synced`);
+                        stats.attempted += 1;
+                        stats.succeeded += 1;
                         completed += 1;
                         continue;
                     };
@@ -1023,6 +1198,8 @@ async function run() : Promise<void> {
                 // Skip editing if the module fails Lua syntax validation
                 if (job.mapped.content_model === 'scribunto' && !isValidLuaModule(text)) {
                     sync_log(`skipping ${job.mapped.title} on ${job.site_cfg.id}: Lua module syntax invalid (unbalanced braces or missing return block)`);
+                    stats.attempted += 1;
+                    stats.succeeded += 1;
                     completed += 1;
                     continue;
                 };
@@ -1033,10 +1210,15 @@ async function run() : Promise<void> {
                 if (result.fallback) { sync_log( `existence inference missed for ${job.mapped.title} on ${job.site_cfg.id} (git_status=${job.git_status}); retried successfully` ); };
 
                 sync_log(`updated ${job.mapped.title} on ${job.site_cfg.id}`);
+                stats.attempted += 1;
+                stats.succeeded += 1;
                 completed += 1;
             } catch (err : unknown) {
                 const msg = err instanceof Error ? err.message : String(err);
                 core.error(`└─ ${msg} on ${job.site_cfg.id}; continuing remaining jobs`);
+                stats.attempted += 1;
+                stats.failed += 1;
+                stats.categories[categorize_failure(err)] += 1;
                 if (err instanceof mw_page_error) {
                     page_failures.push({ error: err, site_id: job.site_cfg.id });
                 } else {
@@ -1052,6 +1234,8 @@ async function run() : Promise<void> {
         const msg = err instanceof Error ? err.message : String(err);
         core.error(`WikiWire error: ${msg}`);
     };
+
+    await emit_deployment_summary();
 
     if (page_failures.length > 0) {
         const noun = page_failures.length === 1 ? 'page' : 'pages';
