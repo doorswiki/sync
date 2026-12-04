@@ -49,6 +49,14 @@ inputs:
     description: Head commit for the incremental change list. Defaults to the push event's after SHA, or to the local HEAD when base_sha is set.
     required: false
     default: ""
+  ref:
+    description: Branch ref being deployed, for example `sync` or `refs/heads/sync`. Defaults to the event ref. Set this for scheduled or workflow_dispatch runs that check out a branch other than the repository's default branch.
+    required: false
+    default: ""
+
+outputs:
+  site_status:
+    description: JSON object mapping each site id to its deployment status and failure categories. Used by the workflow to advance per-site deployed revisions.
 
 runs:
   using: node20
