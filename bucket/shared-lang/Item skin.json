@@ -1,0 +1,47 @@
+{
+	"name": {
+		"type": "TEXT"
+	},
+	"image": {
+		"type": "PAGE"
+	},
+	"knobs": {
+		"type": "INTEGER"
+	},
+	"robux": {
+		"type": "INTEGER"
+	},
+	"candy": {
+		"type": "INTEGER"
+	},
+	"achievement": {
+		"type": "TEXT"
+	},
+	"bundle": {
+		"type": "TEXT"
+	},
+	"obtainable": {
+		"type": "BOOLEAN"
+	},
+	"text": {
+		"type": "TEXT"
+	},
+	"description": {
+		"type": "TEXT"
+	},
+	"designer": {
+		"type": "TEXT"
+	},
+	"stardust": {
+		"type": "INTEGER"
+	},
+	"item": {
+		"type": "TEXT"
+	},
+	"variant": {
+		"type": "TEXT"
+	},
+	"color": {
+		"type": "TEXT"
+	}
+}

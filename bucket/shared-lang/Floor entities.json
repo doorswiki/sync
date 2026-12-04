@@ -1,0 +1,6 @@
+{
+	"entity": {
+		"type": "TEXT",
+		"index": true
+	}
+}

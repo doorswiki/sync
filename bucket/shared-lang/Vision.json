@@ -1,0 +1,40 @@
+{
+	"title": {
+		"type": "TEXT",
+		"index": false
+	},
+	"subtitle": {
+		"type": "TEXT",
+		"index": false
+	},
+	"status": {
+		"type": "TEXT",
+		"index": false
+	},
+	"type": {
+		"type": "TEXT",
+		"index": false
+	},
+	"image": {
+		"type": "PAGE"
+	},
+	"wordmark": {
+		"type": "PAGE"
+	},
+	"rooms": {
+		"type": "TEXT",
+		"index": false
+	},
+	"released": {
+		"type": "TEXT",
+		"index": false
+	},
+	"removed": {
+		"type": "TEXT",
+		"index": false
+	},
+	"developers": {
+		"type": "TEXT",
+		"index": false
+	}
+}

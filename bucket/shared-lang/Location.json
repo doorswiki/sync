@@ -1,0 +1,38 @@
+{
+	"title": {
+		"type": "TEXT"
+	},
+	"subtitle": {
+		"type": "TEXT"
+	},
+	"status": {
+		"type": "TEXT"
+	},
+	"image": {
+		"type": "PAGE"
+	},
+	"image2": {
+		"type": "PAGE"
+	},
+	"floors": {
+		"type": "TEXT"
+	},
+	"rooms": {
+		"type": "TEXT"
+	},
+	"containers": {
+		"type": "TEXT"
+	},
+	"entities": {
+		"type": "TEXT"
+	},
+	"hazards": {
+		"type": "TEXT"
+	},
+	"released": {
+		"type": "TEXT"
+	},
+	"removed": {
+		"type": "TEXT"
+	}
+}

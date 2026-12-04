@@ -1,0 +1,36 @@
+{
+	"title": {
+		"type": "TEXT",
+		"index": false
+	},
+	"image": {
+		"type": "PAGE"
+	},
+	"image2": {
+		"type": "PAGE"
+	},
+	"type": {
+		"type": "TEXT",
+		"index": false
+	},
+	"appears": {
+		"type": "TEXT",
+		"index": false
+	},
+	"damage": {
+		"type": "TEXT",
+		"index": false
+	},
+	"attack": {
+		"type": "TEXT",
+		"index": false
+	},
+	"released": {
+		"type": "TEXT",
+		"index": false
+	},
+	"removed": {
+		"type": "TEXT",
+		"index": false
+	}
+}

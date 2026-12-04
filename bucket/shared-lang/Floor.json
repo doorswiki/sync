@@ -1,0 +1,32 @@
+{
+	"title": {
+		"type": "TEXT"
+	},
+	"wordmark": {
+		"type": "PAGE"
+	},
+	"subtitle": {
+		"type": "TEXT"
+	},
+	"status": {
+		"type": "TEXT"
+	},
+	"image": {
+		"type": "PAGE"
+	},
+	"image2": {
+		"type": "PAGE"
+	},
+	"rooms": {
+		"type": "TEXT"
+	},
+	"released": {
+		"type": "TEXT"
+	},
+	"removed": {
+		"type": "TEXT"
+	},
+	"developers": {
+		"type": "TEXT"
+	}
+}
