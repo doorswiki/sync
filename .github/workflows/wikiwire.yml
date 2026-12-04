@@ -19,9 +19,12 @@ on:
       - 'users/*'
       - 'user_talk/**'
       - 'user_talk/*'
-      # Imported `Html:` pages (not synced out; see scripts/sync-upstream.mjs)
+      # Imported `Html:` pages (synced as content model `html`)
       - 'html/**'
       - 'html/*'
+      # Imported `Bucket:` pages (synced as content model `json`)
+      - 'bucket/**'
+      - 'bucket/*'
       # Code/manifest changes should also run the sync so a pending or failed
       # deploy is retried immediately.
       - 'scripts/**'
