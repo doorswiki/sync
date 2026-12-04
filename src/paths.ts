@@ -227,7 +227,7 @@ export function map_repo_path(relative_path : string, options: { css_content_mod
     if (parts.length === 0) { return null };
 
     const root = parts[0];
-    if (root !== 'modules' && root !== 'templates' && root !== 'mediawiki' && root !== 'pages' && root !== 'users' && root !== 'user' && root !== 'user_talk' && root !== 'user-talk' && root !== 'html') { return null };
+    if (root !== 'modules' && root !== 'templates' && root !== 'mediawiki' && root !== 'pages' && root !== 'users' && root !== 'user' && root !== 'user_talk' && root !== 'user-talk' && root !== 'html' && root !== 'bucket') { return null };
 
     const path_segment = parts[1];
     const is_shared = parse_shared_path_segment(path_segment) !== null;
@@ -254,6 +254,27 @@ export function map_repo_path(relative_path : string, options: { css_content_mod
             throw new Error( `WikiWire: invalid Html page name: ${relative_path}` );
         };
         return { is_shared, title: `Html:${name}`, content_model: 'html', kind: 'page' };
+    };
+
+    // `Bucket` namespace pages (content model `json`): repo file `<name>.json`
+    // under `bucket/<path_segment>/` -> `Bucket:<name>`. Like `Html`, the
+    // `Bucket` namespace has no subpages and `<name>` must not contain `/`.
+    // `.json` files are produced by `scripts/sync-upstream.mjs` for
+    // `Bucket:*` upstream pages.
+    if (root === 'bucket') {
+        if (parts.length < 3) {
+            throw new Error( `WikiWire: path too shallow (need bucket/<path_segment>/<name>.json): ${relative_path}` );
+        };
+        const rest = parts.slice(2).join('/');
+        if (!rest.endsWith('.json')) {
+            if (ignore_content_model_errors) { return null };
+            throw new Error( `WikiWire content model error: unsupported bucket subfile: ${relative_path} (allowed under bucket/: .json)` );
+        };
+        const name = rest.slice(0, -'.json'.length);
+        if (name.length === 0 || name.includes('/')) {
+            throw new Error( `WikiWire: invalid Bucket page name: ${relative_path}` );
+        };
+        return { is_shared, title: `Bucket:${name}`, content_model: 'json', kind: 'page' };
     };
 
     if (parts.length < 4) {

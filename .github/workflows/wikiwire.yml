@@ -95,7 +95,7 @@ jobs:
           # Bootstrap fallback when no state exists yet: the parent of the most
           # recent commit that changed synced content. Together with the push
           # base this covers the changes a first full sync should deploy.
-          last_content="$(git log -1 --no-merges --format=%H -- modules templates mediawiki pages users user_talk 2>/dev/null || true)"
+          last_content="$(git log -1 --no-merges --format=%H -- modules templates mediawiki pages users user_talk html bucket 2>/dev/null || true)"
           bootstrap=""
           if [ -n "$last_content" ]; then
             bootstrap="$(git rev-parse --verify --quiet "${last_content}^" || true)"
@@ -153,7 +153,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A -- modules/ templates/ mediawiki/ pages/ users/ user_talk/ html/ scripts/pages.json
+          git add -A -- modules/ templates/ mediawiki/ pages/ users/ user_talk/ html/ bucket/ scripts/pages.json
           if git diff --staged --quiet; then
             echo "No upstream changes detected in repository."
             exit 0

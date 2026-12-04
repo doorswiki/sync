@@ -13,17 +13,15 @@ const DRY_RUN = process.env.SYNC_UPSTREAM_DRY_RUN === '1';
 const PAGES_FILE = path.join(REPO_ROOT, 'scripts', 'pages.json');
 
 // Namespaces imported in full (every page), in addition to `pages.json`
-// entries. `Html` is the MediaWiki HTML content-model namespace used for
-// site-JS pages on the Official DOORS Wiki (doorsgame.wiki).
-const AUTO_IMPORT_NAMESPACES = ['Html'];
-
-// Repo destination prefix for auto-discovered namespace pages. NOTE: this
-// `html` root is not syncable by WikiWire yet; these files are imported for
-// reference/review and are not re-published to any site.
-const AUTO_IMPORT_ROOT_PREFIX = 'html/shared-lang';
-
-// File extension used for auto-discovered `Html` namespace pages.
-const AUTO_IMPORT_EXTENSION = 'html';
+// entries. Each entry maps a namespace to the repo root that WikiWire reads
+// it back from and the file extension for its content model:
+//   - `Html`   is the HTML content-model namespace used for site-JS pages.
+//   - `Bucket` is the JSON content-model namespace used for structured data.
+// Both live on the Official DOORS Wiki (doorsgame.wiki).
+const AUTO_IMPORT_NAMESPACES = [
+  { namespace: 'Html', root: 'html/shared-lang', extension: 'html' },
+  { namespace: 'Bucket', root: 'bucket/shared-lang', extension: 'json' },
+];
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -303,12 +301,12 @@ function safeFileName(name) {
   return cleaned.length > 0 ? cleaned : '_';
 }
 
-function repoPathForAutoImport(title, namespace) {
+function repoPathForAutoImport(title, namespace, rootPrefix, extension) {
   const prefix = `${namespace}:`;
   const rest = title.toLowerCase().startsWith(prefix.toLowerCase())
     ? title.slice(prefix.length)
     : title;
-  return `${AUTO_IMPORT_ROOT_PREFIX}/${safeFileName(rest)}.${AUTO_IMPORT_EXTENSION}`;
+  return `${rootPrefix}/${safeFileName(rest)}.${extension}`;
 }
 
 function writeIfDifferent(filePath, content) {
@@ -341,12 +339,12 @@ async function main() {
   // Auto-import every page in selected namespaces (e.g. all `Html:` pages),
   // in addition to `pages.json`. Discovered pages are recorded in the
   // manifest so upstream deletions remove the repo copy on a later run.
-  for (const namespace of AUTO_IMPORT_NAMESPACES) {
+  for (const { namespace, root, extension } of AUTO_IMPORT_NAMESPACES) {
     const discovered = await upstreamClient.listNamespacePages(namespace);
     let added = 0;
     for (const title of discovered) {
       if (Object.hasOwn(manifest, title)) { continue; }
-      manifest[title] = repoPathForAutoImport(title, namespace);
+      manifest[title] = repoPathForAutoImport(title, namespace, root, extension);
       added++;
     }
     console.log(`Auto-importing ${discovered.length} page(s) from ${namespace} namespace (${added} newly discovered)...`);

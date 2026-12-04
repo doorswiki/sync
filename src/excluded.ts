@@ -25,6 +25,13 @@ function matches_pattern(title : string, pattern : string) : boolean {
         return normalized_title.startsWith(`${prefix}/`);
     };
 
+    // A plain trailing "*" is a namespace-style prefix wildcard:
+    // "Bucket:*" matches every page in the Bucket namespace.
+    if (pattern.endsWith('*')) {
+        const prefix = normalize_title(pattern.slice(0, -1));
+        return normalized_title.startsWith(prefix);
+    };
+
     return normalized_title === normalize_title(pattern);
 };
 
