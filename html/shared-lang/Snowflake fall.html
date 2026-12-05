@@ -1,151 +1,52 @@
-<div class="snowflake-container" style="color: rgb(255, 255, 255);"><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div><div class="snowflake-wrapper"><div class="snowflake">❅</div></div></div>
+<!-- thank you https://tds.wiki for the css code!
+
+Content is available under Creative Commons Attribution-ShareAlike 4.0 unless otherwise noted. -- tds.wiki
+-->
+<div class="snowflake-container-1"></div>
+<div class="snowflake-container-2"></div>
 <style>
-	.snowflake-wrapper,
-	.snowflake-wrapper .snowflake {
-	    /* animation-iteration-count: infinite; */
-	    animation-play-state: running
+.snowflake-container-1::after,
+.snowflake-container-2::after {
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: -3;
+	color: transparent;
+	opacity: 0.5;
+	text-shadow: var(--SnowShadow);
+	will-change: transform;
+	animation: fall linear infinite, sway ease-in-out infinite alternate;
+
+	--SnowShadow: 5vw 10vh 2px oklch(1 0 0), 5vw -90vh 2px oklch(1 0 0), 15vw 25vh 0 oklch(1 0 0), 15vw -75vh 0 oklch(1 0 0), 25vw 5vh 2px oklch(1 0 0), 25vw -95vh 2px oklch(1 0 0), 32vw 35vh 0 oklch(1 0 0), 32vw -65vh 0 oklch(1 0 0), 40vw 15vh 2px oklch(1 0 0), 40vw -85vh 2px oklch(1 0 0), 48vw 40vh 0 oklch(1 0 0), 48vw -60vh 0 oklch(1 0 0), 55vw 10vh 2px oklch(1 0 0), 55vw -90vh 2px oklch(1 0 0), 65vw 30vh 0 oklch(1 0 0), 65vw -70vh 0 oklch(1 0 0), 72vw 5vh 2px oklch(1 0 0), 72vw -95vh 2px oklch(1 0 0), 80vw 25vh 0 oklch(1 0 0), 80vw -75vh 0 oklch(1 0 0), 88vw 15vh 2px oklch(1 0 0), 88vw -85vh 2px oklch(1 0 0), 95vw 40vh 0 oklch(1 0 0), 95vw -60vh 0 oklch(1 0 0), 10vw 60vh 2px oklch(1 0 0), 10vw -40vh 2px oklch(1 0 0), 60vw 70vh 1px oklch(1 0 0), 60vw -30vh 1px oklch(1 0 0), 90vw 85vh 2px oklch(1 0 0), 90vw -15vh 2px oklch(1 0 0);
+}
+
+.snowflake-container-1::after {
+	content: "❄️";
+	animation-duration: 20s, 4s;
+}
+
+.snowflake-container-2::after {
+	content: "❄️";
+	animation-duration: 30s, 8s;
+}
+
+@keyframes fall {
+	0% {
+		transform: translateY(0);
 	}
-	
-	
-	@keyframes godown {
-	    0% {
-	        transform: translateY(0)
-	    }
-	
-	    to {
-	        transform: translateY(110vh)
-	    }
+
+	100% {
+		transform: translateY(100vh);
 	}
-	
-	@keyframes swayleft {
-	    0%,
-	    to {
-	        transform: translateX(0)
-	    }
-	
-	    50% {
-	        transform: translateX(80px)
-	    }
+}
+
+@keyframes sway {
+	0% {
+		margin-left: -15px;
 	}
-	
-	.snowflake-wrapper {
-	    position: fixed;
-	    top: -10%;
-	    z-index: 9999;
-	    -webkit-user-select: none;
-	    user-select: none;
-	    cursor: default;
-	    animation-name: swayleft;
-	    animation-iteration-count: infinite;
-	    animation-duration: 3s;
-	    animation-timing-function: ease-in-out;
+
+	100% {
+		margin-left: 15px;
 	}
-	
-	.snowflake-wrapper {
-	    color: inherit;
-	    font-size: 1em;
-	    text-shadow: 0 0 5px #000;
-	}
-	
-	.snowflake-wrapper .snowflake {
-	    animation-duration: 10s;
-	    animation-name: godown;
-	    animation-timing-function: linear
-	}
-	
-	.snowflake-wrapper:nth-of-type(0) {
-	    left: 1%;
-	    animation-delay: 0s
-	}
-	
-	.snowflake-wrapper:nth-of-type(0) .snowflake {
-	    animation-delay: 0s
-	}
-	
-	.snowflake-wrapper:first-of-type {
-	    left: 10%;
-	    animation-delay: 1s
-	}
-	
-	.snowflake-wrapper:first-of-type .snowflake,
-	.snowflake-wrapper:nth-of-type(8) .snowflake {
-	    animation-delay: 1s
-	}
-	
-	.snowflake-wrapper:nth-of-type(2) {
-	    left: 20%;
-	    animation-delay: .5s
-	}
-	
-	.snowflake-wrapper:nth-of-type(2) .snowflake,
-	.snowflake-wrapper:nth-of-type(6) .snowflake {
-	    animation-delay: 6s
-	}
-	
-	.snowflake-wrapper:nth-of-type(3) {
-	    left: 30%;
-	    animation-delay: 2s
-	}
-	
-	.snowflake-wrapper:nth-of-type(11) .snowflake,
-	.snowflake-wrapper:nth-of-type(3) .snowflake {
-	    animation-delay: 4s
-	}
-	
-	.snowflake-wrapper:nth-of-type(4) {
-	    left: 40%;
-	    animation-delay: 2s
-	}
-	
-	.snowflake-wrapper:nth-of-type(10) .snowflake,
-	.snowflake-wrapper:nth-of-type(4) .snowflake {
-	    animation-delay: 2s
-	}
-	
-	.snowflake-wrapper:nth-of-type(5) {
-	    left: 50%;
-	    animation-delay: 3s
-	}
-	
-	.snowflake-wrapper:nth-of-type(5) .snowflake {
-	    animation-delay: 8s
-	}
-	
-	.snowflake-wrapper:nth-of-type(6) {
-	    left: 60%;
-	    animation-delay: 2s
-	}
-	
-	.snowflake-wrapper:nth-of-type(7) {
-	    left: 70%;
-	    animation-delay: 1s
-	}
-	
-	.snowflake-wrapper:nth-of-type(7) .snowflake {
-	    animation-delay: 2.5s
-	}
-	
-	.snowflake-wrapper:nth-of-type(8) {
-	    left: 80%;
-	    animation-delay: 0s
-	}
-	
-	.snowflake-wrapper:nth-of-type(9) {
-	    left: 90%;
-	    animation-delay: 1.5s
-	}
-	
-	.snowflake-wrapper:nth-of-type(9) .snowflake {
-	    animation-delay: 3s
-	}
-	
-	.snowflake-wrapper:nth-of-type(10) {
-	    left: 25%;
-	    animation-delay: 0s
-	}
-	
-	.snowflake-wrapper:nth-of-type(11) {
-	    left: 65%;
-	    animation-delay: 2.5s
-	}
+}
 </style>
