@@ -79,5 +79,11 @@
 | url   = https://zh.doorsgame.wiki
 | icon  = DOORS_Wiki_ZH_site_logo.png
 | class = t-button--icon-light-invert}}<!--
+
+-->{{#invoke:ButtonLua|main
+| label = Portuguese DOORS Wiki
+| url   = https://pt-br.doorsgame.wiki
+| icon  = DOORS_Wiki_PTBR_site_logo.png
+| class = t-button--icon-light-invert}}<!--
 --></div>
 </div></div><noinclude><templatestyles src="DOORS Wiki/styles.css"/>

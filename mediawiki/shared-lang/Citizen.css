@@ -17,7 +17,7 @@
     --doorswiki-surface-3: light-dark(rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0.7));
 	--doorswiki-surface-4: light-dark(rgba(231, 219, 200, 0.3), rgba(47, 27, 21, 0.5));
 
-    --doorswiki-container-color-original: light-dark(rgba(246, 238, 225, 0.9), rgba(46, 27, 21, 0.8));
+    --doorswiki-container-color-original: light-dark(rgba(246,238,225,0.9), rgba(21, 12, 9, 0.8));
     --bg: light-dark(var(--temp-light-bg, var(--light-bg)), var(--temp-dark-bg, var(--dark-bg)));
 
     --color-surface-1: var(--doorswiki-surface-1);
@@ -942,7 +942,7 @@ details[open]::details-content {
 		width: 24px;
 		height: 24px;
 		background: var(--color-base);
-		mask-image: url(https://static.wikitide.net/doorswiki/3/31/References_icon.svg);
+		mask-image: url(https://static.wikitide.net/doorswiki/c/c4/Globe_-_Google_Material_Symbols.svg);
 		mask-size: contain;
 	}
 }

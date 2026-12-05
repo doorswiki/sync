@@ -79,7 +79,6 @@ html.skin-theme-clientpref-day .doorswiki-spotlight__slide:visited {
 	transform: translate(-50%, -50%) !important;
     object-fit: cover;
     opacity: 0;
-    transition: .25s opacity;
 }
 
 .doorswiki-spotlight__slide video.is-loaded {
@@ -89,6 +88,12 @@ html.skin-theme-clientpref-day .doorswiki-spotlight__slide:visited {
 .doorswiki-spotlight__slide-media img,
 .doorswiki-spotlight__slide video {
 	mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5), black, rgba(0, 0, 0, 0.5) 100%);
+	opacity: 0;
+	transition: .25s opacity;
+}
+
+.doorswiki-spotlight__slide.doorswiki-spotlight__slide--active .doorswiki-spotlight__slide-media img {
+	opacity: 1;
 }
 
 .doorswiki-spotlight__slide .embedvideo-localEmbedStyle {
@@ -249,8 +254,8 @@ html.skin-theme-clientpref-day .doorswiki-spotlight__slide:visited {
 	left: 0;
 	right: 0;
 	top: 50%;
-	height: 3px;
-	margin-top: -1.5px;
+	height: 5px;
+	margin-top: -3px;
 	border-radius: 999px;
 	background: oklch(from var(--color-base) l c h / 0.3);
 	transition: background 0.2s ease;
@@ -269,8 +274,8 @@ html.skin-theme-clientpref-day .doorswiki-spotlight__slide:visited {
 	position: absolute;
 	left: 0;
 	top: 50%;
-	height: 3px;
-	margin-top: -1.5px;
+	height: 5px;
+	margin-top: -3px;
 	width: 0%;
 	background: var(--accent-color-base);
 	border-radius: 999px;
@@ -303,7 +308,7 @@ html.skin-theme-clientpref-day .doorswiki-spotlight__slide:visited {
 
 	.doorswiki-spotlight__bars {
 		width: 40vw;
-		height: 3px;
+		height: 5px;
 		margin-top: 0;
 		margin-bottom: 0;
 	}

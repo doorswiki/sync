@@ -1,7 +1,6 @@
 <!-- Only make changes to this template if you know what you're doing! Also, for the sake of common sense (although this isn't an official rule, and you won't be punished for it) please don't add lore-based fun facts! -->
 <!-- Please leave the renders and images as is, this is a chance for other renders to have a shine, additionally, if every fact used the official render, it would get stale and boring fast. -->
 <!-- If you are going to upload a new version of an image in the Fun Facts list, please make sure your version fits the old versions dimensions, thanks. -->
-<!-- Amount of Facts Listed: 277 (when adding a fact, make sure to update this counter)-->
 <div class="home-container doors-funfacts" style="flex: 3; position: relative;">
 <div class="home-card__label">Fun Facts</div>
 <div style="text-align:center;">
