@@ -43,7 +43,7 @@ MISC: Miscellaneous CSS
  */
 @font-face {
   font-family: 'doorsfont';
-  src: url('https://cdn.jsdelivr.net/gh/DOORS-Chinese-Wiki/ZhongWeiYuanFang@f5abad60c296361608fd986c5cc93916998c0310/fonts/ZhongWeiYuanFangCJK-Regular.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/doorswiki/ZhongWeiYuanFang@main/fonts/ZhongWeiYuanFangCJK-Regular.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;

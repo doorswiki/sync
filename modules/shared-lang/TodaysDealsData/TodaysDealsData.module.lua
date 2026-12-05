@@ -3,6 +3,51 @@ return {
 	{
 		year  = 2026,
 		month = 12,
+		day   = 5,
+		skins = {
+			{ item = 'Gween Soda', skin = 'Bloxy Cola' },
+			{ item = 'Straplight', skin = 'Basic Magenta' },
+			{ item = 'Shakelight', skin = 'Translucent' },
+			{ item = 'Shakelight', skin = 'Basic Orange' },
+			{ item = 'Flashlight', skin = 'Lucky' },
+			{ item = 'Vitamins', skin = 'Basic Pink' },
+			{ item = 'Bulklight', skin = 'Basic Black' },
+			{ item = 'Crucifix', skin = 'Translucent' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
+		day   = 4,
+		skins = {
+			{ item = 'Moonlight Float', skin = 'Lucky' },
+			{ item = 'Bandage Pack', skin = 'Egg Carton' },
+			{ item = 'Journal', skin = 'Basic Green' },
+			{ item = 'Flashlight', skin = 'Basic Orange' },
+			{ item = 'Flashlight', skin = 'Drakobloxxer' },
+			{ item = 'Lighter', skin = 'Basic Red' },
+			{ item = 'Boxing Gloves', skin = 'Basic Orange' },
+			{ item = 'Boxing Gloves', skin = 'Basic Jade' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
+		day   = 3,
+		skins = {
+			{ item = 'Flashlight', skin = 'Lightbulb' },
+			{ item = 'Straplight', skin = 'Basic Green' },
+			{ item = 'Straplight', skin = 'Basic Blue' },
+			{ item = 'Bulklight', skin = 'Basic White' },
+			{ item = 'Glowstick', skin = 'Voxel' },
+			{ item = 'Vitamins', skin = 'Basic Blue' },
+			{ item = 'Bulklight', skin = 'Basic Blue' },
+			{ item = 'Lighter', skin = 'Basic Yellow' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
 		day   = 2,
 		skins = {
 			{ item = 'Crucifix', skin = 'Activated' },
