@@ -12,7 +12,6 @@ mw.hook("wikipage.content").add(contents => {
 	}
 });
 
-const wikidbname = "doorswiki";
 mw.loader.load('https://dev.miraheze.org/w/index.php?title=User:Splatched/ShowYourV2Avatar.js&action=raw&ctype=text/javascript');
 
 $('p').each(function() {
