@@ -3,6 +3,36 @@ return {
 	{
 		year  = 2026,
 		month = 12,
+		day   = 7,
+		skins = {
+			{ item = 'Glowstick', skin = 'Vampire Teeth' },
+			{ item = 'Bandage Pack', skin = 'Crayons' },
+			{ item = 'Straplight', skin = 'Translucent' },
+			{ item = 'Skeleton Key', skin = 'Holy' },
+			{ item = 'Skeleton Key', skin = 'Vampire' },
+			{ item = 'Lockpick', skin = 'Basic Jade' },
+			{ item = 'Shakelight', skin = 'Basic White' },
+			{ item = 'Lockpick', skin = 'Basic Purple' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
+		day   = 6,
+		skins = {
+			{ item = 'Boxing Gloves', skin = 'Oven Mitts' },
+			{ item = 'Straplight', skin = 'Basic Red' },
+			{ item = 'Vitamins', skin = 'Basic Black' },
+			{ item = 'Bandage Pack', skin = 'Crayons' },
+			{ item = 'Crucifix', skin = 'Ban Hammer' },
+			{ item = 'Boxing Gloves', skin = 'Basic Magenta' },
+			{ item = 'Shears', skin = 'Basic Magenta' },
+			{ item = 'Shakelight', skin = 'Basic Red' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
 		day   = 5,
 		skins = {
 			{ item = 'Gween Soda', skin = 'Bloxy Cola' },
