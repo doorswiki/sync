@@ -80,6 +80,10 @@ return {
 	icon = 'Super Hard Mode icon.svg',
 	color = false
 },
+['Streak'] = {
+	icon = 'Streak icon.png',
+	color = false
+},
 ['The Archives'] = {
 	icon = 'The Archives icon.png',
 	color = false
