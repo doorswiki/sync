@@ -56,7 +56,6 @@ Upon the release of [[The Mines]], there used to be a now unused track that play
 [[File:Beta Garden Room5.png|frameless|center|325px|class=notpageimage|link=]] 
 [[The Garden]] was a scrapped 2022 prototype for [[The Outdoors]] that became accessible for under six seconds during [[The Great Outdoors Update]]. Because the developers updated the lobby before the main game, only two quick players were accidentally transported there seen [https://youtu.be/22d96j6SzVI?si=ua6H2V2%20tKcgEdI here] and [https://youtu.be/bLCeBGqeBwo?si=nSWm9CnluWE2lRsy here].<br/>
 
-
 According to [[RediblesQW|Redibles]] [https://youtube.com/watch?v=XYk%20qHtnGOk&lc=UgwzLcd8oQgGcb2mMm94AaABAg in a comment], The Garden featured around 100 rooms, including a scrapped Lever Gate room, but lacked items or events, serving mainly as a shortcut to skip [[The Electrical Room]]. While classic [[entities]] like [[Hide]] and [[Glitch]] appeared, prototypes for [[The Groundskeeper]] and [[Mandrake]] were never added to the spawn list. The developers ultimately delayed the floor to release [[The Mines]] sooner, with Redibles noting the final version of [[The Outdoors]] turned out vastly superior.
 | 16=
 [[File:Hijack2.png|frameless|center|190px|class=notpageimage|link=]] 
@@ -83,7 +82,6 @@ The range of [[Dupe|Dupe’s]] doors found in [[The Greenhouse]] are WAY too big
 [[File:Eyesrender2.png|frameless|center|280px|class=notpageimage|link=]] 
 [[Eyes]] has been known to be able to spawn in certain rooms that none of the other entities can. Such rooms can include [[The Outdoors|The Outdoors’ entrances]] in [[The Greenhouse]] and previously [[The Meeting Room]].<br/> 
 
-
 However, that is not to say that [[entities]] are physically limited from said rooms as [[Rush]] and [[Ambush]] can pass through if they happen to be activated in the succeeding area.
 | 24=
 [[File:VoidRenderReal.png|frameless|center|265px|class=notpageimage|link=]] 
@@ -100,7 +98,6 @@ A bug existed in the game upon the addition of [[Ranked Mode]] where holding a [
 | 28=
 [[File:RushTowerNew2.png|frameless|center|340px|class=notpageimage|link=]] 
 Although [[Rush]] seems guaranteed to spawn in a run, it has a '''one in quintillion''' chance of not spawning at all without any [[Modifiers]] affecting spawn rates.<br/>
-
 
 A quintillion is 1,000,000,000,000,000,000 (10<sup>18</sup>), which is an absolutely massive number.
 | 29=
@@ -119,12 +116,10 @@ The [[Crucifix]] and [[Skeleton Key]] were both initially intended to be added i
 [[File:GiggleRenderNew.png|frameless|center|235px|class=notpageimage|link=]] 
 There is a bug where if [[Giggle]] attacks a [[player]], and that Giggle despawns or the player gets voided, then Giggle will continue to be on the player’s face for a little longer without damaging them, before getting off their face and leaving them stuck in the animation.<br/>
 
-
 This has a few benefits, as no [[entity]] could kill you whatsoever, and Giggles would not drop on you if you walked under them. However, the game would not let you interact with anything, making this bug pointless.
 | 34=
 [[File:RNIUSHCg==_HD.png|frameless|center|265px|class=notpageimage|link=]] 
 [[RNIUSHCg==]] (or Glitched Rush) was originally called "Armageddon" before the official name of the [[entity]] was found.<br/>
-
 
 The name Armageddon is NOT official, and this entity should not be called by that name to avoid confusion and misinformation!
 | 35=
@@ -136,7 +131,6 @@ Using a [[Crucifix]] on [[Rush]] will cause the next door to open without Rush t
 | 37=
 [[File:Gold5.png|frameless|center|200px|class=notpageimage|link=]] 
 The most expensive [[item]] according to the [[player]] is the [[Starlight Bottle]], as when they drink it, they state that “it tasted expensive” due to it costing 100 [[Gold]].<br/>
-
 
 In actuality though, the most expensive item is the [[NVCS-3000]] from [[Jeff Shop|Jeff's Shop]] in the [[SHM!!!]] vision costing 1,000 Gold, but excluding visions, the most expensive items are the [[Crucifix]] and  [[Multitool]] both costing 500 Gold.
 | 38=
@@ -196,7 +190,6 @@ The achievement “It’s Still You” and its description is a reference to a p
 [[File:Printer.png|frameless|center|215px|class=notpageimage|link=]] 
 When trying to copy a [[Paper Plane]] into a copier in [[The Archives]], the paper comes out blank.<br/> 
 
-
 Whether or not the reason being that paper can't print paper, or the item being completely white and being invisible on the paper is debatable.
 | 57=
 [[File:Littlejackspyinginyoclosetlolol.png|frameless|center|230px|class=notpageimage|link=]] 
@@ -211,12 +204,10 @@ Whether or not the reason being that paper can't print paper, or the item being 
 [[File:NIL Rank icon 18359551282.png|frameless|center|200px|class=notpageimage|link=]]
 During [[April Fools 2025|the Ranked Mode event]], if a [[player]] somehow got 1,000,000,000,000,085,000 points, they would get a glitched rank for the Hardstuck achievement, titled “Hardstuck <nowiki><NIL></nowiki>” accordingly.<br/>
 
-
 To put that in to scale, if a player never stopped playing ''DOORS'', it would take them '''20 Billion''' years to get the rank for the [[achievement]].
 | 61=
 [[File:BashDifferencesBetweenRelease.png|frameless|center|410px|class=notpageimage|link=]]<br/> 
 During [https://www.youtube.com/watch?v=jCSv6L7fov8 The Archives Trailer], [[Bash]] could be seen as [[Player|DoorsMan]] hides in a locker, being a sort of orangish-yellow color. When the update did release, players were quick to release that Bash was red and looked nothing like in the trailer. Eventually, [[RediblesQW]] [https://x.com/RediblesQW/status/2107268892590780526?a=cdzWIyJc7sZKGFqzOTY&s=19 replied on a twitter post] stating that the Bash seen in the trailer was the same design but with different orange lighting and effects.<br/>
-
 
 This is the same reason Bash was orange in the [[Journal]] on the release of [[The Archives Update]] due to it being recolored red being a last second decision as Redibles stated [https://x.com/RediblesQW/status/2107298770081796607?a=oxXY3lEEUN85ZGZS1YQ&s=19 here]. Even then however, players were still not convinced it was the same design, only after the design was leaked which showed Bash's sprite in a yellow and orange light.
 | 62=
@@ -225,7 +216,6 @@ The [[Moonlight Float]] and [[Moonlight Candle]] do not work in [[subfloors]] du
 | 63=
 [[File:NoiseFinalMixBlender.png|frameless|center|285px|class=notpageimage|link=]] 
 [[Noise]] may seem to be a tricky entity to navigate with at first, but a very simple way of avoiding risk of dying to it is just to hug the wall, in which if there is a dead-end, you may simply switch walls.<br/>
-
 
 Another method in the case Noise is relatively far is to simply keep moving whilst staying in the same spot, in which when Noise gets near, you can move around it and it will keep copying your movements in the same spot you went to.
 | 64=
@@ -281,7 +271,6 @@ Upon finishing [[The Nest]] in [[The Mines]], the players enter [[The Sewers]], 
 [[File:RiftWithOldSkullKey.png|frameless|center|270px|class=notpageimage|link=]] 
 During the production of [[The Hotel+ Update]], the [[Rift]] in [[The Electrical Room]] was going to be locked and require a [[Skeleton Key]] to open as according to this [https://x.com/RediblesQW/status/1639048509079863296 tweet]. Luckily though, this idea was shelved and the Rift was made freely accessible.<br/>
 
-
 Eventually though, in [[The Great Outdoors Update]] nearly 2.5 years later, the idea was added back into the concept of [[Mid-Run Rift|Mid-Run Rift Rooms]], where a Rift can be found in the middle of a run, with the door requiring a Skeleton Key.
 | 80=
 [[File:Starlight_Bottle_Shop.png|frameless|center|300px|class=notpageimage|link=]] 
@@ -292,7 +281,6 @@ Whenever you try to crucify [[Portrait]], you can actually see it trying to pull
 | 82=
 [[File:A-120_SAD.png|frameless|center|260px|class=notpageimage|link=]]<br/> 
 [[A-120]] used to be able to block the [[player]] from progressing and opening the next door in the room it spawned in, stating “Something is stopping you from opening the door…” until A-120 went to all the doors and despawned.<br/>
-
 
 This was eventually removed in [[The Mines Update]] due to softlock bugs with the door still being blocked even after A-120 despawned, however, this was eventually adopted for [[Scribbles]], with the only difference being that it will block the door until it opens the door and progresses through the rooms.
 | 83=
@@ -308,7 +296,6 @@ You are actually able to skip [[Honcho|Honcho’s]] encounter with [[The Mail Ro
 [[File:AnchorAndLibraryLock.png|frameless|center|145px|class=notpageimage|link=]] 
 The chance of getting every digit of the [[Locks|combination lock]] in [[The Library]] to be the same is a 1 in 10,000 chance of occuring, in which KreekCraft has [https://www.youtube.com/watch?v=sdTa6BfyN6U had it happen on stream].<br/>
 
-
 Additionally, getting the same code for two [[anchors]] in a row in [[The Nest]] is even rarer, being a 1 in 1,000,000 chance, with there being [https://www.youtube.com/watch?v=V2MMrf9jybY only one recorded case of it happening].
 | 87=
 [[File:CrucifixRenderV2.png|frameless|center|235px|class=notpageimage|link=]] 
@@ -323,12 +310,10 @@ It is heavily assumed that [[Figure]] sheds its skin as we can see its festering
 [[File:PlayerRenderNew.png|frameless|center|240px|class=notpageimage|link=]] 
 Back when ''DOORS'' first released, during chase sequences involving [[Seek]], the game would automatically make [[players]] run, leaving the player’s only responsibility to turn, this was removed in [[The Hotel+ Update]].<br/>
 
-
 However, this same auto-run feature is still used in the game within [[The Nest]], as the first introduction chase with [[Queen Grumble]] will cause you to automatically run, immediately stopping once you make it to the main room with the [[Transmitter]].
 | 91=
 [[File:Halt Render 2.png|frameless|center|160px|class=notpageimage|link=]] 
 Prior to [[The Hotel+ Update]], [[Halt]] functioned differently, as it would glide to the [[player|player’s]] position and turn around once it did. This meant that all players had to do was simply stop moving when Halt told them to turn around, and to simply move back a little.<br/>
-
 
 Now, it functions differently, as Halt will now go to your position, but go a little bit farther than it, meaning that you would actually have to move as it followed you till it turned around.
 | 92=
@@ -344,7 +329,6 @@ Despite what [[Moonlight]] says, [[Figure]] CANNOT hear you, nor your heartbeat 
 [[File:QueenGrumbleCheddarRender.png|frameless|center|255px|class=notpageimage|link=]] 
 Unlike regular [[Grumbles]], the [[Queen Grumble]] has extra advantages and enhancements. Its movement speed is faster than any other Grumble, making it difficult to outrun; it doesn’t laugh either, making it harder to sense if it is coming and it is slightly paler and larger than the other Grumbles.<br/>
 
-
 Additionally, it is more resilient and determined than the others, as it finds you at the end of [[The Caverns]], chases you once the bridge of [[The Nest]] has been powered, find you in [[The Sewage Pipes]] along with [[Seek]], and finally emerges from the ground in [[The Woods]], only for Seek to infect it in the end.
 | 96=
 [[File:Knobs Boost icon.png|frameless|center|200px|class=notpageimage|link=]] 
@@ -352,7 +336,6 @@ When ''DOORS'' released, buying [[Boosts]] as a Roblox Premium Member would give
 | 97=
 [[File:AmbushDupeSewers.png|frameless|center|310px|class=notpageimage|link=]] 
 Past Door 190 in [[The Mines]], [[Ambush]] loses its distant sound after the first rebound. Because of this, reacting to Ambush is harder when it comes back, especially when using the the 'Afterimage' [[modifier]].<br/>
-
 
 The same thing happens with [[Dupe]] who becomes really quiet past Door 190.
 | 98=
@@ -374,7 +357,6 @@ You can re-use a [[Crucifix]] if you drop it at the same time an [[entity]] gets
 [[File:Crucifixwindingsall.png|frameless|center|200px|class=notpageimage|link=]]<br/> 
 The banishment sigil of the [[Crucifix]] states in windings, “One of [[The Three Architects]] marked by Celestials assists you”, referencing that [[Moonlight]] is powering the Crucifix, as she is an Architect marked with the celestial of the moon.<br/>
 
-
 However though, the banishment sigil changes when using a Crucifix with an [[Item Skins|item skin]] equipped, stating, “syougrejlustiseetingcthihng” which states that the player is seeing things, along with the word ‘glitch' being spread out.
 | 104=
 [[File:EyesNamer.png|frameless|center|270px|class=notpageimage|link=]] 
@@ -385,7 +367,6 @@ In [[The Greenhouse]], if a [[player]] is temporarily trapped in a [[Snare]], th
 | 106=
 [[File:Images sallyface.png|frameless|center|250px|class=notpageimage|link=]] 
 Most hostile [[entities]] in the game that HAVE a face are seen smiling, those being: [[Rush]], [[Screech]], [[Dupe]], [[Sally]], [[Jack]], [[Grumbles]], [[Queen Grumble]], [[Giggle]], [[Louie]], [[Haste]], [[Blitz]], [[SCJVEREECH]] and the [[Caws]].<br/>
-
 
 However, there are certain entities that either have a neutral or sad expression, being: [[Ambush]], [[Halt]], [[Hide]], [[Timothy]], [[Dread]], the [[Gloombats]], [[Lookman]], [[Ransom]], the [[Groundskeeper]], [[Bramble]], [[Surge]], [[Mandrakes]], [[Grampy]], [[RNIUSHCg==]] and [[AR0xMBUSH]].
 | 107=
@@ -442,12 +423,10 @@ The largest rooms in [[The Hotel]] are [[The Library]] and [[The Electrical Room
 [[File:GreenModifierSign.png|frameless|center|235px|class=notpageimage|link=]] 
 While the ‘Afterimage’ [[modifier]] should only make [[Ambush]] faster, it also increases his spawnrate.<br/>
 
-
 This is intentional, as this is to prevent the modifier from being a free boost in the chance Ambush does not spawn at all in the run.
 | 125=
 [[File:Ladder.png|frameless|center|100px|class=notpageimage|link=]] 
 There is a really weird bug involving [[Ladders]] in [[The Nest]], as if you were on a ladder when the bridge powers, you would get teleported for the final chase.<br/>
-
 
 However, if you were to use another ladder after you exited, the game would teleport you back to the ladder you were on in The Nest before getting teleported. Weird right?
 | 126=
@@ -466,7 +445,6 @@ Because dark rooms can spawn as early as Door 9, and [[Rush]] can break the ligh
 [[File:GrampySonny&Sallys.png|frameless|center|320px|class=notpageimage|link=]] 
 You can get [[badges]] in [[Trick Or Treat]], such as [[Crucifix]] badges and rare badges like the “D’oh!” badge by purchasing a [[Donut]] from [[Witch Grampy|Grampy’s]] shop and eating it from there.<br/>
 
-
 It is a [[vision]] however, so this shouldn’t be a thing; this works due to the vision having progression enabled, so badges can be obtainable, this also allows Deaths in the vision to count, and [[Stardust]] to spawn, as well as being able to unlock [[Journal]] entries.
 | 131=
 [[File:Herb Of Viridis.png|frameless|center|150px|class=notpageimage|link=]] 
@@ -484,7 +462,6 @@ You can actually use a [[Lighter]] to light a [[Candle]], which although many [[
 [[File:S50BindersVersions.png|frameless|center|250px|class=notpageimage|link=]] 
 If you go to any sector of [[The Archives]] with the [[Admin Panel]] enabled, and press the ‘Last Room’ button, you will see an old version of the [[Sector Exits|Sector Exit]], with an old clock model.<br/>
 
-
 Doing this in Sector T gives a different result though, as you will see an old version of the [[Archival Storage]], which contains an old binder, stating that the binder is sensitive for “Lind” eyes only, which is usually redacted, and instead of memory cards being inside, there are USB sticks instead.
 | 136=
 [[File:Credits icon.svg|frameless|center|210px|class=notpageimage|link=]] 
@@ -499,7 +476,6 @@ When a [[Modifier]] that negatively influences the [[Knobs]] gain percentage, th
 [[File:ComputerMode.png|frameless|center|215px|class=notpageimage|link=]] 
 In ''DOORS'', some [[entities]] are client-sided, meaning each [[player]] encounters them independently. This allows one player to survive an entity while another dies to the same entity on their own screen.<br/>
 
-
 Player-exclusive entities only affect the player they spawn for, including [[Screech]], [[Timothy]], [[Void]], [[Glitch]], and [[Glitch Fragment|Glitch Fragment Entities]]. Remote-fired entities spawn for everyone at the same time, but each player can have a different outcome when dealing with them, including [[Halt]], [[Dread]], [[Haste]], and [[Ransom]].
 | 140=
 [[File:Vitamins icon.png|frameless|center|200px|class=notpageimage|link=]] 
@@ -511,18 +487,15 @@ Taking a [[Vitamin]] out of hand mid use causes its lid to either be off or misp
 [[File:CandyVaultBackdoorCollage.png|frameless|center|340px|class=notpageimage|link=]] 
 As [[RediblesQW]] has stated [https://x.com/RediblesQW/status/1780095657518203217?a=lGXwzk4m9IFJuiaS0ic&s=19 in a tweet], [[The Backdoor|The Backdoor’s]] original concept was having a timer be on top of the screen as part of the UI instead of on the timer plates on the actual doors; the timer would’ve been a flat 15 minutes with no way to increase it. This was eventually scrapped to make the timer 2 minutes long, with [[levers]] to increase the timer.<br/>
 
-
 Fast forward to [[The Candy Vault]], and which this once scrapped concept can now be seen in-game; in The Candy Vault, there is a red timer that is 20 minutes (not 15 minutes), with no way to increase it and it being part of the UI itself. Once the timer reaches 0, [[The Estate]] burns up and [[the player]] dies.
 | 143=
 [[File:FigureRunSizeRevamp.gif|frameless|center|220px|class=notpageimage|link=]] 
 Making any slight sound, like opening a drawer, while [[Gloombats]] are around causes [[Figure]] to always get aggrovated.<br/>
 
-
 While when there aren’t any Gloombats, he just goes to investigate where the sound was made at.
 | 144=
 [[File:Stem icon.png|frameless|center|165px|class=notpageimage|link=]] 
 Whenever picking up a [[Stem]], if you interact it with it, you will throw it and throwing it enough times will destroy it.<br/>
-
 
 However, if you are trying to simply put the Stem down without destroying it, you may simply drop the Stem and it will not be destroyed no matter how many times it is dropped.
 | 145=
@@ -534,7 +507,6 @@ However, if you are trying to simply put the Stem down without destroying it, yo
 | 147=
 [[File:NoobHijackRender.png|frameless|center|220px|class=notpageimage|link=]] 
 When spawning [[Hijack]] in [[The Stairwell]] by inserting the [[disc|CD]] into a [[Television Set|television]], only one Hijack will emerge from the television, and unfortunately, putting another CD into a different television will still play the tape, however will not spawn another Hijack.<br/>
-
 
 However, don’t worry! As if you get multiple Noise(s) active and you get attacked by [[Ransom]], instead of giving you a 500 [[Gold]] ransom, it will convert all Noise(s) into Hijacks, which can be pretty hectic.
 | 148=
@@ -565,9 +537,7 @@ When trying to [[hiding|hide]] in a Closet in [[The Hotel]] from behind, the gam
 [[File:GiggleNewRender.png|frameless|center|235px|class=notpageimage|link=]] 
 [[Giggles]] are able to be blinded with many light sources, including: the [[Bulklight]], [[Flashlight]], [[Shakelight]], and [[Laser Pointer]].<br/>
 
-
 Additionally, Giggles are able to be stunned by throwing certain items at them, which include: [[Glowsticks]], [[Flares]], [[Pocket Mirror|Pocket Mirrors]], [[Paper Planes]], [[Honey Pot|Honey Pots]], the [[Rift Jar]], [[Big Bomb|Big Bombs]], [[Bomb|Bombs]], [[Knockbomb|Knockbombs]], and [[Nanner Peel|Nanner Peels]].<br/>
-
 
 Finally, Giggles are able to be physically hit with: [[Gold Blaster|Golden Blasters]], [[Ransom's Stop Sign|Ransom’s Stop Sign]], [[Boxing Gloves]], and the [[Knockback Stick]].
 | 157=
@@ -589,7 +559,6 @@ Even though there are [[Climbing|ladders]] in [[The Hotel]] (most common in [[Th
 [[File:Archives_Placeholder_Badge.png|frameless|center|200px|class=notpageimage|link=]] 
 When [[The Archives Update]] first released, a badge called “REDACTED”, which was required for full progression, was temporarily unobtainable due to a bug that made the laptop in the [[Archival Storage]] not interactable.<br/>
 
-
 With zero owners, [[players]] began theorizing and searched the game files, discovering a hidden "disc" prompt on [[Television Sets]] in [[The Stairwell]] and the badge's codename, “Meet Hijack.”<br/>
 
 The mystery ended on September 1, when [[Hijack]] was officially added and the badge became obtainable and now no longer required for progress.
@@ -600,7 +569,6 @@ Despite [[The Content Update]] revamping the design of [[Books]] found in [[The 
 [[File:Ijdfeod.png|frameless|center|315px|class=notpageimage|link=]] 
 In [[The Caverns]] of [[The Mines]], the [[player]] drops into a [[minecart]] summoned by [[Moonlight]], with more wooden and metallic rail tracks. However, this was not always the case, as in [https://www.youtube.com/watch?v=-irDHCt-bug The Mines Full Trailer], a clip of the minecart could be seen on bulkier tracks, similar to the model of the bridges seen in [[The Shafts|The Chasm]].<br/>
 
-
 This was removed as [[RediblesQW|Redibles]] has stated [https://youtube.com/watch?v=XYk%20qHtnGOk&lc=UgwzLcd8oQgGcb2mMm94AaABAg in a comment] that they were annoying to work with and took up more assets than they needed to.
 | 165=
 [[File:JeffMinesNew.png|frameless|center|270px|class=notpageimage|link=]] 
@@ -608,7 +576,6 @@ This was removed as [[RediblesQW|Redibles]] has stated [https://youtube.com/watc
 | 166=
 [[File:Hotel Lamp.png|frameless|center|230px|class=notpageimage|link=]] 
 Prior to [[The Hotel+ Update]] (still apparent in [[Hotel-]]), [[Ambush]] used to flicker lights to warn [[players]] that it was going to spawn; the only difference between the Ambush and [[Rush]] flickers was that Ambush’s flicker was slightly longer than Rush’s by a very tiny amount.<br/>
-
 
 Additionally, [[Halt]], prior to [[The Mines Update]], could also flicker lights, with the only difference being that Halt’s flicker was significantly longer than Rush’s. This was possibly removed due to Halt being recoded, as well as getting a new room.
 | 167=
@@ -621,7 +588,6 @@ If the room after [[The Bridges]] with [[Halt]] is a room of [[The Shafts]], mos
 <div style="display:table; margin-left:auto; margin-right:auto;">[[File:DOORS HOTEL+ UPDATE TRAILER.mp4|520px]]</div> 
 Nobody has noticed this tiny detail during the time of when [https://www.youtube.com/watch?v=IlVShjKur0I The Hotel+ Update Trailer] released, where [https://youtu.be/IlVShjKur0I?t=8 during The Greenhouse section of the trailer], a [[Shakelight]] can be seen being used due to the green light, which hinted at [[The Rooms]] subfloor.<br/>
 
-
 This is reminiscent of [https://www.youtube.com/watch?v=nI4r0eOxLmU The Archives Teaser] and [https://www.youtube.com/watch?v=jCSv6L7fov8 Trailer], where [[Disc|CD's]] and [[Television Set|televisions]] were seen throughout them, which were actually used in [[The Stairwell]], foreshadowing the addition of the subfloor secretly.
 | 170=
 [[File:Scribbles_Entity.png|frameless|center|260px|class=notpageimage|link=]] 
@@ -633,7 +599,6 @@ During the development of [[Super Hard Mode|SUPER HARD MODE!!!]], [[Figure]] was
 [[File:The Estate glowing doors.png|frameless|center|325px|class=notpageimage|link=]] 
 Near the end of [[The Candy Vault]] in the final chase, [[The Estate]] is in complete ruins, and [[The Candy Vault/Dialogue Entities|all of the guests]] in the manor presumably all died (in [[The Candy Vault|the vision]]).<br/>
 
-
 This is proved by how [[Scarfless Grampy|Grampy’s]] and [[Healed Groundskeeper|Groundskeeper’s]] hands and hats could be seen near the debris, as well as [[Butler Honcho|Honcho’s]] hand stuck in debris, holding a [[Bottle Of Starlight]].
 | 173=
 [[File:GoldenBlaster2.png|frameless|center|200px|class=notpageimage|link=]] 
@@ -641,7 +606,6 @@ After the release of [[BATTLE MODE]], the [[Gold Blaster|Gold Blaster’s]] mode
 | 174=
 [[File:CringleRender.png|frameless|center|245px|class=notpageimage|link=]] 
 During [[Cringle's Workshop]], you are tasked to stack all of [[Cringle|Cringle's]] [[Present|presents]] after [[Krampus Figure]] scattered the original stack. The reason why us [[players]] have to stack the presents is because Cringle is too small and not strong enough to stack them himself.<br/>
-
 
 This may also mean Cringle is one of the weakest entities in ''DOORS'', but if that were true, then how he stacked the presents in the first place remains a mystery.
 | 175=
@@ -651,12 +615,10 @@ During the production of [[The Hotel+ Update]], there was a circular ring around
 [[File:Screechattack-new.gif|frameless|center|245px|class=notpageimage|link=]] 
 There is a significant difference between [[Screech]] in [[The Mines]] and the "I'm Everywhere" [[modifier]]. In The Mines, Screech spawns occasionally in nearly every room, excluding [[The Adit]], [[The Caverns]], [[The Sewage Pipes]], and [[The Dam]].<br/>
 
-
 With the "I'm Everywhere" modifier, Screech spawns much more frequently in every room with no restrictions whatsoever, causing him to be a major threat.
 | 177=
 [[File:AR0xMBUSH_HD.png|frameless|center|265px|class=notpageimage|link=]] 
 [[AR0xMBUSH]] (or Glitched Ambush) was originally referred to as "Doomsday" before its official name was revealed.<br/>
-
 
 The name Doomsday is NOT official and this [[entity]] should not be called by that name to avoid confusion and misinformation!
 | 178=
@@ -690,7 +652,6 @@ In [[The Hotel+ Update]], Infirmary Beds were added to the game and were able to
 [[File:SLEEPA-60_DOORS.png|frameless|center|285px|class=notpageimage|link=]] 
 [[A-60]] has recieved some small changes with its audio over the years; during [[The Hotel+ Update]] when it was added, it had a [[:File:RumbleA60.mp3|quiet rumble sound]] play for around two seconds before its [[:File:DistantA60.mp3|distant]] and [[:File:NearbyA60.mp3|near sounds]] started playing, as seen [https://youtu.be/U6KOs7_tF1Q?t=322 here].<br/>
 
-
 After [[The Mines Update]], the rumble sound was seemingly removed, causing its distant sound to play upon spawning, making it its new arrival cue; the spawn rumble was added back in [[The Content Update]], but the distant and near sounds stayed the same.
 | 188=
 [[File:Doors Soundtrack Vol 2.jpg|frameless|center|220px|class=notpageimage|link=]] <center>[[File:Unhinged2outro.mp3|500px]]</center> 
@@ -699,12 +660,10 @@ The track that plays in [[The Electrical Room]], “Unhinged II” actually has 
 [[File:Mods Logo.png|frameless|center|340px|class=notpageimage|link=]] 
 Every [[modifier]] has a different name inside the game files that can be seen in the console.<br/>
 
-
 For example, "MAXIMUM OVERDRIVE" is "PlayerFastest", "Again & Again & Again" was "AmbushAlways", "I Love Pancakes!!!" is "SnareMost".
 | 190=
 [[File:RediblesScreechBehindYou.png|frameless|center|275px|class=notpageimage|link=]] 
 [[Screech]] was inspired by a nightmare that one of the developers, [[RediblesQW]], had experienced just a week before the game's release!<br/>
-
 
 The only difference between the one in-game and the one in the nightmare was that the nightmare version had more arms.
 | 191=
@@ -720,7 +679,6 @@ When escaping [[The Candy Vault]], it you take a look at the digital sign above 
 [[File:Lighter icon.png|frameless|center|200px|class=notpageimage|link=]] 
 In ''DOORS'', the type of [[lighter]] that is used for the Lighter item in-game is the Zippo Lighter in real life, needing a wick and a spark to be used in order to work.<br/>
 
-
 However, in-game, the Lighter is simply turned on normally as with any other lighter, which is inaccurate to the real-life model it is based upon.
 | 195=
 [[File:BobMinesRender.png|frameless|center|255px|class=notpageimage|link=]] 
@@ -731,7 +689,6 @@ However, in-game, the Lighter is simply turned on normally as with any other lig
 | 197=
 [[File:FesteringEyes.png|frameless|center|195px|class=notpageimage|link=]] 
 In [[The Electrical Room]], if you go to the mining elevator on the second floor, you can actually find [[Seek Eyes|Seek’s Eyes]] plastered there, foreshadowing its bigger role [[The Mines|in the next floor]].<br/>
-
 
 This also applies to [[Figure]] as near the castle found in [[The Woods]], you can find Festering Meat, which is always a foreshadowing of Figure’s prescence.
 | 198=
@@ -745,7 +702,7 @@ After being stunned with a [[Crucifix]] during [[The Sewage Pipes]], the [[Queen
 Most doors in.. well ''DOORS'', do not have hinges on them, which leads to the question on how are they opened?
 | 201=
 [[File:Gift icon.svg|frameless|center|200px|class=notpageimage|link=]] <center>[[File:GiftSFXCombined.wav|500px]]</center> 
-When receiving a [[Gifting|gift]] in ''DOORS'', one of five sounds will play, and when all of them are played in a certain order, they sound reminiscent of [[Soundtracks|Guiding Light]].
+When receiving a [[Gifting|gift]] in ''DOORS'', one of five sounds will play, and when all of them are played in a certain order, they sound reminiscent of ''Guiding Light''.
 | 202=
 [[File:Stairwell_ArchivalStorage.png|frameless|center|315px|class=notpageimage|link=]] 
 It is heavily implied that [[The Stairwell]] and [[The Archives]] were once together, as seen in the [[Archival Storage]] with a sign stating “STAIRWELL” pointing toward the [[Vacuum]], which could mean that the Vacuum possibly pulled both floors from eachother.
@@ -755,7 +712,6 @@ It is heavily implied that [[The Stairwell]] and [[The Archives]] were once toge
 | 204=
 [[File:Damaged Hat icon.png|frameless|center|200px|class=notpageimage|link=]] 
 The rare [[Damaged Hat|Damaged Tophat]] item in [[The Stairwell]] is actually a reference to [[Creak|Creak’s]] old model back when he was leaked, in which he was called “Abraham Lincoln” as a placeholder name.<br/>
-
 
 This, along with the achievement you get for putting the hat on Creak, titled “Emancipation Proclamation” is a major reference to [https://en.wikipedia.org/wiki/Abraham%20Lincoln Abraham Lincoln] with the Emancipation Proclamation Act in 1863.
 | 205=
@@ -777,12 +733,10 @@ After [[The Nest]], the range in which a [[player]] can open a door increases to
 [[File:Guidance&Curiosity.png|frameless|center|245px|class=notpageimage|link=]] 
 The official names found in-game for both [[The Three Architects|architects]] that speak in death screens are [[Moonlight]], for the blue light in main floors, and [[Starlight]] for the yellow light in subfloors.<br/>
 
-
 However, a majority of players, including the developers, call them ''Guiding Light'' and ''Curious Light'' due to their death screen soundtracks names.
 | 211=
 [[File:Doors_Icon.png|frameless|center|200px|class=notpageimage|link=]]<br/> 
 The ‘Everything Everywhere All At Once’ badge is called one of the hardest and most luck-based badges due to requiring [[players]] to beat the [[Chaos Mode|Chaos vision]], which is [[The Hotel]] but with [[Stream Integration|Random Events]] and Bad Time [[modifiers]] enabled.<br/>
-
 
 However, there is actually a really easy way to cheese it, as the game only detects if you beat [[The Hotel]] with the Random Events and Bad Time modifiers active, meaning you can create an elevator with those two modifiers, and add any modifiers of your liking, eg. Maximum Overdrive would work, as it also bypasses the ‘No Progress’ for certain modifiers!
 | 212=
@@ -798,7 +752,6 @@ In [[the Dam]], items like [[Lighters]] or [[Lantern|Lanterns]] don't get soaked
 [[File:JackWeirdo.png|frameless|center|220px|class=notpageimage|link=]] 
 [[Weirdo]] (previously referred to as Shadow) has an ESTIMATED 1 in 300,000 spawn chance (per door) according to seed tracking data, with [[Jack]] being between a 1 in 10,000-20,000 chance to spawn behind a door.<br/>
 
-
 Additionally, encountering [[Jack]] along with [[Weirdo]] in the same room is extremely rare, estimated to be between a 1 in 3-6 Billion chance! There [http://youTube.com/shorts/BsI3IxDFkNY has only been one recorded case of this happening], being during [[April Fools 2023]] in [[Super Hard Mode]].
 | 216=
 [[File:FigureRenderOfficial.png|frameless|center|220px|class=notpageimage|link=]] 
@@ -807,9 +760,7 @@ Before [[The Mines Update]], [[Figure]] used to create a muffled growl before op
 [[File:A-90WithRansom.png|frameless|center|275px|class=notpageimage|link=]]<br/> 
 While [[Ransom]] and [[A-90]] may have a similar functionality of not moving when on screen (albeit different consequences), their timing of their attacks is completely different.<br/>
 
-
 Ransom attacks [[players]] one-by-one (with a slight one second delay), and it would continue going to the next person if the person before them survived the attack, however, if the person before them did get hit by Ransom, then the other people won’t encounter Ransom at all, in order to ensure there is enough [[Gold]] for the player with Ransom to pay.<br/>
-
 
 Unlike Ransom however, A-90 would fire a remote to the server, essentially meaning it would spawn at the exact same time for every person, and each instance was unique, as each player could either get hit or survive the encounter, which would only affect that person.
 | 218=
@@ -837,7 +788,6 @@ If a node [[entity]], such as [[Rush]] or [[A-60]], spawns right after the first
 [[File:Stardust ingame.png|frameless|center|200px|class=notpageimage|link=]] 
 Prior to [[The Archives Update]], it was possible to have a negative amount of [[Stardust]] by entering a subfloor that costed 10 Stardust and purchasing a 20 Stardust Chroma for an [[Item Skins|item skin]] from the Skins Menu that can be accessed from the Settings.<br/>
 
-
 After you purchased the Chroma, opening the first door would remove 10 Stardust, and since you have already spent 20 Stardust on the item skin, your balance will become negative ONLY if you had 20 to 29 Stardust beforehand; this was only visible on certain UI however.
 | 225=
 [[File:Dupe_mines_render.png|frameless|center|275px|class=notpageimage|link=]] 
@@ -854,8 +804,7 @@ The [[Briefcase]] is an item that can store three items, and putting it in the M
 | 229=
 [[File:SeekEyestalkAwesomeRenders.png|frameless|center|240px|class=notpageimage|link=]] 
 The way [[Seek]] and [[Eyestalk]] catch the [[player]] is not based on how they chase you, but rather on their hitboxes and detection. Seek’s hitbox is relatively small, meaning it doesn’t kill you if it touches you, but rather if you are a little bit near it.<br/>
-
-
+oi
 Meanwhile, Eyestalk’s hitbox is very big, as it can get you from a long distance, which is mainly due to how it needs to catch the player from a while to trigger the jumpscare of it running from a distance. Additionally, both [[entities]] use similar code in the way on how if anyone is behind them, they will be killed once they reach the next or same room.
 | 230=
 [[File:Jack sprite.png|frameless|center|245px|class=notpageimage|link=]] 
@@ -863,7 +812,6 @@ Meanwhile, Eyestalk’s hitbox is very big, as it can get you from a long distan
 | 231=
 [[File:Deathiconboth.png|frameless|center|260px|class=notpageimage|link=]] 
 Nowadays, whenever the [[player]] dies, a Skull Icon (above) will drop to the screen before fading into the death screen. This wasn’t always the case however, as before [[The Hotel+ Update]], text would drop to the screen instead stating “YOU DIED” (below) instead of the skull.<br/>
-
 
 This was most likely replaced due to multiple languages and translations being needed, and a Skull Icon being a universal sign for death.
 | 232=
@@ -882,7 +830,6 @@ Inserting the [[Disc]] from the laptop inside the [[Archival Storage]] of [[The 
 [[File:2MajorEntities2RecurringEntitiesIconic.png|frameless|center|270px|class=notpageimage|link=]] 
 According to [[RediblesQW]], most [[entities]] got their names with a simple thought process: "[[Rush]] rushes through rooms. [[Ambush]] ambushes the [[player]]. [[Seek]] seeks for the player.”<br/>
 
-
 However for [[Figure]], it was a codename from an older project and they decided to stick with it.
 | 237=
 [[File:NotScreechItScreature.png|frameless|center|285px|class=notpageimage|link=]] 
@@ -890,7 +837,6 @@ However for [[Figure]], it was a codename from an older project and they decided
 | 238=
 [[File:Extended Courtyard.webp|frameless|center|325px|class=notpageimage|link=]]<br/> <center>[[File:Courtyardentranceingameoriginalcombine.wav|500px]]</center> <center><small>Original track first, In-game track second.’</small></center> 
 There has been a unused soundtrack in the game titled ‘Courtyard Entrance’ that has been unused ever since the game’s release. This was eventually used in the game, not for [[The Courtyard]], but for [[The Candy Vault Event]], which plays when entering [[The Estate]].<br/>
-
 
 Within the game-files, its instance has a PlaybackSpeed of 0.97, causing it to play slower than its original source audio. Additionally, [[Lightning Splash (developer)|LSPLASH]] has curiously mentioned he hates this soundtrack, which is why it presumably was never used for The Courtyard.
 | 239=
@@ -912,15 +858,12 @@ The intercom speakers in [[The Archives]] are actually helpful as not only do th
 [[File:Mandrakerender2.png|frameless|center|245px|class=notpageimage|link=]] 
 If you take a [[Mandrake]] into your hand and step on a [[Snare]], the Mandrake will stop draining your oxygen, and stay in your hands.<br/>
 
-
 You can still interact with objects even with the Mandrake still with you, though it will despawn once the room it spawned in despawns as well.
 | 245=
 [[File:Rush_mode_update_icon_ok_bro.png|frameless|center|230px|class=notpageimage|link=]]<br/> 
 [[Rush Mode]] is known for having reskinned rooms of [[The Hotel]], however rooms from [[The Mines]] can rarely spawn.<br/>
 
-
 This is because [[RediblesQW]] originally wanted to make Rush Mode go through all the [[floors]], but decided it wasn’t funny after 100 doors, so the idea was cut, but do to the rooms for The Mines already being made, they were just made very rare instead.<br/>
-
 
 With that being said however, [[The Groundskeeper|The Groundskeeper's]] Rush-like reskin for the mode is lost media as according to this [https://discord.com/channels/1205531115713204224/1205536703029444668/1539055316707188879 message].
 | 246=
@@ -930,7 +873,6 @@ Before the upcoming nerf, the [[Glitch Fragment]] had about a 1/10,000 chance to
 [[File:Gold1.png|frameless|center|200px|class=notpageimage|link=]] 
 [[Gold]] has had various changes with how it was picked up throughout ''DOORS''’ history. During the game’s release (or [[Hotel-]]), if you opened a drawer and gold was inside, simply staring at the gold long enough would automatically pick it up.<br/>
 
-
 This lasted until [[The Mines Update]], which is when you manually needed to interact with the gold to pick it up, but after [[The Archives Update]], simply opening any [[container]] with gold inside will automatically bring the gold to your counter.
 | 248=
 [[File:Honcho_render.png|frameless|center|270px|class=notpageimage|link=]] 
@@ -938,7 +880,6 @@ While working in [[The Mail Room]], the [[player]] has approximately 2 minutes a
 | 249=
 [[File:2DSally.webp|frameless|center|250px|class=notpageimage|link=]] 
 [[Sally]] isn’t entirely a hostile [[entity]], as she can increase your max [[health]] if your max health is very low, like when using the Last Breath [[modifier]].<br/>
-
 
 For example, Sally can set your max health to 50 when she attacks you with the Last Breath modifier.
 | 250=
@@ -953,7 +894,6 @@ No matter how far away from [[Haste]] you are, it will always kill you automatic
 | 253=
 [[File:A-120_sprite.png|frameless|center|290px|class=notpageimage|link=]] 
 [[A-120]] is the second [[entity]] in the game capable of rebounding (first being [[Ambush]]), using a unique mechanic unlike any other entity. It spawns several studs ahead of the [[player]], travels through previous rooms, and locks onto players’ positions.<br/>
-
 
 A-120 rebounds by heading straight toward the player, even passing through walls. While it could theoretically rebound infinitely, [[The Rooms]]’ seven-room loading limit restricts it to seven rebounds. With a higher limit, like in [[The Archives]], it could rebound much more! Using this logic, since [[The Hotel]] only supports 5 rooms at a time, A-120 would only be able to rebound up to 5 times.<br/>
 
@@ -980,15 +920,12 @@ This specific drawer of the [[Containers|Large Office Desk]] at Door 0049 in [[T
 [[File:SLEEPA-60_DOORS.png|frameless|center|285px|class=notpageimage|link=]] 
 [[A-60]] received many changes with its behavior across several updates, as during [[The Hotel+ Update]] when it was added, it had no screen shake, and opened the next door, which could rarely cause another [[A-60]] to spawn.<br/>
 
-
 Additionally, how it spawned was very different, as when A-60 spawned, it would go the last generated room and spawn on the roof, and after a couple of seconds, it would teleport two rooms ahead, drop to the floor and start rushing through, which can be seen in action [https://youtu.be/U6KOs7_tF1Q?t=322 here]. This can be somewhat seen with [[Blitz]] if you spawn it in [[The Outdoors]] at the first room and freecam using the [[Admin Panel]] near the door, where it will spawn in the sky, before dropping down, the only difference being that it does not teleport two rooms ahead.<br/>
-
 
 [[The Mines Update]] added slight screen shake, slightly altered its nearby sound, and removed its ability to open the next door. It also completely reworked its spawn mechanic, now sharing the same code as [[Rush]], as evident with how it shares the same voicelines with the [[Voice Acting]] modifier active; it will spawn in the last room on the ground, before rushing through. This was due to The Mines Update completely recoding the game, which included A-60.
 | 261=
 [[File:ForgetMeNotRender.png|frameless|center|210px|class=notpageimage|link=]] 
 [[Alma]] can actually despawn the [[Forget-Me-Nots]], as Alma has a chance to spawn after Sector I, with it being always on Door 25 no matter what.<br/>
-
 
 The Forget-Me-Nots are noticeable due to the escalators that spawn before their room, which can anywhere from Doors 3 to 47, and if you are lucky enough, if that room, and Alma’s room, are both destined to spawn at Door 25, Alma’s room will take over; meaning you can have the escalators lead into Alma’s room.
 | 262=
@@ -1016,7 +953,6 @@ The [[levers]] found in [[The Basements]] were originally going to be able to sp
 [[File:GlitchWithFrags.png|frameless|center|255px|class=notpageimage|link=]] 
 [[Glitch]], and [[entities]] from [[Glitch Fragment]]s, are the only group of entities that can appear in every [[floor]], [[subfloor]], and most [[visions]].<br/>
 
-
 Though not every vision (including [[Hotel-]], [[Super Hard Mode]], and [[Battle Mode]]) is able to spawn [[Glitch Fragments]], [[Glitch]] itself is still present either as a failsafe mechanic or a way to make sure [[players]] don’t get left behind.
 | 270=
 [[File:Archives_Z-50.png|frameless|center|300px|class=notpageimage|link=]] 
@@ -1034,12 +970,10 @@ It is recommended to always keep [[Lighters]], as well as any other light source
 [[File:Player journal Image.png|frameless|center|250px|class=notpageimage|link=]] 
 In ''DOORS'', certain [[entities]] like [[Halt]], [[Ransom]], and [[Glitch]] can manipulate [[Player|the player's]] mind. Ransom forces pop-ups into their head, and while some flash lights or cryptic text, the ones that reveal lore are actually messages from Glitch hijacking Ransom's pop-ups. Halt does this by flashing its rotation symbol into their head.<br/>
 
-
 Glitch, however, is far stronger, capable of trapping the player in full hallucinations and fictional visions. If the player dies to Ransom or [[Hijack]] in a vision, Glitch mocks Ransom as a "wannabe" who wants its own vessel, revealing that the player is Glitch's vessel (just as [[Noise]] is Ransom's).
 | 275=
 [[File:HonchoRender.png.png|frameless|center|180px|class=notpageimage|link=]] 
 During the development of [[The Archives]], [[Honcho]] was accidentally leaked in [[Trick or Treat 2025]], who was later revamped in [[The Archives Update|the actual update]]. This is proven as there was [[Honcho Mug|a scrapped mug item]] that appeared in [https://youtu.be/jCSv6L7fov8?t=46 The Archives Trailer], and exploiters were able to obtain the mug and found something interesting. The mug itself had a ‘LoadModule’ and ‘HonchoTask’ attributes, which hinted that Honcho would’ve given you a random task in The Archives, like getting it coffee for example.<br/>
-
 
 This, paired with how some of the rooms in The Archives have “Task” in their code names, along with how grabbing and taking item animations were found unused, and how Honcho [https://youtu.be/jCSv6L7fov8?t=71 could be seen wandering The Archives in the trailer], support this theory. Honcho was eventually revamped to only be a boss fight in the [[subfloor]], but it really makes you wonder how Honcho would’ve functioned otherwise.
 | 276=
@@ -1048,7 +982,6 @@ Cancelling the use of a [[Starlight Vial]] still applies the usage cooldown; the
 | 277=
 [[File:NewGloom2.png|frameless|center|250px|class=notpageimage|link=]] 
 [[Gloombats]] vary based on color, as they can spawn either: red, orange, yellow, green, blue, cyan, pink and white; with [[Gloombat Eggs|their eggs]] also representing the color of the Gloombat in them.<br/>
-
 
 However with these set of colors, there is still no way to determine how many colors a Gloombat can be. This is because Gloombats have an infinite set of colors that are randomized from 255 hues, not to mention decimals!
 }}<!--
