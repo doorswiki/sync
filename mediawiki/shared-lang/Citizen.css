@@ -1025,3 +1025,7 @@ details[open]::details-content {
     	transition: .5s max-width;
     }
 }
+
+ul.gallery .embedvideo-overlay {
+	display: none
+}

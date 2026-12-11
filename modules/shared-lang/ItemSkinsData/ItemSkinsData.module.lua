@@ -7645,22 +7645,22 @@ local data = {
 		designer = nil,
 		added = nil,
 		chroma = {
-			stardust = 20,
+			stardust = 5,
 			variants = {
 				{
 					name = 'Arctic Camo',
 					color = '#e1ddd9',
-					description = nil
+					description = 'Laser color is light blue.'
 				},
 				{
 					name = 'Desert Camo',
 					color = '#c8ab88',
-					description = nil
+					description = 'Laser color is green.'
 				},
 				{
 					name = 'Forest Camo',
 					color = '#a4c28e',
-					description = nil
+					description = 'Laser color is yellow.'
 				},
 			}
 		},
