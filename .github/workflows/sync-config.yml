@@ -16,6 +16,7 @@ on:
       - 'action.yml'
       - '.github/workflows/wikiwire.yml'
       - '.github/workflows/sync-config.yml'
+  workflow_dispatch:
 
 permissions:
   contents: write

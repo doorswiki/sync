@@ -44,3 +44,10 @@ host = "de.doorsgame.wiki"
 default_branch = "sync"
 api = "https://de.doorsgame.wiki/w/api.php"
 shared_groups = ["lang"]
+
+[[sites]]
+id = "ru"
+host = "rudoorswiki.miraheze.org"
+default_branch = "sync"
+api = "https://rudoorswiki.miraheze.org/w/api.php"
+shared_groups = ["lang"]
