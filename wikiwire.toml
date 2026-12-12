@@ -47,7 +47,7 @@ shared_groups = ["lang"]
 
 [[sites]]
 id = "ru"
-host = "rudoorswiki.miraheze.org"
+host = "ru.doorsgame.wiki"
 default_branch = "sync"
-api = "https://rudoorswiki.miraheze.org/w/api.php"
+api = "https://ru.doorsgame.wiki/w/api.php"
 shared_groups = ["lang"]
