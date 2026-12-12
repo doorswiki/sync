@@ -6866,7 +6866,7 @@ local data = {
 		designer = nil,
 		added = nil,
 		chroma = {
-			stardust = 20,
+			stardust = 5,
 			variants = {
 				{
 					name = 'Black',

@@ -1499,6 +1499,12 @@ return {
 	plural = 'Papers',
 	color = false
 },
+['SUPER HARD MODE Paper'] = {
+	icon = 'Paper icon.png',
+	plural = 'SUPER HARD MODE Papers',
+	color = false,
+	link = 'Paper'
+},
 ['Fuse'] = {
 	icon = 'Fuse icon.png',
 	plural = 'Fuses',
