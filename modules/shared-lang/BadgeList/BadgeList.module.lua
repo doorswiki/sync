@@ -37,7 +37,8 @@ local order = {
 	'Collab',
 	'Events',
 	'Legacy',
-	'Unlisted'
+	'Unlisted',
+	'Removed'
 }
 
 local formatnum = function(number)

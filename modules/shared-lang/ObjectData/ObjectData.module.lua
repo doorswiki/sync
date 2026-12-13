@@ -2947,6 +2947,11 @@ return {
 	link = 'Achievements',
 	color = 'Stairwell'
 },
+['A-1000 (Vision)'] = {
+	icon = 'A-1000 (Vision) Badge.png',
+	link = 'Achievements',
+	color = 'GlitchPurple'
+},
 
 -- Modifier colors --
 ['Defaultm'] = {

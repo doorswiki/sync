@@ -3,6 +3,21 @@ return {
 	{
 		year  = 2026,
 		month = 12,
+		day   = 12,
+		skins = {
+			{ item = 'Shears', skin = 'Safety Scissors' },
+			{ item = 'Flashlight', skin = 'Basic Purple' },
+			{ item = 'Shears', skin = 'Basic Jade' },
+			{ item = 'Flashlight', skin = 'Basic Cyan' },
+			{ item = 'Glowstick', skin = 'Fishstick' },
+			{ item = 'Shakelight', skin = 'Basic Red' },
+			{ item = 'Crucifix', skin = 'Sticks' },
+			{ item = 'Shakelight', skin = 'Basic Magenta' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
 		day   = 11,
 		skins = {
 			{ item = 'Alarm Clock', skin = 'Dread' },
