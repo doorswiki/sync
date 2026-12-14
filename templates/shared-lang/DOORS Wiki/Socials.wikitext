@@ -52,8 +52,8 @@
 | class = t-button--icon-dark-invert}}<!--
 
 -->{{#invoke:ButtonLua|main
-| label = @RobloxDoorsWiki
-| url   = https://www.youtube.com/@RobloxDoorsWiki
+| label = @OnDoorsWiki
+| url   = https://www.youtube.com/@OnDoorsWiki
 | icon  = YouTube - Simple Icons.svg
 | class = t-button--icon-dark-invert}}<!--
 
