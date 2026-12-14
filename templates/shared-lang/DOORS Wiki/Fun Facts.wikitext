@@ -528,7 +528,7 @@ The description for using a [[Crucifix]] on [[Screech]] (being ‘I Hate You’)
 [[File:Visions_text2.png|frameless|center|450px|class=notpageimage|link=]] 
 Before getting their official name, [[Visions]] used to be listed in a floor category called "EVENT". This was however changed to be "VISIONS" as of the [[Cringle's Workshop Event]].
 | 154=
-[[File:Haltt.png|frameless|center|240px|class=notpageimage|link=]] 
+[[File:Halt render.png|frameless|center|240px|class=notpageimage|link=]] 
 Before [[The Hotel+ Update]], you were unable to go to the side of the hallway and wait for him to pass by, but then in [[The Hotel+ Update]], you could go to the side before being fixed in [[The Modifiers Update]] due to the ‘Roundabout’ [[modifier]] being an easy modifier, before eventually getting reworked in [[The Mines Update]].
 | 155=
 [[File:Hotel Closet v2.png|frameless|center|200px|class=notpageimage|link=]] 
@@ -579,7 +579,7 @@ Prior to [[The Hotel+ Update]] (still apparent in [[Hotel-]]), [[Ambush]] used t
 
 Additionally, [[Halt]], prior to [[The Mines Update]], could also flicker lights, with the only difference being that Halt’s flicker was significantly longer than Rush’s. This was possibly removed due to Halt being recoded, as well as getting a new room.
 | 167=
-[[File:Haltt.png|frameless|center|240px|class=notpageimage|link=]] 
+[[File:Halt render.png|frameless|center|240px|class=notpageimage|link=]] 
 If the room after [[The Bridges]] with [[Halt]] is a room of [[The Shafts]], most commonly [[The Shafts|The Festering Meat Cave]], then [[Figure]] won’t spawn in the room.
 | 168=
 [[File:Honcho.png|frameless|center|260px|class=notpageimage|link=]] 

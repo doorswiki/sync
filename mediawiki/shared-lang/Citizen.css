@@ -46,7 +46,7 @@
 	--doorswiki-logout-icon:        url(https://static.wikitide.net/doorswiki/2/21/Hiding_icon.svg);
 	--doorswiki-home-icon:          url(https://static.wikitide.net/doorswiki/f/fc/Home_icon.svg);
 	--doorswiki-dice-icon:          url(https://static.wikitide.net/doorswiki/a/aa/Dice_icon.svg);
-	--doorswiki-upload-icon:        url(https://static.wikitide.net/doorswiki/1/10/DoorsWikiUI_Upload.svg);
+	--doorswiki-upload-icon:        url(https://static.wikitide.net/doorswiki/c/c7/Upload_icon.svg);
 	--doorswiki-article-icon:       url(https://static.wikitide.net/doorswiki/6/61/DoorsWikiUI_Article.svg);
 	--doorswiki-image-icon:         url(https://static.wikitide.net/doorswiki/6/6b/DoorsWikiUI_Media.svg);
 	--doorswiki-bell-icon:          url(https://static.wikitide.net/doorswiki/c/cb/Bell_icon.svg);
@@ -60,6 +60,11 @@
 	--doorswiki-specialpages-icon:  url(https://static.wikitide.net/doorswiki/2/2f/Special_Pages_icon.svg);
 	--doorswiki-history-icon:       url(https://static.wikitide.net/doorswiki/f/f9/Clock_icon.svg);
 	--doorswiki-search-icon:        url(https://static.wikitide.net/doorswiki/d/d0/Magnifier_icon.svg);
+	--doorswiki-wikitext-icon:      url(https://static.wikitide.net/doorswiki/9/99/Wikitext_icon.svg);
+	--doorswiki-share-icon:         url(https://static.wikitide.net/doorswiki/f/f1/Share_icon.svg);
+	--doorswiki-whatlinkshere-icon: url(https://static.wikitide.net/doorswiki/2/2c/What_Links_Here_icon.svg);
+	--doorswiki-recentchanges-icon: url(https://static.wikitide.net/doorswiki/e/e9/Recent_changes_icon.svg);
+	--doorswiki-pencillock-icon:    url(https://static.wikitide.net/doorswiki/a/a8/Protected_edit_icon.svg);
 }
 
 /* Day theme */
@@ -428,6 +433,29 @@ kbd {
 	
 	&.mw-ui-icon-wikimedia-history::before {
 		mask-image: var(--doorswiki-history-icon);
+	}
+
+	&.mw-ui-icon-wikiText::before,
+	&.mw-ui-icon-wikimedia-wikiText::before {
+		mask-image: var(--doorswiki-wikitext-icon);
+	}
+
+	&.mw-ui-icon-wikimedia-share::before {
+		mask-image: var(--doorswiki-share-icon);
+	}
+
+	&.mw-ui-icon-articleRedirect::before,
+	&.mw-ui-icon-wikimedia-articleRedirect::before {
+		mask-image: var(--doorswiki-whatlinkshere-icon);
+	}
+
+	&.mw-ui-icon-recentChanges::before,
+	&.mw-ui-icon-wikimedia-recentChanges::before {
+		mask-image: var(--doorswiki-recentchanges-icon);
+	}
+
+	&.mw-ui-icon-wikimedia-editLock::before {
+		mask-image: var(--doorswiki-pencillock-icon);
 	}
 }
 
