@@ -1,5 +1,21 @@
 -- Note: Date must follow UTC. Today's Deals reset at 20:00 UTC.
+-- [[Item Skins]] [[Item Skins/Today's Deals History]]
 return {
+	{
+		year  = 2026,
+		month = 12,
+		day   = 15,
+		skins = {
+			{ item = 'Boxing Gloves', skin = 'Oven Mitts' },
+			{ item = 'Lighter', skin = 'Basic Orange' },
+			{ item = 'Bulklight', skin = 'Basic Red' },
+			{ item = 'Bulklight', skin = 'Log' },
+			{ item = 'Bandage Pack', skin = 'Blood Bag' },
+			{ item = 'Flashlight', skin = 'Basic Magenta' },
+			{ item = 'Boxing Gloves', skin = 'Basic Black' },
+			{ item = 'Boxing Gloves', skin = 'Basic Pink' },
+		}
+	},
 	{
 		year  = 2026,
 		month = 12,

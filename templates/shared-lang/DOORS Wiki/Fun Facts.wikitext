@@ -41,11 +41,21 @@ For a long time of [[The Figure|Figure's]] early history, it actually wasn't det
 | 12=
 [[File:Deathiconwhite.webp|frameless|center|235px|class=notpageimage|link=]] 
 In ''DOORS'', certain [[entities]] trigger unique "death effects" on the [[player]]'s corpse when they kill them.
-For instance, 
-[[Figure]] decapitates the player, while [[Seek]] covers their body in slime, though this is currently bugged and does not appear. Continuing this, [[Eyes]] and [[Alma]] trigger an animation where the player tries to hold their head on before it pops off, and [[Dupe]] drags the player away entirely, leaving no corpse behind.<br/>
+For instance, these include:<br/>
 
-[[Queen Grumble]] and [[Grumble]] split the player in half, [[Gloombats]] lay eggs on their body, and [[Forget-Me-Nots]] cover them in blue flowers and vines.Other effects alter the corpse's appearance or state; [[Bash]] applies a burnt texture, [[The Groundskeeper]] stuffs the corpse into a bag, and [[Surge]] leaves the body with a scorched texture surrounded by sparks.
-Finally, [[Noise]] turns the player's body black with a blue outline and displays 'PAUSED' text nearby.
+[[Figure]] decapitates the player with its head.<br/>
+[[Seek]] covers their body in slime, though this is currently bugged and does not appear.<br/>
+[[Eyes]] and [[Alma]] trigger an animation where the player tries to hold their head on before it pops off.<br/>
+[[Dupe]] drags the player away entirely, leaving no corpse behind.<br/>
+[[Queen Grumble]] and [[Grumble]] split the player in half.<br/>
+[[Gloombats]] lay eggs on their body.<br/>
+[[Forget-Me-Nots]] cover them in blue flowers and vines.<br/>
+[[Bash]] applies a burnt texture.<br/>
+[[Surge]] leaves the body with a scorched texture surrounded by sparks.<br/>
+[[The Groundskeeper]] stuffs the corpse into a bag.<br/>
+[[Noise]] turns the player's body black with a blue outline and displays 'PAUSED' text nearby.<br/>
+
+This is only a handful of entities who have this trait, reskinned and vision entities are not included.
 | 13=
 [[File:HonchoUnknown.png|frameless|center|270px|class=notpageimage|link=]] 
 [[Honcho]] previously did have an actual face, but after years of drinking coffee it burned away as according to the [[terminal]] in [[Executive Office|its office]]. This is likely because its face was made of paper.
@@ -528,7 +538,7 @@ The description for using a [[Crucifix]] on [[Screech]] (being ‘I Hate You’)
 [[File:Visions_text2.png|frameless|center|450px|class=notpageimage|link=]] 
 Before getting their official name, [[Visions]] used to be listed in a floor category called "EVENT". This was however changed to be "VISIONS" as of the [[Cringle's Workshop Event]].
 | 154=
-[[File:Halt render.png|frameless|center|240px|class=notpageimage|link=]] 
+[[File:NewHaltRender.png|frameless|center|240px|class=notpageimage|link=]] 
 Before [[The Hotel+ Update]], you were unable to go to the side of the hallway and wait for him to pass by, but then in [[The Hotel+ Update]], you could go to the side before being fixed in [[The Modifiers Update]] due to the ‘Roundabout’ [[modifier]] being an easy modifier, before eventually getting reworked in [[The Mines Update]].
 | 155=
 [[File:Hotel Closet v2.png|frameless|center|200px|class=notpageimage|link=]] 
@@ -973,9 +983,13 @@ In ''DOORS'', certain [[entities]] like [[Halt]], [[Ransom]], and [[Glitch]] can
 Glitch, however, is far stronger, capable of trapping the player in full hallucinations and fictional visions. If the player dies to Ransom or [[Hijack]] in a vision, Glitch mocks Ransom as a "wannabe" who wants its own vessel, revealing that the player is Glitch's vessel (just as [[Noise]] is Ransom's).
 | 275=
 [[File:HonchoRender.png.png|frameless|center|180px|class=notpageimage|link=]] 
-During the development of [[The Archives]], [[Honcho]] was accidentally leaked in [[Trick or Treat 2025]], who was later revamped in [[The Archives Update|the actual update]]. This is proven as there was [[Honcho Mug|a scrapped mug item]] that appeared in [https://youtu.be/jCSv6L7fov8?t=46 The Archives Trailer], and exploiters were able to obtain the mug and found something interesting. The mug itself had a ‘LoadModule’ and ‘HonchoTask’ attributes, which hinted that Honcho would’ve given you a random task in The Archives, like getting it coffee for example.<br/>
+During the development of [[The Archives]], [[Honcho]] was accidentally leaked in [[Trick or Treat 2025]], who was later revamped in [[The Archives Update|the actual update]]. This is proven with many pieces of evidence, being:<br/>
 
-This, paired with how some of the rooms in The Archives have “Task” in their code names, along with how grabbing and taking item animations were found unused, and how Honcho [https://youtu.be/jCSv6L7fov8?t=71 could be seen wandering The Archives in the trailer], support this theory. Honcho was eventually revamped to only be a boss fight in the [[subfloor]], but it really makes you wonder how Honcho would’ve functioned otherwise.
+A [[Honcho Mug|scrapped mug item]] seen in [https://youtu.be/jCSv6L7fov8?t=46 The Archives Trailer] with there being a 'LoadModule' and 'HonchoTask' attribute seen in the model after exploiters dug into the item. Not only that, but certain rooms in The Archives have "Task" in their code names, along with 'grabbing' and 'taking item' animations found unused that hinted Honcho would randomly appear in rooms and instead, give you a random task in The Archives. Additionally in [https://youtu.be/jCSv6L7fov8?t=71 The Archives Trailer], Honcho could be seen walking in The Archives in a carpet room instead of only being on a metallic floor in its office.<br/>
+
+This is also not to mention how certain assets of The Archives were leaked via a vulnerability in 'ServerStorage' prior to the release, with an animation of Honcho [[:File:Honchograbanimold.gif|grabbing an item]] and [[:File:Honchotakeitem.gif|taking an item]], along [[:File:OldHonchoClientCoffee.mp4|with a video of these two animations in action]], seen with Honcho being able to spawned with completely different behavior. It would spawn in the room after{{Fact}} and would run up to the player before showing a tutorial similar to that in the [[Executive Office]] for the tutorial for [[The Mail Room]]. In [[:File:OldHonchoClientCoffee.mp4|the leaked footage]], it could be seen that it would show a placeholder image of Coffee, the possible tasks that Honcho could have gave you were "Coffee", "Fax", "Printer" and "Shredder", each displaying a different image, all very likely being placeholders.<br/>
+
+All of this evidence support the theory of Honcho being a recurring character instead of a boss character; Honcho was eventually revamped to only be a boss fight in the [[subfloor]], but it really makes you wonder how Honcho would’ve functioned otherwise.
 | 276=
 [[File:AVitaminAndAVial.png|frameless|center|130px|class=notpageimage|link=]] 
 Cancelling the use of a [[Starlight Vial]] still applies the usage cooldown; the same thing applies to [[Vitamins]].

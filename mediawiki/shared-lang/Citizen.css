@@ -147,12 +147,15 @@ html:not(.doorswiki-mood-clientpref-0).skin-theme-clientpref-black {
 }
 
 /* The Hotel theme */
+/*
 :root {
-	--light-bg: url("https://static.wikitide.net/doorswiki/0/08/Seasonal_theme_light_mode_background.webp"); /* [[File:Seasonal_theme_light_mode_background.webp]] */
-	--dark-bg:  url("https://static.wikitide.net/doorswiki/c/cd/Seasonal_theme_dark_mode_background.webp");  /* [[File:Seasonal_theme_dark_mode_background.webp]] */
-	--black-bg: url("https://static.wikitide.net/doorswiki/6/60/Seasonal_theme_black_mode_background.webp"); /* [[File:Seasonal_theme_black_mode_background.webp]] */
+	--light-bg: url("https://static.wikitide.net/doorswiki/0/08/Seasonal_theme_light_mode_background.webp"); [[File:Seasonal_theme_light_mode_background.webp]] 
+	--dark-bg:  url("https://static.wikitide.net/doorswiki/c/cd/Seasonal_theme_dark_mode_background.webp");  [[File:Seasonal_theme_dark_mode_background.webp]] 
+	--black-bg: url("https://static.wikitide.net/doorswiki/6/60/Seasonal_theme_black_mode_background.webp"); [[File:Seasonal_theme_black_mode_background.webp]] 
 }
+*/
 
+:root,
 :root.doorswiki-mood-clientpref-10 {
     --light-bg: url("https://static.wikitide.net/doorswiki/c/c8/Hotel_theme_light_mode_background.webp"); /* [[File:Hotel_theme_light_mode_background.webp]] */
     --dark-bg:  url("https://static.wikitide.net/doorswiki/7/76/Hotel_theme_dark_mode_background.webp");  /* [[File:Hotel_theme_dark_mode_background.webp]]  */
