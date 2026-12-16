@@ -11,6 +11,10 @@
 | The Basements = The_Basements_location,_bottom_floor.png
 | Lore = Asset_painting_room60_spacetime.png
 | Paintings = TallPaintingBro.png
+| Damage = Death_icon.png
+| Health = Health icon.png
+| Revives = RevivesSection.png
+| Cringle's Workshop = LobbyExteriorCringleWorkshop.png
 | {{{1|}}}.png
 }}|600px|link={{{1|}}}|class=featuredimg|alt=Featured image]]</div>
 <div style="position: absolute; top: 15px; text-align: left">

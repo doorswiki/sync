@@ -292,7 +292,7 @@ local function buildSkin(itemName, skinName, skinData)
 						'<div class="skin-text">"' .. (skinData.text or '') .. '"</div>',
 						'<div class="skin-description">' .. (skinData.description or '') .. '</div>',
 						skinData.bundle
-							and '<div class="skin-bundle">[[Item_Skins#Bundles|' .. skinData.bundle .. ' Bundle]]</div>'
+							and '<div class="skin-bundle">[[Bundles#' .. skinData.bundle .. ' Bundle|' .. skinData.bundle .. ' Bundle]]</div>'
 							or '',
 						buildDesigner(skinData.designer),
 					'</div>',

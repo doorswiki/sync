@@ -462,6 +462,10 @@ kbd {
 	}
 }
 
+.mw-protection-indicator-icon--lock {
+	mask-image: var(--doorswiki-lock-icon);
+}
+
 #mw-indicator-mw-helplink a .mw-helplink-icon,
 .citizen-ui-icon.mw-ui-icon-help::before {
     mask-image: var(--doorswiki-help-icon);

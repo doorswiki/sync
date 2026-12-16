@@ -11,4 +11,8 @@
 | {{DOORS Wiki/Featured card|The Basements}}
 | {{DOORS Wiki/Featured card|Lore}}
 | {{DOORS Wiki/Featured card|Paintings}}
+| {{DOORS Wiki/Featured card|Damage}}
+| {{DOORS Wiki/Featured card|Health}}
+| {{DOORS Wiki/Featured card|Revives}}
+| {{DOORS Wiki/Featured card|Cringle's Workshop}}
 }}</div><noinclude><templatestyles src="DOORS Wiki/styles.css"/></noinclude>
