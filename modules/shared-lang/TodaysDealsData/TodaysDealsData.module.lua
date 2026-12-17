@@ -4,6 +4,21 @@ return {
 	{
 		year  = 2026,
 		month = 12,
+		day   = 17,
+		skins = {
+			{ item = 'Flashlight', skin = 'Overgrown' },
+			{ item = 'Shakelight', skin = 'Basic Black' },
+			{ item = 'Boxing Gloves', skin = 'Camo' },
+			{ item = 'Lighter', skin = 'Basic Magenta' },
+			{ item = 'Flashlight', skin = 'PowerUp' },
+			{ item = 'Straplight', skin = 'Basic Magenta' },
+			{ item = 'Shears', skin = 'Basic Orange' },
+			{ item = 'Flashlight', skin = 'Basic Cyan' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
 		day   = 16,
 		skins = {
 			{ item = 'Gold Blaster', skin = 'Holy Handgun' },
