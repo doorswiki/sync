@@ -116,7 +116,10 @@ function normalize_newlines(text : string) : string {
  * - Lines only changed in the repo follow the repo (including deletions).
  * - Lines only changed on the wiki stay as the wiki has them.
  * - Lines changed on both sides are left alone (wiki wins).
- * - Additions at the same spot are combined so both sides keep their new content.
+ * - Additions at the same spot are combined when both sides only added. If the
+ *   repo only added while the wiki rewrote the same region, the wiki wins, so
+ *   upstream lines are not spliced into a page the fork has localized or
+ *   restructured. A wiki-only addition is still kept beside the repo's rewrite.
  */
 export function merge_three_way(base_text : string, repo_text : string, wiki_text : string) : string {
     const base = base_text.split('\n');
@@ -182,8 +185,18 @@ export function merge_three_way(base_text : string, repo_text : string, wiki_tex
             const repo_insert_only = repo_group.every((hunk) => hunk.length === 0);
             const wiki_insert_only = wiki_group.every((hunk) => hunk.length === 0);
 
-            if (repo_insert_only || wiki_insert_only) {
-                // Both sides added content at the same place: keep both.
+            if (repo_insert_only && wiki_insert_only) {
+                // Both sides only added content at the same place: keep both.
+                result.push(...repo_lines, ...wiki_lines);
+            } else if (repo_insert_only) {
+                // The repo only added lines, but the wiki rewrote this region:
+                // keep the wiki's version. Splicing the additions in anyway is
+                // how upstream lines ended up duplicated inside localized pages.
+                result.push(...wiki_lines);
+            } else if (wiki_insert_only) {
+                // The wiki only added lines: keep the repo's rewrite and the
+                // wiki's addition (the wiki's lines alone would drop the base
+                // lines that the repo hunk covers).
                 result.push(...repo_lines, ...wiki_lines);
             } else {
                 // Both sides rewrote the same lines: mind our own business and keep the wiki.

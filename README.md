@@ -279,7 +279,9 @@ When the previously synced revision of the file is available (the action fetches
 | Only the repo changed those lines (edited, deleted, or appended after unchanged lines) | The repo's revision wins, including deletions |
 | Only the wiki changed those lines | The wiki's revision is kept |
 | Both sides changed the same lines | The wiki's revision is kept |
-| Both sides added content at the same place | Both are kept (the repo's lines come first) |
+| Both sides only added content at the same place | Both are kept (the repo's lines come first) |
+| The repo added content while the wiki rewrote the same region | The wiki's revision is kept (no upstream lines are spliced in) |
+| The wiki added content while the repo rewrote the same region | Both are kept (the repo's rewritten lines come first) |
 | Neither side changed | Keeps as is |
 
 Because WikiWire diffs against the previous repo state instead of just the current one, a line that the repo edits or deletes is followed even if that line still exists unchanged on the wiki — as long as the wiki never touched it. Line endings (`\r\n` vs `\n`) are normalized before merging.
