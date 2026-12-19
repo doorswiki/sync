@@ -1,0 +1,14 @@
+{{Lua documentation|See [[Global Lua Modules/I18n]]
+
+== See also ==
+{{#dpl:
+| namespace = {{ns:828}}
+| titlematch = {{BASEPAGENAME}}/%
+| skipthispage = false
+}}
+
+<includeonly>
+[[Category:I18n modules| ]]
+</includeonly><noinclude>
+[[Category:Module documentation]]
+</noinclude>}}

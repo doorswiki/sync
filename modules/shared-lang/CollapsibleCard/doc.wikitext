@@ -1,0 +1,76 @@
+{{documentation|git=true}}
+
+A [[Module:CardLua]] card with a "summary line + expandable detail" shape: header (title + optional description), a collapsible body, and an optional footer that stays visible when collapsed. Falls back to a static card with no collapse affordance when <code><nowiki>content</nowiki></code> is nil or empty.
+
+Required by [[Module:SystemMap]], [[Module:Entity/Commodity/Mining]], [[Module:Entity/Availability]], [[Module:Entity/Blueprints]], [[Module:Entity/Ports/Render]], and [[Module:Entity/Related]]; not invoked from templates.
+
+== For module editors ==
+
+=== API ===
+
+<code><nowiki>p.render(props)</nowiki></code> returns <code><nowiki><templatestyles></nowiki></code> + the card markup.
+
+{| class="wikitable"
+|-
+! Field
+! Type
+! Required
+! Default
+! Description
+|-
+| <code><nowiki>title</nowiki></code>
+| <code><nowiki>string</nowiki></code>
+| Yes
+|
+| Header title. Wikitext allowed.
+|-
+| <code><nowiki>description</nowiki></code>
+| <code><nowiki>string</nowiki></code>
+| No
+|
+| Secondary line under the title.
+|-
+| <code><nowiki>eyebrow</nowiki></code>
+| <code><nowiki>string</nowiki></code>
+| No
+|
+| One line above the title naming the level above (e.g. "UEE space").
+|-
+| <code><nowiki>content</nowiki></code>
+| <code><nowiki>string</nowiki></code>
+| No
+|
+| Body content. Nil/empty forces the static variant regardless of <code><nowiki>collapsible</nowiki></code>.
+|-
+| <code><nowiki>footer</nowiki></code>
+| <code><nowiki>string</nowiki></code>
+| No
+|
+| Attribution/metadata line, always visible, outside the <code><nowiki><details></nowiki></code> body.
+|-
+| <code><nowiki>open</nowiki></code>
+| <code><nowiki>boolean</nowiki></code>
+| No
+| <code><nowiki>false</nowiki></code>
+| Starts expanded.
+|-
+| <code><nowiki>collapsible</nowiki></code>
+| <code><nowiki>boolean</nowiki></code>
+| No
+| <code><nowiki>true</nowiki></code>
+| <code><nowiki>false</nowiki></code> forces the static variant even with <code><nowiki>content</nowiki></code>: the body still renders, always visible, just without a collapse toggle; it is not dropped.
+|-
+| <code><nowiki>class</nowiki></code>
+| <code><nowiki>string</nowiki></code>
+| No
+|
+| Extra class appended to the card root.
+|}
+
+=== Gotchas ===
+
+The collapsible variant composes [[Module:Details]] (so the <code><nowiki><details></nowiki></code>/<code><nowiki><summary></nowiki></code> markup survives MediaWiki's sanitizer) with <code><nowiki>CardLua.renderHeaderContent</nowiki></code> in the summary and a chevron; the static variant uses <code><nowiki>CardLua.renderHeader</nowiki></code> directly, so its header carries no interactive class and gets no hover/active affordance. Both variants pass <code><nowiki>footer</nowiki></code> straight to <code><nowiki>CardLua.render</nowiki></code>, which places it outside the collapsible body, so it renders identically (and stays visible) in either case.
+
+=== Styles ===
+
+[[Module:CollapsibleCard/styles.css]] adds only the collapse-specific styling (interactive header cursor/hover/active, chevron rotate-on-open); the card shell, header row, content border, and footer come from [[Module:CardLua/styles.css]], loaded by <code><nowiki>CardLua.render</nowiki></code>. The chevron uses the Citizen skin's <code><nowiki>citizen-ui-icon mw-ui-icon-wikimedia-collapse</nowiki></code> class.

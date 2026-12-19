@@ -1,0 +1,256 @@
+.t-hierarchy-map {
+	max-width: 100%;
+	/*margin: 1em 0;*/
+	color: var(--color-base);
+}
+
+.t-hierarchy-map__scroll {
+	--t-hierarchy-map-track: 32px;
+	--t-hierarchy-map-centre: 16px;
+	overflow-x: auto;
+	padding: var(--space-md) var(--space-sm) var(--space-sm);
+	scrollbar-width: thin;
+}
+
+.t-hierarchy-map__rail {
+	position: relative;
+	display: flex;
+	align-items: flex-start;
+	gap: var(--space-md);
+	width: max-content;
+	min-width: 100%;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.t-hierarchy-map__rail > .t-hierarchy-map__item:not(:last-child)::after {
+	position: absolute;
+	top: var(--t-hierarchy-map-centre);
+	left: var(--t-hierarchy-map-centre);
+	right: calc(0px - var(--space-md) - var(--t-hierarchy-map-centre));
+	height: 1px;
+	background: var(--border-color-base);
+	content: '';
+}
+
+.t-hierarchy-map__item {
+	position: relative;
+	flex: 1 1 0;
+	min-width: 7.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.t-hierarchy-map__item--has-children::before {
+	position: absolute;
+	top: var(--t-hierarchy-map-track);
+	bottom: var(--space-sm);
+	left: var(--t-hierarchy-map-centre);
+	width: 1px;
+	background: var(--border-color-base);
+	content: '';
+}
+
+.t-hierarchy-map__node {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-xxs);
+}
+
+.t-hierarchy-map__glyph {
+	display: flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	inline-size: var(--t-hierarchy-map-track);
+	block-size: var(--t-hierarchy-map-track);
+}
+
+.t-hierarchy-map__glyph--image {
+	overflow: visible;
+}
+
+.t-hierarchy-map__glyph--image img {
+	display: block;
+	max-width: none;
+	object-fit: contain;
+}
+
+.t-hierarchy-map__disc {
+	display: block;
+	width: 20px;
+	height: 20px;
+	border-radius: var(--border-radius-circle, 50%);
+	box-shadow: 0 0 0 3px var(--color-surface-1, var(--background-color-base, #fff));
+	background: radial-gradient(circle at 32% 28%, #f8e9a5, #d9ad3c 58%, #9b6e20);
+}
+
+.t-hierarchy-map__item--central > .t-hierarchy-map__node .t-hierarchy-map__disc {
+	width: 28px;
+	height: 28px;
+	background: radial-gradient(circle at 38% 32%, #fff4bd, #f2c84b 55%, #d98a20 100%);
+	box-shadow: 0 0 0 3px var(--color-surface-1, var(--background-color-base, #fff)), 0 0 12px rgb(242 200 75 / 35%);
+}
+
+.t-hierarchy-map__label {
+	display: flex;
+	flex-direction: column;
+}
+
+.t-hierarchy-map__name {
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-medium, 600);
+	line-height: var(--line-height-small, 1.3);
+}
+
+.t-hierarchy-map__name a {
+	/*color: var(--color-progressive, #36c);*/
+	text-decoration: none;
+}
+
+.t-hierarchy-map__name a:hover {
+	text-decoration: underline;
+}
+
+.t-hierarchy-map__desig {
+	overflow-wrap: anywhere;
+	color: var(--color-subtle, #54595d);
+	/* font-family: var(--font-family-monospace, monospace); */
+	font-size: var(--font-size-x-small, 0.75rem);
+	line-height: var(--line-height-x-small, 1.3);
+}
+
+.t-hierarchy-map__children {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-xxs);
+	margin: var(--space-xs) 0 0;
+	padding: 0 0 0 var(--t-hierarchy-map-track);
+	list-style: none;
+}
+
+/* .t-hierarchy-map__children::before {
+	position: absolute;
+	top: 0;
+	bottom: var(--space-xs);
+	left: calc(var(--t-hierarchy-map-track) / 2);
+	width: 1px;
+	background: var(--border-color-base);
+	content: '';
+} */
+
+.t-hierarchy-map__children > .t-hierarchy-map__item {
+	flex: none;
+	min-width: 0;
+	width: 100%;
+}
+
+.t-hierarchy-map__children > .t-hierarchy-map__item:last-child {
+	transform: translateY(4px);
+}
+
+.t-hierarchy-map__children > .t-hierarchy-map__item::after {
+	position: absolute;
+	top: 16px;
+	right: auto;
+	left: calc(0px - var(--t-hierarchy-map-track) / 2);
+	width: calc(var(--t-hierarchy-map-track) / 2);
+	height: 1px;
+	background: var(--border-color-base);
+	content: '';
+}
+
+.t-hierarchy-map__children > .t-hierarchy-map__item::before {
+	display: none;
+}
+
+.t-hierarchy-map__children .t-hierarchy-map__node {
+	flex-direction: row;
+	align-items: center;
+	gap: var(--space-xxs);
+}
+
+.t-hierarchy-map__children .t-hierarchy-map__glyph {
+	inline-size: var(--t-hierarchy-map-track);
+	block-size: var(--t-hierarchy-map-track);
+}
+
+.t-hierarchy-map__children .t-hierarchy-map__glyph img {
+	max-width: 18px;
+	max-height: 18px;
+}
+
+.t-hierarchy-map__children .t-hierarchy-map__disc {
+	width: 14px;
+	height: 14px;
+}
+
+.t-hierarchy-map__children .t-hierarchy-map__label {
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: baseline;
+	column-gap: var(--space-xs);
+	max-width: 14rem;
+}
+
+.t-hierarchy-map-error {
+	padding: var(--space-sm, 0.75em);
+	border: 1px solid var(--border-color-warning, #a66a00);
+	border-radius: var(--border-radius-base, 0.25rem);
+	background: var(--background-color-warning-subtle, #fff8db);
+}
+
+@media (max-width: 720px) {
+	.t-hierarchy-map__scroll {
+		overflow-x: visible;
+	}
+
+	.t-hierarchy-map__rail {
+		flex-direction: column;
+		gap: var(--space-xs);
+		width: auto;
+	}
+
+	.t-hierarchy-map__rail > .t-hierarchy-map__item:not(:last-child)::after {
+		top: var(--t-hierarchy-map-centre);
+		right: auto;
+		bottom: calc(0px - var(--space-xs) - var(--t-hierarchy-map-centre));
+		left: var(--t-hierarchy-map-centre);
+		width: 1px;
+		height: auto;
+	}
+
+	.t-hierarchy-map__item {
+		flex: none;
+		min-width: 0;
+	}
+
+	.t-hierarchy-map__item--has-children::before {
+		display: none;
+	}
+
+	.t-hierarchy-map__item--main > .t-hierarchy-map__node {
+		flex-direction: row;
+		align-items: center;
+		gap: var(--space-xxs);
+	}
+
+	.t-hierarchy-map__item--main > .t-hierarchy-map__node .t-hierarchy-map__label {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: var(--space-xs);
+	}
+
+	.t-hierarchy-map__children {
+		position: relative;
+		margin-top: var(--space-xxs);
+		padding-left: var(--t-hierarchy-map-track);
+	}
+}

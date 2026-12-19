@@ -1,0 +1,66 @@
+<div style="border:1px solid; border-radius: 5px; padding: 0 5px;">
+<div style="line-height: 1; border-bottom:1px solid #5556">
+<span style="font-size:1.5em">[[File:Documentation_icon.svg|70px|link=|alt=|class=nomobile]] '''Module Documentation'''</span>
+<span style="float:right">&#x5b;[[Module:ModifierData/doc|view]] &#124; [[Module talk:ModifierData/doc|talk]] &#124; [[Special:EditPage/Module:ModifierData/doc|edit]] &#124; [[Special:PageHistory/Module:ModifierData/doc|history]] &#124; [[Special:Purge/Module:ModifierData/doc|purge]]&#x5d;</span>
+</div>
+<div style="padding:.5em; margin:0">
+:This is the documentation for [[Module:ModifierData]].
+:Color data is managed at [[Module:ObjectData]].
+
+'''Data Structure and Fields'''
+<syntaxhighlight lang=lua style="margin: 0">
+Challenge = { -- Modifiers section start
+	
+{ -- Modifier entry start
+
+	-- Exact ingame title
+	title = 'ADMIN PANEL',
+	
+	-- Description of what the modifier does
+	description = 'Spawn entities, items, and troll your friends! Cannot gain progression while enabled.',
+	
+	-- List of requirements needed to unlock the modifier
+	requirements = {
+		'{{obj|Hotel Hell}}'
+	}, -- or nil
+	-- It really should be a string but to make it future proof its a table
+	
+	-- Floor the modifier is exclusive to
+	exclusive = nil, -- or 'The Hotel'
+	
+	-- Knob gain modifier
+	-- Set to 'false' if a modifier disables knob gain altogether
+	-- Set to 'nil' if knob gain is unknown (for upcoming modifiers)
+	knobs = -999,
+	
+	-- Whether the modifier allows usage of Rift
+	rift = false,
+	
+	-- Whether the modifier allows obtaining Achievements
+	progress = false,
+	
+	-- Used to connect related modifiers together in a group
+	-- Use 'start' for the first modifier
+	-- Use 'continue' for modifier(s) in the middle
+	-- Use 'end' for the last modifier
+	-- Use nil for ungrouped modifiers
+	group = nil,
+	
+	-- Reason for removal, only add in removed category
+	reason = '[[This Update]] doomed us all'
+	
+}, -- Modifier entry end
+
+... -- Continue adding modifiers falling under this section using exact same entry structure
+
+}, -- Modifiers section end
+
+... -- Continue adding modifier sections
+</syntaxhighlight>
+
+</div>
+
+<div class="article-table documentation" style="padding:.5em; border-top:1px solid #5556">The above data is used by [[Module:ModifierList]] to generate the modifier list and related information.
+</div>
+
+</div>

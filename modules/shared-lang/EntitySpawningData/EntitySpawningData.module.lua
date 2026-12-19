@@ -1,0 +1,1648 @@
+-- [[Module:EntitySpawningData]]
+-- Data source for entity spawning sections and location entity lists.
+-- Edit this module directly; display modules load it with mw.loadData.
+--
+-- How to add/edit an entity:
+--   ['Entity Name'] = {
+--       floors = {           -- floors the entity appears in (shown in Floors tab)
+--           'The Hotel',
+--           'The Mines',
+--       },
+--       locations = {        -- specific locations/rooms (shown in Locations tab)
+--           'The Library',
+--       },
+--       visions = {          -- visions/modes the entity appears in (shown in Visions tab)
+--           'Super Hard Mode',
+--       },
+--   },
+--
+-- Notes:
+--   * Use exact page names as they appear on the wiki.
+--   * Only include fields that apply; empty/unused fields can be omitted.
+--   * Floors should usually be from the canonical list below.
+--   * Visions should usually be from visionNames below.
+
+
+local entities = {
+	['A-120'] = {
+		visions = {
+			'The Rooms',
+			'Chaos Mode'
+		},
+	},
+	['A-60'] = {
+		visions = {
+			'The Rooms',
+			'Chaos Mode'
+		},
+	},
+	['A-90'] = {
+		visions = {
+			'The Rooms',
+			'Trick or Treat',
+			'BATTLE Mode',
+			'Chaos Mode'
+		},
+	},
+	['AR0xMBUSH'] = {
+		floors = {
+			'The Backdoor',
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'The Hotel',
+			'The Mines',
+			'The Backdoor',
+			'The Outdoors',
+			'The Archives',
+			'The Stairwell'
+		},
+		visions = {
+			'The Rooms',
+			'Retro Mode',
+			'Trick or Treat',
+			'Cringle\'s Workshop',
+			'Endless Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Alma'] = {
+		floors = {
+			'The Archives'
+		},
+		locations = {
+			'Sector Exits',
+			'Z-50',
+			'Metro Station',
+			'Post-Mail Room'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Ambush'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'The Mines',
+			'The Basements',
+			'The Sewers',
+			'The Railway Station',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'Hotel-',
+			'BATTLE Mode',
+			'Rush Mode',
+			'Super Hard Mode',
+			'Cringle\'s Workshop',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Bash'] = {
+		floors = {
+			'The Archives'
+		},
+	},
+	['Bat Caw'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Blitz'] = {
+		floors = {
+			'The Backdoor'
+		},
+		visions = {
+			'Trick or Treat',
+			'BATTLE Mode',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Bob'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'Jeff Shop',
+			'The Mines',
+			'The Sewers',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Chaos Mode'
+		},
+	},
+	['Bramble'] = {
+		floors = {
+			'The Outdoors'
+		},
+		locations = {
+			'The Hedge Maze'
+		},
+		visions = {
+			'Chaos Mode'
+		},
+	},
+	['Butler Honcho'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Caw'] = {
+		floors = {
+			'The Outdoors'
+		},
+		locations = {
+			'The Small Courtyard'
+		},
+		visions = {
+			'Trick or Treat',
+			'The Candy Vault'
+		},
+	},
+	['Chair Talker'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Charles'] = {
+		floors = {
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'The Courtyard',
+			'The Library',
+			'The Reception',
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Dining Hall',
+			'The Ruins'
+		},
+	},
+	['Chef Cobbler'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Cobbler'] = {
+		floors = {
+			'The Stairwell'
+		},
+		locations = {
+			'Cobbler\'s Shop',
+			'The Beginning Staircase',
+			'Depot Stations'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Creak'] = {
+		floors = {
+			'The Stairwell'
+		},
+		locations = {
+			'Cobbler\'s Shop',
+			'The Beginning Staircase',
+			'Depot Stations'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Cringle'] = {
+		visions = {
+			'Cringle\'s Workshop',
+			'The Candy Vault'
+		},
+	},
+	['Crying Girl'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Custom Entities'] = {
+		floors = {
+			'The Backdoor',
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+	},
+	['Dam Seek'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['Drakobloxxers'] = {
+		visions = {
+			'Retro Mode',
+			'Chaos Mode'
+		},
+	},
+	['Dread'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Courtyard',
+			'The Library',
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Adit',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Woods',
+			'The Sewage Pipes',
+			'The Dam',
+			'The Bridges',
+			'The Ruins'
+		},
+		visions = {
+			'Trick or Treat',
+			'BATTLE Mode',
+			'Cringle\'s Workshop',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Drone'] = {
+		floors = {
+			'The Archives'
+		},
+		locations = {
+			'The Mail Room',
+			'Post-Mail Room'
+		},
+		visions = {
+			'The Candy Vault',
+			'Trick or Treat'
+		},
+	},
+	['Dupe'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'The Greenhouse',
+			'The Mines',
+			'The Sewers',
+			'The Railway Station'
+		},
+		visions = {
+			'Trick or Treat',
+			'BATTLE Mode',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Egocentric Portrait'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['El Goblino'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'Jeff Shop',
+			'The Mines',
+			'The Sewers',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Chaos Mode'
+		},
+	},
+	['Eyes'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Courtyard',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'The Mines',
+			'The Basements',
+			'The Sewers',
+			'The Railway Station',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Eyestalk'] = {
+		floors = {
+			'The Outdoors'
+		},
+		locations = {
+			'The Clearing'
+		},
+	},
+	['Fih'] = {
+		floors = {
+			'The Archives'
+		},
+		locations = {
+			'Sector Entrance'
+		},
+	},
+   ['Flies'] = {
+       floors = {
+           'The Hotel',
+           'The Mines',
+           'The Archives',
+           'The Outdoors',
+           'The Stairwell'
+       },
+       visions = {
+           'The Candy Vault',
+           'Cringle\'s Workshop',
+			'Trick or Treat',
+			'Super Hard Mode',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode',
+			'BATTLE Mode'
+       },
+   },
+	['Forget-Me-Not'] = {
+		floors = {
+			'The Archives'
+		},
+		locations = {
+			'Metro Station'
+		},
+	},
+	['Frozen Ambush'] = {
+		visions = {
+			'Cringle\'s Workshop'
+		},
+	},
+	['Giggle'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'The Mines',
+			'The Sewers',
+			'The Railway Station'
+		},
+		visions = {
+			'BATTLE Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Glitch'] = {
+		floors = {
+			'The Backdoor',
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'Elevator',
+			'The Courtyard',
+			'The Library',
+			'The Reception',
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Adit',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Sewage Pipes',
+			'The Bridges',
+			'The Ruins',
+			'The Small Courtyard'
+		},
+		visions = {
+			'The Rooms',
+			'Retro Mode',
+			'Super Hard Mode',
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Cringle\'s Workshop',
+			'Endless Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Gloombat'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'The Mines',
+			'The Sewers',
+			'The Railway Station'
+		},
+		visions = {
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Grampy'] = {
+		floors = {
+			'The Outdoors'
+		},
+		locations = {
+			'The Mill'
+		},
+		visions = {
+			'Trick or Treat',
+			'The Candy Vault'
+		},
+	},
+	['Greed'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Grumble'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'The Mines',
+			'The Nest'
+		},
+	},
+	['Gween Cringle'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Halt'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'The Mines',
+			'The Dining Hall',
+			'The Bridges'
+		},
+		visions = {
+			'Hotel-',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Haste'] = {
+		floors = {
+			'The Backdoor'
+		},
+		locations = {
+			'The Rear Entryway',
+			'The Vestibule'
+		},
+	},
+	['Healed Groundskeeper'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Hide'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Library',
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'The Mines',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Adit',
+			'The Railway Station',
+			'The Sewage Pipes',
+			'The Dam',
+			'The Bridges',
+			'The Ruins'
+		},
+		visions = {
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Cringle\'s Workshop',
+			'Endless Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Hijack'] = {
+		floors = {
+			'The Stairwell'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Honcho'] = {
+		floors = {
+			'The Archives'
+		},
+		locations = {
+			'Executive Office',
+			'The Mail Room',
+			'Post-Mail Room',
+			'Z-50',
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Jack'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Courtyard',
+			'The Library',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Adit',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Sewage Pipes',
+			'The Bridges',
+			'The Ruins'
+		},
+		visions = {
+			'Super Hard Mode',
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Cringle\'s Workshop',
+			'Endless Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Jack-o\'-Lantern'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Jeep Seek'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Jeff'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'Jeff Shop',
+			'The Mines',
+			'The Sewers',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'Super Hard Mode',
+			'Chaos Mode'
+		},
+	},
+	['Jeff the Killer'] = {
+		visions = {
+			'Super Hard Mode',
+			'Chaos Mode'
+		},
+	},
+	['John Doe Figure'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Krampus Figure'] = {
+		visions = {
+			'Cringle\'s Workshop'
+		},
+	},
+	['Lil Treat'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Lookman'] = {
+		floors = {
+			'The Backdoor'
+		},
+		visions = {
+			'Trick or Treat',
+			'BATTLE Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Louie'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'Jeff Shop',
+			'The Mines',
+			'The Nest',
+			'The Sewers',
+			'The Woods',
+			'The Dam'
+		},
+		visions = {
+			'Rush Mode',
+			'Daily Runs'
+		},
+	},
+	['Maid Alma'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Mandrake'] = {
+		floors = {
+			'The Outdoors'
+		},
+		locations = {
+			'The Small Courtyard'
+		},
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Meld'] = {
+		floors = {
+			'The Stairwell'
+		},
+		locations = {
+			'Depot Stations'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Monument'] = {
+		floors = {
+			'The Outdoors'
+		},
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Moonlight'] = {
+		floors = {
+			'Lobby',
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Courtyard',
+			'The Library',
+			'The Reception',
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Adit',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Woods',
+			'The Sewage Pipes',
+			'The Dam',
+			'The Bridges',
+			'Mid-Run Rift',
+			'The Ruins'
+		},
+		visions = {
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Retro Mode',
+			'Endless Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Noise'] = {
+		floors = {
+			'The Stairwell'
+		},
+		locations = {
+			'Depot Stations'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Noob Figure'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Pink Light'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Portrait'] = {
+		floors = {
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'The Courtyard',
+			'The Library',
+			'The Reception',
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Dining Hall',
+			'The Ruins',
+			'Sector Exits',
+			'Archival Storage',
+			'Z-50',
+			'Metro Station'
+		},
+		visions = {
+			'Trick or Treat',
+			'The Candy Vault'
+		},
+	},
+	['Princess Sally'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Pumpdrake'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Pumpkin Stem'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Queen Grumble'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'The Mines',
+			'The Nest',
+			'The Sewers',
+			'The Caverns',
+			'The Woods',
+			'The Sewage Pipes'
+		},
+	},
+	['RNIUSHCg=='] = {
+		floors = {
+			'The Backdoor',
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'The Hotel',
+			'The Mines',
+			'The Backdoor',
+			'The Outdoors',
+			'The Archives',
+			'The Stairwell'
+		},
+		visions = {
+			'The Rooms',
+			'Retro Mode',
+			'Trick or Treat',
+			'Cringle\'s Workshop',
+			'Endless Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Ransom'] = {
+		floors = {
+			'The Archives',
+			'The Stairwell'
+		},
+		locations = {
+			'Archival Storage',
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Red Light'] = {
+		floors = {
+			'The Hotel',
+			'The Mines',
+			'Floor 3'
+		},
+		locations = {
+			'Floor 3'
+		},
+	},
+	['Retro Ambush'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro Bob'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro El Goblino'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro Eyes'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro Figure'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro Jeff'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro Rush'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Retro Screech'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Revenant Interface Program'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Rush'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Hotel',
+			'The Greenhouse',
+			'The Mines',
+			'The Basements',
+			'The Sewers',
+			'The Railway Station',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'Super Hard Mode',
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Rush Ambush'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Blitz'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Clones'] = {
+		visions = {
+			'Super Hard Mode',
+			'Chaos Mode'
+		},
+	},
+	['Rush Dread'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Dupe'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Eyes'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Figure'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Halt'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Jack'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Lookman'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Sally'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Screech'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Seek'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rush Timothy'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['Rushing Light'] = {
+		visions = {
+			'Rush Mode'
+		},
+	},
+	['SCJVEREECH'] = {
+		floors = {
+			'The Backdoor',
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'The Hotel',
+			'The Mines',
+			'The Backdoor',
+			'The Outdoors',
+			'The Archives',
+			'The Stairwell'
+		},
+		visions = {
+			'The Rooms',
+			'Retro Mode',
+			'Trick or Treat',
+			'Cringle\'s Workshop',
+			'Endless Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Sadako Hijack'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Sadako Noise'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Sally'] = {
+		floors = {
+			'The Hotel'
+		},
+		locations = {
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'The Basements',
+			'The Ruins'
+		},
+		visions = {
+			'Trick or Treat',
+			'Hotel-',
+			'Rush Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Scarfed Sally'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Scarfless Grampy'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Screech'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Railway Station',
+			'The Ruins'
+		},
+		visions = {
+			'Retro Mode',
+			'Trick or Treat',
+			'Hotel-',
+			'BATTLE Mode',
+			'Cringle\'s Workshop',
+			'Rush Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Scribbles'] = {
+		floors = {
+			'The Archives'
+		},
+	},
+	['Seek'] = {
+		floors = {
+			'The Lobby',
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Electrical Room',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Mines',
+			'The Sewers',
+			'The Caverns',
+			'The Woods',
+			'The Sewage Pipes',
+			'The Dam'
+		},
+		visions = {
+			'Super Hard Mode',
+			'Hotel-',
+			'Cringle\'s Workshop',
+			'Rush Mode',
+			'Chaos Mode',
+			'Retro Mode'
+		},
+	},
+	['Seek Eyes'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		visions = {
+			'Super Hard Mode',
+			'Cringle\'s Workshop',
+			'Chaos Mode',
+			'Rush Mode'
+		},
+	},
+	['Seek Hands'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Grand Hallway',
+			'The Dam'
+		},
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Seek Sludge'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'The Dam'
+		},
+	},
+	['Seek Worm'] = {
+		floors = {
+			'The Mines'
+		},
+		locations = {
+			'The Dam'
+		},
+	},
+	['Seeking Wall'] = {
+		visions = {
+			'Retro Mode'
+		},
+	},
+	['Sir Abe C. II'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Snare'] = {
+		floors = {
+			'The Hotel',
+			'The Outdoors'
+		},
+		locations = {
+			'The Courtyard',
+			'The Hotel',
+			'The Greenhouse',
+			'The Mines',
+			'The Small Courtyard',
+			'The Clearing'
+		},
+		visions = {
+			'Trick or Treat',
+			'BATTLE Mode',
+			'The Candy Vault',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Snow Seek'] = {
+		visions = {
+			'Cringle\'s Workshop'
+		},
+	},
+	['Socker'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Soyjack'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Starlight'] = {
+		floors = {
+			'Lobby',
+			'The Backdoor',
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'Elevator',
+			'The Reception',
+			'The Electrical Room',
+			'The Hotel',
+			'The Greenhouse',
+			'The Mines',
+			'The Sewers',
+			'The Adit',
+			'The Woods',
+			'Mid-Run Rift',
+			'The Ruins',
+			'The Mail Room',
+			'The Rear Entryway',
+			'The Vestibule',
+			'Sector Exits',
+			'Archival Storage',
+			'Z-50',
+			'Cobbler\'s Shop',
+			'Post-Mail Room'
+		},
+		visions = {
+			'Trick or Treat',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'BATTLE Mode'
+		},
+	},
+	['Stem'] = {
+		floors = {
+			'The Stairwell'
+		},
+		locations = {
+			'Cobbler\'s Shop',
+			'Depot Stations'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Subspace Tripmine'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Subzero Screech'] = {
+		visions = {
+			'Cringle\'s Workshop'
+		},
+	},
+	['Surge'] = {
+		floors = {
+			'The Outdoors'
+		},
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Teller'] = {
+		floors = {
+			'The Archives'
+		},
+	},
+	['The Figure'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Library',
+			'The Electrical Room',
+			'The Hotel',
+			'The Mines',
+			'The Sewers',
+			'The Shafts'
+		},
+		visions = {
+			'Super Hard Mode',
+			'Hotel-',
+			'Retro Mode',
+			'Cringle\'s Workshop',
+			'Rush Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['The Grimkeeper'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['The Groundskeeper'] = {
+		floors = {
+			'The Outdoors'
+		},
+		locations = {
+			'The Clearing',
+			'The Hedge Maze'
+		},
+		visions = {
+			'Trick or Treat',
+			'The Candy Vault',
+			'Chaos Mode'
+		},
+	},
+	['The World Lotus'] = {
+		floors = {
+			'The Hotel',
+			'The Archives',
+			'The Outdoors',
+			'The Mines',
+			'The Stairwell'
+		},
+		locations = {
+			'The Courtyard',
+			'The Hotel',
+			'Jeff Shop',
+			'The Mines',
+			'The Hedge Maze'
+		},
+		visions = {
+			 'Trick or Treat'
+		},
+	},
+	['The World Pumpkin'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Timothy'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Library',
+			'The Reception',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Adit',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Sewage Pipes',
+			'The Dam',
+			'The Bridges',
+			'The Ruins'
+		},
+		visions = {
+			'Trick or Treat',
+			'Hotel-',
+			'Cringle\'s Workshop',
+			'Rush Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Endless Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Treaters'] = {
+		visions = {
+			'Trick or Treat',
+			'The Candy Vault'
+		},
+	},
+	['Void'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'Elevator',
+			'The Courtyard',
+			'The Library',
+			'The Reception',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Adit',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Sewage Pipes',
+			'The Bridges',
+			'The Ruins'
+		},
+		visions = {
+			'Trick or Treat',
+			'BATTLE Mode',
+			'Rush Mode',
+			'The Candy Vault',
+			'Super Hard Mode',
+			'Endless Mode',
+			'Daily Runs',
+			'Chaos Mode'
+		},
+	},
+	['Weavelings'] = {
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Weirdcore Eye'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Weirdcore Void'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Weirdo'] = {
+		floors = {
+			'The Hotel',
+			'The Mines'
+		},
+		locations = {
+			'The Courtyard',
+			'The Library',
+			'The Grand Hallway',
+			'The Hotel',
+			'The Greenhouse',
+			'The Infirmary',
+			'Jeff Shop',
+			'The Mines',
+			'The Basements',
+			'The Nest',
+			'The Sewers',
+			'The Shafts',
+			'The Caverns',
+			'The Dining Hall',
+			'The Railway Station',
+			'The Sewage Pipes',
+			'The Bridges',
+			'The Ruins'
+		},
+		visions = {
+			'Hotel-'
+		},
+	},
+	['Witch Grampy'] = {
+		visions = {
+			'Trick or Treat'
+		},
+	},
+}
+
+local locations = { -- optional curated overrides for location cards; used before bucket:Location
+	-- ['Location Name'] = { title = 'Display Name', image = 'File:Example.png' },
+	['The Shafts'] = { title = 'The Generator Cave', image = '' }
+
+}
+
+local visions = { -- optional curated overrides for vision icons; used before bucket:Vision
+	-- ['Vision Name'] = { image = 'File:Example.png' },
+
+}
+
+
+local visionNames = { -- canonical vision names (order controls Visions tab)
+	'BATTLE Mode',
+	'Cringle\'s Workshop',
+	'Endless Mode',
+	'Hotel-',
+	'Retro Mode',
+	'Rush Mode',
+	'Super Hard Mode',
+	'The Candy Vault',
+	'The Rooms',
+	'Trick or Treat',
+	'Chaos Mode',
+	'Daily Runs'
+}
+local floors = { -- canonical floor names (order controls Floors tab)
+	'The Hotel',
+	'The Mines',
+	-- 'Floor 3',
+	'The Backdoor',
+	'The Archives',
+	'The Outdoors',
+	'The Stairwell'
+}
+
+return { entities = entities, locations = locations, visions = visions, floors = floors, visionNames = visionNames }

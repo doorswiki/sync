@@ -1,0 +1,17 @@
+See [[Global Lua Modules/Entrypoint]]
+
+<dl>
+<dt>Subpages</dt>
+{{#dpl:
+| namespace = {{ns:828}}
+| titlematch = {{BASEPAGENAME}}/%
+| skipthispage = false
+}}
+</dl>
+
+<includeonly>
+<!-- Categories for the module itself -->
+[[Category:Modules]]
+</includeonly><noinclude>
+[[Category:Module documentation]]
+</noinclude>

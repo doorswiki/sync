@@ -1,0 +1,3 @@
+{{#floatingui:}}{{#invoke:Entity spawning|main}}<!--
+
+--><loggedin>''[[Module:EntitySpawningData|<span style="opacity: 70%; font-size: var(--font-size-small); float: right">Edit data</span>]]''</loggedin>

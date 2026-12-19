@@ -1,0 +1,19 @@
+<includeonly>{{#invoke:BigNavpills|navpills}}</includeonly><noinclude>{{BigNavpills
+|image1 = Fih render.png
+| page1 = Rush
+| desc1 = A Chinatown spin to Bloxburg
+|image2 = Fih render.png
+| page2 = Fih
+|image3 = Figure render.png
+| page3 = Figure
+|image4 = Ambush sprite.png
+| page4 = Ambush
+|image5 = Seek render.png
+| page5 = Seek
+|image6 = The Groundskeeper render.png
+| page6 = Groundskeeper
+|image7 = Fih render.png
+| page7 = Fih
+|image8 = Fih render.png
+| page8 =Fih
+}}</noinclude>

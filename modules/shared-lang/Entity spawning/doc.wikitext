@@ -1,0 +1,7 @@
+<noinclude>{{Documentation subpage}}
+Unified module for the Spawning section on entity pages. Data comes from [[Module:EntitySpawningData]].
+* <code>{{#invoke:Entity spawning|main}}</code> — renders the full Locations/Floors/Visions tabber (via [[Template:Entity spawning]])
+* <code>{{#invoke:Entity spawning|floors}}</code> — renders only the styled floor indicators (via [[Template:Entity floor spawning]])
+* <code>{{#invoke:Entity spawning|visions}}</code> — renders only the styled vision indicators (via [[Template:Entity vision spawning]])
+Optional <code>page=</code> overrides the current page. Styling: [[Template:Entity floor spawning/styles.css]].
+</noinclude>

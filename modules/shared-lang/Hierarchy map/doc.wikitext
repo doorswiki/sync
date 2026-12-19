@@ -1,0 +1,66 @@
+This module powers the hierarchy visualisation rendered by <code><nowiki>{{#invoke:Hierarchy map|main}}</nowiki></code>. It displays a series of main entries in a horizontal rail, with optional images, subtitles, and nested child entries beneath each main entry. Entries can link to their corresponding wiki pages.
+
+The module is adapted from the [https://starcitizen.tools/Template:System_map system-map implementation] on the Star Citizen Wiki, with modifications to support a general-purpose hierarchy of entries rather than a star system's orbital arrangement.
+
+Editors can invoke the module directly through <code><nowiki>{{#invoke:Hierarchy map|main}}</nowiki></code> or use a wrapper template.
+
+== For module editors ==
+
+=== Architecture ===
+
+* <code>[[Module:Hierarchy map]]</code> contains the rendering logic, argument parsing, and HTML generation.
+* <code>[[Module:Hierarchy map/styles.css]]</code> provides the styling for the hierarchy visualisation, loaded through the TemplateStyles extension.
+
+Unlike the original Star Citizen system map, this implementation does not require separate data, renderer, or JSON modules. Entries are supplied directly through the invocation's arguments and rendered dynamically.
+
+=== Parameters ===
+
+The module accepts numbered arguments for main entries and their children.
+
+==== Main entries ====
+
+* <code><nowiki>mainN</nowiki></code>: The entry's displayed name.
+* <code><nowiki>mainN-image</nowiki></code>: The entry's image filename.
+* <code><nowiki>mainN-imageClass</nowiki></code>: The class to add into the entry's image.
+* <code><nowiki>mainN-link</nowiki></code>: The page to which the entry links. Defaults to the entry's name.
+* <code><nowiki>subtitleN</nowiki></code>: An optional subtitle displayed beneath the entry's name.
+
+==== Child entries ====
+
+* <code><nowiki>subN-M</nowiki></code>: The child's displayed name, where <code>N</code> identifies its parent main entry and <code>M</code> identifies the child.
+* <code><nowiki>subN-Mimage</nowiki></code>: The child's image filename.
+* <code><nowiki>subN-imageClass</nowiki></code>: The class to add into the child's image.
+* <code><nowiki>subN-M-link</nowiki></code>: The page to which the child links. Defaults to the child's name.
+* <code><nowiki>subN-Msubtitle</nowiki></code>: An optional subtitle displayed beneath the child's name.
+
+Main and child indexes do not need to be consecutive. Entries are collected from the supplied arguments and sorted numerically before rendering.
+
+=== API ===
+
+* <code><nowiki>p.main(frame)</nowiki></code>: The module's public entry point. Reads arguments, loads the associated TemplateStyles stylesheet, and renders the hierarchy.
+* <code><nowiki>collectMainIndexes(args)</nowiki></code>: Identifies and sorts the supplied main-entry indexes.
+* <code><nowiki>collectChildIndexes(args, parentIndex)</nowiki></code>: Identifies and sorts the child indexes belonging to a specified main entry.
+* <code><nowiki>renderNode(frame, args, mainIndex, childIndex, isCentral)</nowiki></code>: Renders an individual main entry or child entry, including its image, link, subtitle, and any nested children.
+* <code><nowiki>makeLink(frame, target, display)</nowiki></code>: Generates a wiki link using MediaWiki's parser.
+* <code><nowiki>makeImage(frame, filename, size)</nowiki></code>: Generates an image using MediaWiki's parser. Main-entry images are rendered at 28 pixels and child-entry images at 18 pixels.
+* <code><nowiki>getArg(args, key)</nowiki></code>: Retrieves an argument after trimming whitespace and treating empty values as absent.
+* <code><nowiki>trim(value)</nowiki></code>: Converts a value to a trimmed string, returning nil for absent or empty values.
+* <code><nowiki>escapeHtml(value)</nowiki></code>: Escapes HTML-sensitive characters before inserting text into HTML markup.
+* <code><nowiki>sortedNumbers(numbers)</nowiki></code>: Sorts numerical indexes in ascending order.
+
+=== Gotchas ===
+
+* '''Argument handling:''' Direct invocations read arguments from <code><nowiki>frame.args</nowiki></code>. When no main entries are found, the module checks the parent frame's arguments to support wrapper templates. This avoids incorrectly reading the parent page frame for ordinary direct invocations.
+* '''Entry ordering:''' Main entries and child entries are sorted numerically, not lexicographically. For example, <code><nowiki>main2</nowiki></code> appears before <code><nowiki>main10</nowiki></code>.
+* '''Child association:''' A child belongs to the main entry identified by its first index. For example, <code><nowiki>sub2-1</nowiki></code> belongs to <code><nowiki>main2</nowiki></code>. Children are rendered beneath their respective parents.
+* '''Parameter naming:''' Main-entry images use a hyphen, as in <code><nowiki>main1-image</nowiki></code>, whereas child-entry images do not, as in <code><nowiki>sub1-1image</nowiki></code>. This distinction is intentional in the current implementation.
+* '''Default links:''' If a link parameter is omitted, the module uses the entry's displayed name as the link target. If an entry uses a display name different from its page title, provide an explicit link parameter.
+* '''Image filenames:''' The module accepts filenames with or without the <code><nowiki>File:</nowiki></code> or <code><nowiki>Image:</nowiki></code> prefix. It removes these prefixes before generating the image markup.
+* '''Missing images:''' If no image is supplied, the module renders a placeholder disc instead.
+* '''Subtitles:''' Subtitles are optional. They are HTML-escaped before rendering and are not interpreted as wiki markup.
+* '''Central entry styling:''' The first main entry receives the <code><nowiki>t-hierarchy-map__item--central</nowiki></code> CSS class. This is a styling designation; it does not create a separate parent or alter the entry hierarchy.
+* '''Missing arguments:''' If no valid main entries are provided, the module returns an error message indicating that the hierarchy entries could not be found.
+* '''Styling dependency:''' The module loads <code><nowiki>Module:Hierarchy map/styles.css</nowiki></code> through TemplateStyles. Changes to the layout or visual appearance should generally be made in that stylesheet rather than by modifying the rendering logic.
+* '''Wiki parsing:''' Links and images are generated through <code><nowiki>frame:preprocess()</nowiki></code> so that MediaWiki can resolve and render them normally. Avoid bypassing this behaviour when changing how entries are rendered.
+* '''No automatic hierarchy discovery:''' The module does not discover relationships between wiki pages. Editors must supply all main entries, child entries, links, images, and subtitles through the invocation's parameters.
+* '''No orbital or geographic calculations:''' Although adapted from the Star Citizen Wiki's system-map implementation, this module does not calculate orbital positions, map coordinates, or physical distances. Its layout represents a logical hierarchy of entries.

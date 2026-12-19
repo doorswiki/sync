@@ -1,0 +1,9 @@
+<noinclude>{{Documentation subpage}}
+Single source of truth for entity spawning data. Edit the Lua tables directly:
+* <code>entities[name].floors</code> — main floor names
+* <code>entities[name].locations</code> — location page names
+* <code>entities[name].visions</code> — vision page names
+* <code>locations[name]</code> and <code>visions[name]</code> — title/image metadata for icons
+* <code>floors</code> — ordered list of floors for the Yes/No display
+Consumed by [[Module:EntitySpawningView]] via <code>mw.loadData</code>.
+</noinclude>
