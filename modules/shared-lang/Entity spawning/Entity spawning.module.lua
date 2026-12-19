@@ -1,6 +1,6 @@
 -- Module:Entity spawning
 -- Single module for the entity Spawning section.
---   |main    -> the full Locations/Floors/Visions tabber (Template:Entity spawning)
+--   |main    -> the full Floors/Visions tabber (Template:Entity spawning)
 --   |floors  -> just the styled floor indicators (Template:Entity floor spawning)
 --   |visions -> just the styled vision indicators (Template:Entity vision spawning)
 -- All data comes from Module:EntitySpawningData.
@@ -22,11 +22,34 @@ local function trim(s)
     return tostring(s or ''):gsub('^%s+', ''):gsub('%s+$', '')
 end
 
-local function has(list, name)
-    for _, v in ipairs(list or {}) do
-        if trim(v) == name then return true end
+-- Entries in the data lists may be plain names or tables:
+--   'The Backdoor'
+--   { 'The Backdoor', tooltip = 'Extra note' }
+local function entryName(v)
+    if type(v) == 'table' then
+        return trim(v[1])
     end
-    return false
+    return trim(v)
+end
+
+local function entryTooltip(v)
+    if type(v) == 'table' then
+        return trim(v.tooltip)
+    end
+    return ''
+end
+
+local function findEntry(list, name)
+    for _, v in ipairs(list or {}) do
+        if entryName(v) == name then
+            return v
+        end
+    end
+    return nil
+end
+
+local function has(list, name)
+    return findEntry(list, name) ~= nil
 end
 
 local function currentPage(frame)
@@ -73,7 +96,7 @@ local function icon(frame, title, kind, image)
     return ok and rendered or ''
 end
 
-local function item(name, state, iconFile, page)
+local function item(name, state, iconFile, page, note)
     local label = state == 'yes' and 'Yes' or (state == 'no' and 'No' or 'Unknown')
     local iconHtml = ''
     if iconFile and iconFile ~= '' then
@@ -91,11 +114,16 @@ local function item(name, state, iconFile, page)
     else
         tooltip = page .. "'s appearance in [[" .. name .. ']] is unknown'
     end
+    local marker = ''
+    if note and note ~= '' then
+        tooltip = tooltip .. '<br><br>' .. note
+        marker = ' <sup>[?]</sup>'
+    end
     return '<div class="doorswiki-entity-floor-spawning-wrapper">'
         .. '<div class="doorswiki-entity-floor-spawning--item doorswiki-entity-floor-spawning--'
         .. state .. ' ext-floatingui-reference" data-state="' .. state .. '">'
         .. '<dt class="doorswiki-entity-floor-spawning-label">' .. iconHtml
-        .. '[[' .. name .. ']]</dt><dd class="doorswiki-entity-floor-spawning-value">'
+        .. '[[' .. name .. ']]' .. marker .. '</dt><dd class="doorswiki-entity-floor-spawning-value">'
         .. label .. '</dd></div>'
         .. '<span class="ext-floatingui-content">' .. tooltip .. '</span>'
         .. '</div>'
@@ -105,13 +133,15 @@ local function renderFloors(frame, page)
     local entity = data.entities[page] or {}
     local out = { '<dl class="doorswiki-entity-floor-spawning">' }
     for _, name in ipairs(data.floors) do
+        local entry = findEntry(entity.floors, name) or findEntry(entity.locations, name)
         local state
         if name == 'Floor 3' then
             state = 'unknown'
         else
-            state = (has(entity.floors, name) or has(entity.locations, name)) and 'yes' or 'no'
+            state = entry and 'yes' or 'no'
         end
-        out[#out + 1] = item(name, state, FLOOR_ICONS[name], page)
+        local note = entry and entryTooltip(entry) or ''
+        out[#out + 1] = item(name, state, FLOOR_ICONS[name], page, note)
     end
     out[#out + 1] = '</dl>'
     out[#out + 1] = styles(frame)
@@ -122,7 +152,9 @@ local function renderVisions(frame, page)
     local entity = data.entities[page] or {}
     local out = { '<dl class="doorswiki-entity-floor-spawning">' }
     for _, name in ipairs(data.visionNames or {}) do
-        out[#out + 1] = item(name, has(entity.visions, name) and 'yes' or 'no', nil, page)
+        local entry = findEntry(entity.visions, name)
+        local note = entry and entryTooltip(entry) or ''
+        out[#out + 1] = item(name, entry and 'yes' or 'no', nil, page, note)
     end
     out[#out + 1] = '</dl>'
     out[#out + 1] = styles(frame)
@@ -134,7 +166,7 @@ local function renderLocations(frame, page)
     local out = { '<div id="utglist "><div class="utglist-inner locationlist fourcolslist" style="flex-wrap: wrap; justify-content: center; row-gap:5px; column-gap:10px; ">' }
     local icons = {}
     for _, name in ipairs(entity.locations or {}) do
-        icons[#icons + 1] = icon(frame, name, 'Floor', lookupImage(name, 'Floor'))
+        icons[#icons + 1] = icon(frame, entryName(name), 'Floor', lookupImage(entryName(name), 'Floor'))
     end
     if #icons == 0 then
         out[#out + 1] = 'No result'

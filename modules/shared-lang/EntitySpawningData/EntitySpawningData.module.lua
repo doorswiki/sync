@@ -16,6 +16,14 @@
 --       },
 --   },
 --
+-- An entry can also carry a tooltip note, written as a table:
+--   floors = {
+--       'Lobby',
+--       { 'The Backdoor', tooltip = 'Only appears in The Backdoor after ...' },
+--   },
+-- The note is shown in the tooltip under the default message, and a [?]
+-- marker is shown next to the name.
+--
 -- Notes:
 --   * Use exact page names as they appear on the wiki.
 --   * Only include fields that apply; empty/unused fields can be omitted.
@@ -1339,7 +1347,7 @@ local entities = {
 	['Starlight'] = {
 		floors = {
 			'Lobby',
-			'The Backdoor',
+			{ 'The Backdoor', tooltip = 'Tooltip content here' },
 			'The Hotel',
 			'The Archives',
 			'The Outdoors',
