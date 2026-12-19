@@ -6,13 +6,14 @@ local p = {}
 
 -- Imports
 local objectData = mw.loadData('Module:ObjectData')
+local templateStylesOnce = require('Module:TemplateStylesOnce').style
 
 -- Locals
 local stf = string.format
 
 -- Format a number according to the content language (e.g. 1,234.5)
 local lang = mw.language.getContentLanguage()
-function formatNum(number)
+local function formatNum(number)
     return lang:formatNum(number)
 end
 
@@ -82,7 +83,7 @@ function p.render(class, opts)
 	else
 	    local num = tonumber(text) 
 	    if num and math.abs(num) ~= math.huge and num == num then 
-	        text = lang:formatNum(num)
+	        text = formatNum(num)
 	    end
 	end
 	
@@ -116,15 +117,8 @@ function p.render(class, opts)
 	    span = isInternal and stf('[[%s|%s]]', linkTarget, span)
 	                      or stf('[%s %s]', linkTarget, span)
 	end
-	
-	-- Templatestyles embedding onto the page
-	local styles = mw.getCurrentFrame():extensionTag(
-		'templatestyles',
-		'',
-		{ src = 'Color/styles.css' }
-	)
 
-	return span .. styles
+	return span .. templateStylesOnce{'Color/styles.css'}
 end
 
 -- Entry point
@@ -166,18 +160,19 @@ local function spairs(t)
 end
 
 -- Shared table builder
-local function buildTable(filterFn, caption)
-    local out = {
-        '{| class="wikitable mw-collapsible"',
-        '|+ ' .. caption
-    }
+local function buildTable(filterFn, title)
+    local rows = {}
     local col = 0
+    local count = 0
+
     for item, params in spairs(objectData) do
         if filterFn(params, item) then
-            if col == 0 then out[#out+1] = '|-' end
+            count = count + 1
+
+            if col == 0 then rows[#rows+1] = '|-' end
 
             local link
-            local linkTarget = nil
+            local linkTarget
             if params.link == false then
                 linkTarget = nil
             elseif params.link then
@@ -187,7 +182,7 @@ local function buildTable(filterFn, caption)
             end
 
             if linkTarget then
-                local isInternal = not linkTarget:find('^%http')
+                local isInternal = not linkTarget:find('^https?://')
                 link = isInternal and stf('[[%s]]', linkTarget)
                                   or stf('[%s %s]', linkTarget, linkTarget)
             else
@@ -199,17 +194,32 @@ local function buildTable(filterFn, caption)
                 textLine = stf("<br><small>'''Name''': <code>%s</code></small>", item)
             end
 
-            out[#out+1] = stf(
+            rows[#rows+1] = stf(
                 "| %s<br><small>'''Link''': %s</small>%s",
                 p.render(item),
                 link,
                 textLine
             )
 
-            col = (col + 1) % 5
+            col = (col + 1) % 4
         end
     end
-    out[#out+1] = '|}'
+
+    local caption = stf(
+        "%s <small>(%d)</small><br><small>''Sorted alphabetically''</small>",
+        title, count
+    )
+
+    local out = {
+        '<div class="custom-scroll">',
+        '{| class="wikitable custom-scroll"',
+        '|+ ' .. caption,
+    }
+    for _, row in ipairs(rows) do
+        out[#out+1] = row
+    end
+    out[#out+1] = '|}</div>'
+
     return table.concat(out, '\n')
 end
 
@@ -219,16 +229,16 @@ function p.docsTable()
         function(params)
             return params.color ~= false and type(params.color) ~= 'string'
         end,
-        'Color inputs<br><small>(sorted alphabetically)</small>'
+        'Color inputs'
     )
 
     -- Table 2: every entry from Module:ObjectData
     local all = buildTable(
         function() return true end,
-        'All objects <br><small>(sorted alphabetically)</small>'
+        'All possible inputs'
     )
 
-    return colors .. '\n' .. all
+    return colors .. '\n<br>' .. all
 end
 
 return p
