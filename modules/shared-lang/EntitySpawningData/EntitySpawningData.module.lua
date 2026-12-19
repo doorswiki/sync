@@ -1347,7 +1347,7 @@ local entities = {
 	['Starlight'] = {
 		floors = {
 			'Lobby',
-			{ 'The Backdoor', tooltip = 'Tooltip content here' },
+			'The Backdoor',
 			'The Hotel',
 			'The Archives',
 			'The Outdoors',
