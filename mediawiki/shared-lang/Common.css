@@ -1057,7 +1057,7 @@ Requires a "data-text" attribute containing the element's text. */
     }
     
     &:has(#Entities) > #Entities {
-        --icon-image: url(https://static.wikitide.net/doorswiki/d/df/Entities_icon.png);
+        --icon-image: url(https://static.wikitide.net/doorswiki/2/2b/Entities_icon.svg);
     }
     
     &:has(#Appearance) > #Appearance {
@@ -1181,4 +1181,17 @@ div:not(.video-no-muted):has(> video:muted):not(:has(> video:playing)) {
 			opacity: 0;
 		}
 	}
+}
+
+/* from m6ga */
+.custom-scroll {
+    width: fit-content;
+    max-width: 100%;
+    height: 80vh;
+    min-height: 60px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    resize: vertical;
 }
