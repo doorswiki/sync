@@ -143,6 +143,7 @@
   "Module:ObjectData/doc": "modules/shared-lang/ObjectData/doc.wikitext",
   "Module:Prevnext": "modules/shared-lang/Prevnext/Prevnext.module.lua",
   "Module:Prevnext/styles.css": "modules/shared-lang/Prevnext/styles.css",
+  "Module:TemplateStylesOnce": "modules/shared-lang/TemplateStylesOnce/TemplateStylesOnce.module.lua",
   "Module:Time_ago": "modules/shared-lang/Time_ago/Time_ago.module.lua",
   "Module:TNT": "modules/shared-lang/TNT/TNT.module.lua",
   "Module:TodaysDeals": "modules/shared-lang/TodaysDeals/TodaysDeals.module.lua",
