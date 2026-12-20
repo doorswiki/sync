@@ -101,6 +101,7 @@
     font-size: var(--font-size-small);
     margin-right: auto;
     margin-left: auto;
+	display: flow-root
 }
 
 .doors-mbox:has(~ .doors-mbox),
