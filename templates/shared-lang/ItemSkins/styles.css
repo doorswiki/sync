@@ -87,6 +87,7 @@
 	gap: 5px;
 	font-size: .7em;
 	font-weight: normal;
+	margin-left: auto; /* being in the end makes it look better so that things arent always cramped on the left */
 }
 
 .skin-variant-button {
@@ -188,19 +189,11 @@
 .skin-image {
 	position: relative;
 	align-content: center;
-	width: 200px;
+	width: 150px;
 	aspect-ratio: 1;
-	margin: 2px;
 	overflow: hidden;
-	border: 1px solid var(--border-color-base);
+	border: var(--border-base);
 	border-radius: var(--border-radius-medium);
-	outline: 1px solid transparent;
-	outline-offset: 1px;
-	transition: .1s ease-in-out;
-}
-
-.skin-image:hover {
-	outline-color: var(--color-base);
 }
 
 .skin-image img {
@@ -275,7 +268,7 @@
 	display: flex;
 	flex-direction: column;
 	gap: 3px;
-	margin-top: auto;
+	margin-top: 2rem;
 }
 
 .skin-designer-caption {

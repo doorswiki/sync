@@ -1363,6 +1363,7 @@ local entities = {
 			'The Mines',
 			'The Sewers',
 			'The Adit',
+			'The Waiting Room',
 			'The Woods',
 			'Mid-Run Rift',
 			'The Ruins',
@@ -1376,10 +1377,12 @@ local entities = {
 			'Post-Mail Room'
 		},
 		visions = {
+			{'The Rooms',
+			tooltip = 'Only appears in The Waiting Room, creating the portal'},
 			'Trick or Treat',
 			'The Candy Vault',
 			'Super Hard Mode',
-			'BATTLE Mode'
+			'BATTLE Mode',
 		},
 	},
 	['Stem'] = {

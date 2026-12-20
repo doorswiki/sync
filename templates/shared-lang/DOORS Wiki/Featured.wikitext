@@ -1,18 +1,43 @@
-<div class="home-container doors-featured" style="position: relative; min-height: 200px">{{Choose
+<div class="home-container doors-featured" style="position: relative; min-height: 200px">
+{{Choose
 | {{DOORS Wiki/Featured card|The Hotel}}
 | {{DOORS Wiki/Featured card|The Mines}}
+| {{DOORS Wiki/Featured card|The Garden}}
+| {{DOORS Wiki/Featured card|Cringle's Workshop}}
+| {{DOORS Wiki/Featured card|Trick or Treat}}
+| {{DOORS Wiki/Featured card|The Nest}}
+| {{DOORS Wiki/Featured card|The Sewers}}
+| {{DOORS Wiki/Featured card|The Basements}}
+| {{DOORS Wiki/Featured card|The Dam}}
+| {{DOORS Wiki/Featured card|Executive Office}}
+| {{DOORS Wiki/Featured card|The Mail Room}}
+| {{DOORS Wiki/Featured card|Archival Storage}}
+| {{DOORS Wiki/Featured card|Z-50}}
 | {{DOORS Wiki/Featured card|Entities}}
-| {{DOORS Wiki/Featured card|Containers}}
-| {{DOORS Wiki/Featured card|LSPLASH}}
-| {{DOORS Wiki/Featured card|Soundtrack}}
+| {{DOORS Wiki/Featured card|Honcho}}
+| {{DOORS Wiki/Featured card|Ransom}}
+| {{DOORS Wiki/Featured card|A-90}}
+| {{DOORS Wiki/Featured card|A-60}}
+| {{DOORS Wiki/Featured card|A-120}}
+| {{DOORS Wiki/Featured card|Meld}}
+| {{DOORS Wiki/Featured card|Noise}}
+| {{DOORS Wiki/Featured card|Hijack}}
+| {{DOORS Wiki/Featured card|Haste}}
+| {{DOORS Wiki/Featured card|Alma}}
+| {{DOORS Wiki/Featured card|The Groundskeeper}}
+| {{DOORS Wiki/Featured card|Charles}}
 | {{DOORS Wiki/Featured card|Items}}
 | {{DOORS Wiki/Featured card|Crucifix}}
-| {{DOORS Wiki/Featured card|Meld}}
-| {{DOORS Wiki/Featured card|The Basements}}
-| {{DOORS Wiki/Featured card|Lore}}
+| {{DOORS Wiki/Featured card|NVCS-3000}}
+| {{DOORS Wiki/Featured card|Scanner}}
+| {{DOORS Wiki/Featured card|Starlight Bottle}}
+| {{DOORS Wiki/Featured card|Starlight Jug}}
+| {{DOORS Wiki/Featured card|Containers}}
 | {{DOORS Wiki/Featured card|Paintings}}
-| {{DOORS Wiki/Featured card|Damage}}
-| {{DOORS Wiki/Featured card|Health}}
-| {{DOORS Wiki/Featured card|Revives}}
-| {{DOORS Wiki/Featured card|Cringle's Workshop}}
-}}</div><noinclude><templatestyles src="DOORS Wiki/styles.css"/></noinclude>
+| {{DOORS Wiki/Featured card|Chat Control}}
+| {{DOORS Wiki/Featured card|Falling Boulders}}
+| {{DOORS Wiki/Featured card|Floods}}
+| {{DOORS Wiki/Featured card|Fire Sprinklers}}
+| {{DOORS Wiki/Featured card|Lore}}
+}}
+</div><noinclude><templatestyles src="DOORS Wiki/styles.css"/></noinclude>

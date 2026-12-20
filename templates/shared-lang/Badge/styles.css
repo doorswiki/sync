@@ -196,8 +196,6 @@
 .badge-details {
 	display: flex;
 	flex-direction: column;
-	font-size: 1.5em;
-	line-height: 1;
 	width: fit-content;
 	font-weight: 400;
 	gap: 5px;

@@ -5193,7 +5193,7 @@ local data = {
 			}
 		},
 		media = {
-			{ name = 'Inspect' },
+			{ name = 'Inspect',},
 			{ name = 'Success' },
 		},
 	},
