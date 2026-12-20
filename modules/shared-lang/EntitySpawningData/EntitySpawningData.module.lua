@@ -195,11 +195,15 @@ local entities = {
 	},
 	['Charles'] = {
 		floors = {
-			'The Hotel',
-			'The Archives',
-			'The Outdoors',
+			{'The Hotel',
+			 tooltip = 'Only if brought' },	
+			{'The Archives',
+			tooltip = 'Only if brought' },
+			{'The Outdoors',
+			tooltip = 'Only if brought' },
 			'The Mines',
-			'The Stairwell'
+			{'The Stairwell' ,
+			 tooltip = 'Only if brought' }
 		},
 		locations = {
 			'The Courtyard',
@@ -251,7 +255,8 @@ local entities = {
 	['Cringle'] = {
 		visions = {
 			'Cringle\'s Workshop',
-			'The Candy Vault'
+			{'The Candy Vault',
+			 tooltip = 'Reskinned as [[Gween Cringle]]' },
 		},
 	},
 	['Crying Girl'] = {
@@ -872,11 +877,15 @@ local entities = {
 	},
 	['Portrait'] = {
 		floors = {
-			'The Hotel',
+			{'The Hotel',
+			 tooltip = 'Only if beckoned' },
 			'The Archives',
-			'The Outdoors',
-			'The Mines',
-			'The Stairwell'
+			{'The Outdoors',
+			 tooltip = 'Only if beckoned' },
+			{'The Mines',
+			 tooltip = 'Only if beckoned' },
+			{'The Stairwell',
+				 tooltip = 'Only if beckoned' }
 		},
 		locations = {
 			'The Courtyard',
@@ -1387,7 +1396,16 @@ local entities = {
 	},
 	['Stem'] = {
 		floors = {
+			{ 'The Hotel',
+			 tooltip = 'Only if brought' },
+			{ 'The Archives',
+			 tooltip = 'Only if brought' },
+			{ 'The Outdoors',
+			 tooltip = 'Only if brought' },
+			{ 'The Mines',
+			 tooltip = 'Only if brought' },
 			'The Stairwell'
+			
 		},
 		locations = {
 			'Cobbler\'s Shop',
@@ -1465,10 +1483,12 @@ local entities = {
 	['The World Lotus'] = {
 		floors = {
 			'The Hotel',
-			'The Archives',
+			{'The Archives',
+			 tooltip = 'Only if the player rebirths' },
 			'The Outdoors',
 			'The Mines',
-			'The Stairwell'
+			{'The Stairwell',
+			 tooltip = 'Only if the player rebirths' }
 		},
 		locations = {
 			'The Courtyard',

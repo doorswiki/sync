@@ -52,7 +52,7 @@ Highlight = {
 
 {
 	title = 'Voice Acting',
-	description = 'Activates the [[2024 April Fools Event|April Fools 2024]] voicelines.',
+	description = 'Activates the [[April Fools 2024]] voicelines.',
 	requirements = nil,
 	exclusive = nil,
 	knobs = -20,
@@ -104,7 +104,7 @@ Normal = {
 
 {
 	title = 'Electrical Work',
-	description = 'Lights will never flicker or break. Includes [[entities|entity]] warnings.',
+	description = 'Lights will never flicker or break. Includes [[entity]] warnings.',
 	requirements = nil,
 	exclusive = nil,
 	knobs = 10,
@@ -238,7 +238,7 @@ Normal = {
 },
 {
 	title = 'Soundproofing',
-	description = '[[Key|Keys]], [[Book|books]], and other similar pickups no longer emit a shimmering noise.',
+	description = '[[Key|Keys]], [[books]], and other similar pickups no longer emit a shimmering noise.',
 	requirements = nil,
 	exclusive = nil,
 	knobs = 5,
@@ -636,7 +636,7 @@ Entity = {
 },
 {
 	title = 'Seeing Double',
-	description = 'Two sets of [[eyes]] will always spawn.',
+	description = 'Two sets of [[Eyes]] will always spawn.',
 	requirements = {
 		'{{obj|Not Five Stars}}'
 	},
@@ -648,7 +648,7 @@ Entity = {
 },
 {
 	title = 'Four Eyes',
-	description = 'Four sets of [[eyes]] will always spawn.',
+	description = 'Four sets of [[Eyes]] will always spawn.',
 	requirements = {
 		'{{obj|Hotel Hell}}'
 	},
@@ -752,7 +752,7 @@ Entity = {
 },
 {
 	title = 'I Love Pancakes!!!',
-	description = 'There are too many [[snare|snares]]. Its attack can now be fatal.',
+	description = 'There are too many [[Snare|Snares]]. Its attack can now be fatal.',
 	requirements = {
 		'{{obj|Hotel Hell}}'
 	},
@@ -872,7 +872,7 @@ Entity = {
 },
 {
 	title = 'Room For More',
-	description = 'All [[Entities]] from [[The Rooms]] [[Visions|vision]] have a chance to attack',
+	description = 'All [[entities]] from [[The Rooms]] [[Visions|vision]] have a chance to attack.',
 	requirements = {
 		'{{obj|Emergency Exit}}'
 	},
@@ -1057,18 +1057,18 @@ Removed = {
 },
 {
 	title = 'El Goblino On Break',
-	description = 'More gold can be found.',
+	description = 'More [[gold]] can be found.',
 	requirements = nil,
 	exclusive = 'The Hotel',
 	knobs = -50,
 	rift = true,
 	progress = true,
 	group = nil,
-	reason = 'Allowed for absurd knob grinding despite the knob bonus reduction.'
+	reason = 'Allowed for absurd [[knobs|knob]] grinding despite the knob bonus reduction.'
 },
 {
 	title = 'A Few Places To Hide',
-	description = 'Hiding spots are no longer guaranteed for everyone.',
+	description = '[[Hiding]] spots are no longer guaranteed for everyone.',
 	requirements = nil,
 	exclusive = 'The Hotel',
 	knobs = 5,
@@ -1088,7 +1088,7 @@ Removed = {
 	rift = true,
 	progress = true,
 	group = nil,
-	reason = 'Permanently removed because the modifier kept breaking after each major update and developers were unable to fix it.'
+	reason = 'The modifier broke ever since [[Ambush]] was reworked in [[The Mines Update]] and would continue to break every time it was fixed.'
 },	
 {
 	title = 'You Really Can Run',
@@ -1101,7 +1101,7 @@ Removed = {
 	rift = true,
 	progress = true,
 	group = nil,
-	reason = 'Made the game easier since a longer Seek chase would mean more rooms skipped.'
+	reason = 'Made the game easier since a longer [[Seek]] chase would mean more rooms skipped.'
 },	
 {
 	title = 'It Can Run Too',
@@ -1112,7 +1112,7 @@ Removed = {
 	rift = true,
 	progress = true,
 	group = nil,
-	reason = 'Seek\'s movement speed was reworked in [[The Mines Update]] to be dynamic instead of a fixed number, breaking the modifier and causing it to do nothing.'
+	reason = '[[Seek]]\'s movement speed was reworked in [[The Mines Update]] to be dynamic instead of a fixed number, breaking the modifier and causing it to do nothing.'
 },
 {
 	title = 'Roundabout',
@@ -1125,7 +1125,7 @@ Removed = {
 	rift = true,
 	progress = true,
 	group = nil,
-	reason = 'Halt\'s movement was reworked in [[The Mines Update]] to directly follow the player, which would have caused the modifier to work incorrectly.'
+	reason = '[[Halt]]\'s movement was reworked in [[The Mines Update]] to directly follow the player, which would have caused the modifier to work incorrectly.'
 },
 
 },
