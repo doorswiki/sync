@@ -92,7 +92,8 @@ local entities = {
 			'Post-Mail Room'
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Maid Alma]]' }
 		},
 	},
 	['Ambush'] = {
@@ -109,12 +110,15 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Retro Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro Ambush]]' },
 			'Hotel-',
 			'BATTLE Mode',
-			'Rush Mode',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Ambush]]' },
 			'Super Hard Mode',
-			'Cringle\'s Workshop',
+			{'Cringle\'s Workshop',
+			 tooltip = 'Reskinned as [[Frozen Ambush]]' },
 			'Daily Runs',
 			'Chaos Mode'
 		},
@@ -126,7 +130,8 @@ local entities = {
 	},
 	['Bat Caw'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[Caw]]' }
 		},
 	},
 	['Blitz'] = {
@@ -173,7 +178,8 @@ local entities = {
 	},
 	['Butler Honcho'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Honcho]]' }
 		},
 	},
 	['Caw'] = {
@@ -184,7 +190,8 @@ local entities = {
 			'The Small Courtyard'
 		},
 		visions = {
-			'Trick or Treat',
+			{'Trick or Treat',
+			 tooltip = 'Reskinned as [[Bat Caw]]' },
 			'The Candy Vault'
 		},
 	},
@@ -223,7 +230,8 @@ local entities = {
 	},
 	['Chef Cobbler'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Cobbler]]' }
 		},
 	},
 	['Cobbler'] = {
@@ -236,7 +244,8 @@ local entities = {
 			'Depot Stations'
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Chef Cobbler]]' }
 		},
 	},
 	['Creak'] = {
@@ -249,14 +258,15 @@ local entities = {
 			'Depot Stations'
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Sir Abe C. II]]' }
 		},
 	},
 	['Cringle'] = {
 		visions = {
 			'Cringle\'s Workshop',
 			{'The Candy Vault',
-			 tooltip = 'Reskinned as [[Gween Cringle]]' },
+				 tooltip = 'Reskinned as [[Gween Cringle]]' }
 		},
 	},
 	['Crying Girl'] = {
@@ -318,7 +328,8 @@ local entities = {
 			'Trick or Treat',
 			'BATTLE Mode',
 			'Cringle\'s Workshop',
-			'Rush Mode',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Dread]]' },
 			'Daily Runs',
 			'Chaos Mode'
 		},
@@ -332,8 +343,10 @@ local entities = {
 			'Post-Mail Room'
 		},
 		visions = {
-			'The Candy Vault',
-			'Trick or Treat'
+			{'The Candy Vault',
+			 tooltip = 'Reskinned as [[Treaters]]' },
+			{'Trick or Treat',
+				 tooltip = 'Reskinned as [[Treaters]]' }
 		},
 	},
 	['Dupe'] = {
@@ -351,14 +364,16 @@ local entities = {
 		visions = {
 			'Trick or Treat',
 			'BATTLE Mode',
-			'Rush Mode',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Dupe]]' },
 			'Daily Runs',
 			'Chaos Mode'
 		},
 	},
 	['Egocentric Portrait'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Portrait]]' }
 		},
 	},
 	['El Goblino'] = {
@@ -374,7 +389,8 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Retro Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro El Goblino]]' },
 			'The Candy Vault',
 			'Super Hard Mode',
 			'Chaos Mode'
@@ -398,7 +414,8 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Retro Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro Eyes]]' },
 			'Trick or Treat',
 			'Hotel-',
 			'BATTLE Mode',
@@ -454,7 +471,8 @@ local entities = {
 	},
 	['Frozen Ambush'] = {
 		visions = {
-			'Cringle\'s Workshop'
+			{'Cringle\'s Workshop',
+				 tooltip = 'As reskin of [[Ambush]]' }
 		},
 	},
 	['Giggle'] = {
@@ -544,8 +562,10 @@ local entities = {
 			'The Mill'
 		},
 		visions = {
-			'Trick or Treat',
-			'The Candy Vault'
+			{'Trick or Treat',
+			 tooltip = 'Reskinned as [[Witch Grampy]]' },
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Scarfless Grampy]]' }
 		},
 	},
 	['Greed'] = {
@@ -564,7 +584,8 @@ local entities = {
 	},
 	['Gween Cringle'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Cringle]]' }
 		},
 	},
 	['Halt'] = {
@@ -596,7 +617,8 @@ local entities = {
 	},
 	['Healed Groundskeeper'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[The Groundskeeper]]' }
 		},
 	},
 	['Hide'] = {
@@ -640,7 +662,8 @@ local entities = {
 			'The Stairwell'
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Sadako Hijack]]' }
 		},
 	},
 	['Honcho'] = {
@@ -654,7 +677,8 @@ local entities = {
 			'Z-50',
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Butler Honcho]]' }
 		},
 	},
 	['Jack'] = {
@@ -684,11 +708,14 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Super Hard Mode',
-			'Trick or Treat',
+			{'Super Hard Mode',
+			 tooltip = 'Reskinned as [[Soyjack]]' },
+			{'Trick or Treat',
+			 tooltip = 'Reskinned as [[Jack-o\'-Lantern]]' },
 			'Hotel-',
 			'BATTLE Mode',
-			'Rush Mode',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Jack]]' },
 			'The Candy Vault',
 			'Cringle\'s Workshop',
 			'Endless Mode',
@@ -698,12 +725,14 @@ local entities = {
 	},
 	['Jack-o\'-Lantern'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[Jack]]' }
 		},
 	},
 	['Jeep Seek'] = {
 		visions = {
-			'Super Hard Mode'
+			{'Super Hard Mode',
+				 tooltip = 'As reskin of [[Seek]]' }
 		},
 	},
 	['Jeff'] = {
@@ -719,7 +748,8 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Retro Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro Jeff]]'},
 			'Super Hard Mode',
 			'Chaos Mode'
 		},
@@ -732,12 +762,14 @@ local entities = {
 	},
 	['John Doe Figure'] = {
 		visions = {
-			'Super Hard Mode'
+			{'Super Hard Mode',
+			 	 tooltip = 'As reskin of [[The Figure]]' }
 		},
 	},
 	['Krampus Figure'] = {
 		visions = {
-			'Cringle\'s Workshop'
+			{'Cringle\'s Workshop',
+			 	 tooltip = 'As reskin of [[The Figure]]' }
 		},
 	},
 	['Lil Treat'] = {
@@ -752,7 +784,8 @@ local entities = {
 		visions = {
 			'Trick or Treat',
 			'BATTLE Mode',
-			'Rush Mode',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Lookman]]' },
 			'The Candy Vault',
 			'Daily Runs',
 			'Chaos Mode'
@@ -777,7 +810,8 @@ local entities = {
 	},
 	['Maid Alma'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+			 	 tooltip = 'As reskin of [[Alma]]' }
 		},
 	},
 	['Mandrake'] = {
@@ -788,7 +822,8 @@ local entities = {
 			'The Small Courtyard'
 		},
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+			 tooltip = 'Reskinned as [[Pumpdrake]]' }
 		},
 	},
 	['Meld'] = {
@@ -862,12 +897,14 @@ local entities = {
 			'Depot Stations'
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+			 	 tooltip = 'Reskinned as [[Sadako Noise]]' }
 		},
 	},
 	['Noob Figure'] = {
 		visions = {
-			'Super Hard Mode'
+			{'Super Hard Mode',
+			 	 tooltip = 'As reskin of [[The Figure]]' }
 		},
 	},
 	['Pink Light'] = {
@@ -908,22 +945,26 @@ local entities = {
 		},
 		visions = {
 			'Trick or Treat',
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Egocentric Portrait]]' }
 		},
 	},
 	['Princess Sally'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[Sally]]' }
 		},
 	},
 	['Pumpdrake'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[Mandrake]]' }
 		},
 	},
 	['Pumpkin Stem'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Stem]]' }
 		},
 	},
 	['Queen Grumble'] = {
@@ -992,42 +1033,50 @@ local entities = {
 	},
 	['Retro Ambush'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[Ambush]]' }
 		},
 	},
 	['Retro Bob'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[Bob]]' }
 		},
 	},
 	['Retro El Goblino'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[El Goblino]]' }
 		},
 	},
 	['Retro Eyes'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[Eyes]]' }
 		},
 	},
 	['Retro Figure'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[The Figure]]' }
 		},
 	},
 	['Retro Jeff'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[Jeff]]' }
 		},
 	},
 	['Retro Rush'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[Rush]]' }
 		},
 	},
 	['Retro Screech'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As reskin of [[Screech]]' }
 		},
 	},
 	['Revenant Interface Program'] = {
@@ -1050,8 +1099,10 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Retro Mode',
-			'Super Hard Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro Rush]]' },
+			{'Super Hard Mode',
+			 tooltip = 'Usually reskinned as [[Rush Clones]], but can still appear normally' },
 			'Trick or Treat',
 			'Hotel-',
 			'BATTLE Mode',
@@ -1062,73 +1113,87 @@ local entities = {
 	},
 	['Rush Ambush'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Ambush]]' }
 		},
 	},
 	['Rush Blitz'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Blitz]]' }
 		},
 	},
 	['Rush Clones'] = {
 		visions = {
-			'Super Hard Mode',
+			{'Super Hard Mode',
+			 tooltip = 'As reskin of [[Rush]]' },
 			'Chaos Mode'
 		},
 	},
 	['Rush Dread'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Dread]]' }
 		},
 	},
 	['Rush Dupe'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Dupe]]' }
 		},
 	},
 	['Rush Eyes'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Eyes]]' }
 		},
 	},
 	['Rush Figure'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[The Figure]]' }
 		},
 	},
 	['Rush Halt'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Halt]]' }
 		},
 	},
 	['Rush Jack'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Jack]]' }
 		},
 	},
 	['Rush Lookman'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Lookman]]' }
 		},
 	},
 	['Rush Sally'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Sally]]' }
 		},
 	},
 	['Rush Screech'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Screech]]' }
 		},
 	},
 	['Rush Seek'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Seek]]' }
 		},
 	},
 	['Rush Timothy'] = {
 		visions = {
-			'Rush Mode'
+			{'Rush Mode',
+				 tooltip = 'As reskin of [[Timothy]]' }
 		},
 	},
 	['Rushing Light'] = {
@@ -1167,12 +1232,14 @@ local entities = {
 	},
 	['Sadako Hijack'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Hijack]]' }
 		},
 	},
 	['Sadako Noise'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Noise]]' }
 		},
 	},
 	['Sally'] = {
@@ -1187,22 +1254,27 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Trick or Treat',
+			{'Trick or Treat',
+			 tooltip = 'Reskinned as [[Princess Sally]]' },
 			'Hotel-',
-			'Rush Mode',
-			'The Candy Vault',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Sally]]' },
+			{'The Candy Vault',
+			 tooltip = 'Reskinned as [[Scarfed Sally]]' },
 			'Daily Runs',
 			'Chaos Mode'
 		},
 	},
 	['Scarfed Sally'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Sally]]' }
 		},
 	},
 	['Scarfless Grampy'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Grampy]]' }
 		},
 	},
 	['Screech'] = {
@@ -1223,12 +1295,15 @@ local entities = {
 			'The Ruins'
 		},
 		visions = {
-			'Retro Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro Screech]]' },
 			'Trick or Treat',
 			'Hotel-',
 			'BATTLE Mode',
-			'Cringle\'s Workshop',
-			'Rush Mode',
+			{'Cringle\'s Workshop',
+			 tooltip = 'Reskinned as [[Subzero Screech]]' },
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Screech]]' },
 			'The Candy Vault',
 			'Super Hard Mode',
 			'Daily Runs',
@@ -1258,12 +1333,16 @@ local entities = {
 			'The Dam'
 		},
 		visions = {
-			'Super Hard Mode',
+			{'Super Hard Mode',
+			 tooltip = 'Reskinned as [[Jeep Seek]]' },
 			'Hotel-',
-			'Cringle\'s Workshop',
-			'Rush Mode',
+			{'Cringle\'s Workshop',
+			 tooltip = 'Reskinned as [[Snow Seek]]' },
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Seek]]' },
 			'Chaos Mode',
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'Reworked as [[Seeking Wall]]' }
 		},
 	},
 	['Seek Eyes'] = {
@@ -1309,12 +1388,14 @@ local entities = {
 	},
 	['Seeking Wall'] = {
 		visions = {
-			'Retro Mode'
+			{'Retro Mode',
+				 tooltip = 'As rework of [[Seek]]' }
 		},
 	},
 	['Sir Abe C. II'] = {
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Creak]]' }
 		},
 	},
 	['Snare'] = {
@@ -1340,7 +1421,8 @@ local entities = {
 	},
 	['Snow Seek'] = {
 		visions = {
-			'Cringle\'s Workshop'
+			{'Cringle\'s Workshop',
+				 tooltip = 'As reskin of [[Seek]]' }
 		},
 	},
 	['Socker'] = {
@@ -1350,7 +1432,8 @@ local entities = {
 	},
 	['Soyjack'] = {
 		visions = {
-			'Super Hard Mode'
+			{'Super Hard Mode',
+				 tooltip = 'As reskin of [[Jack]]' }
 		},
 	},
 	['Starlight'] = {
@@ -1412,17 +1495,20 @@ local entities = {
 			'Depot Stations'
 		},
 		visions = {
-			'The Candy Vault'
+			{'The Candy Vault',
+				 tooltip = 'Reskinned as [[Pumpkin Stems]]' }
 		},
 	},
 	['Subspace Tripmine'] = {
 		visions = {
-			'Super Hard Mode'
+			{'Super Hard Mode',
+				 tooltip = 'As rework of [[Dupe]]' }
 		},
 	},
 	['Subzero Screech'] = {
 		visions = {
-			'Cringle\'s Workshop'
+			{'Cringle\'s Workshop',
+				 tooltip = 'As reskin of [[Screech]]' }
 		},
 	},
 	['Surge'] = {
@@ -1452,18 +1538,23 @@ local entities = {
 			'The Shafts'
 		},
 		visions = {
-			'Super Hard Mode',
+			{'Super Hard Mode',
+			 tooltip = 'Reskinned as [[Noob Figure]] and [[John Doe Figure]]' },
 			'Hotel-',
-			'Retro Mode',
-			'Cringle\'s Workshop',
-			'Rush Mode',
+			{'Retro Mode',
+			 tooltip = 'Reskinned as [[Retro Figure]]' },
+			{'Cringle\'s Workshop',
+			 tooltip = 'Reskinned as [[Krampus Figure]]' },
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Figure]]' },
 			'Daily Runs',
 			'Chaos Mode'
 		},
 	},
 	['The Grimkeeper'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[The Groundskeeper]]' }
 		},
 	},
 	['The Groundskeeper'] = {
@@ -1475,8 +1566,10 @@ local entities = {
 			'The Hedge Maze'
 		},
 		visions = {
-			'Trick or Treat',
-			'The Candy Vault',
+			{'Trick or Treat',
+			 tooltip = 'Reskinned as [[The Grimkeeper]]' },
+			{'The Candy Vault',
+			 tooltip = 'Reskinned as [[Healed Groundskeeper]]' },
 			'Chaos Mode'
 		},
 	},
@@ -1498,12 +1591,14 @@ local entities = {
 			'The Hedge Maze'
 		},
 		visions = {
-			 'Trick or Treat'
+			 {'Trick or Treat',
+				 tooltip = 'Reskinned as [[The World Pumpkin]]' }
 		},
 	},
 	['The World Pumpkin'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[The World Lotus]]' }
 		},
 	},
 	['Timothy'] = {
@@ -1536,7 +1631,8 @@ local entities = {
 			'Trick or Treat',
 			'Hotel-',
 			'Cringle\'s Workshop',
-			'Rush Mode',
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Timothy]]' },
 			'The Candy Vault',
 			'Super Hard Mode',
 			'Endless Mode',
@@ -1546,8 +1642,10 @@ local entities = {
 	},
 	['Treaters'] = {
 		visions = {
-			'Trick or Treat',
-			'The Candy Vault'
+			{'Trick or Treat',
+			 tooltip = 'As reskin of [[Drones]]' },
+			{'The Candy Vault',
+				 tooltip = 'As reskin of [[Drones]]' }
 		},
 	},
 	['Void'] = {
@@ -1635,7 +1733,8 @@ local entities = {
 	},
 	['Witch Grampy'] = {
 		visions = {
-			'Trick or Treat'
+			{'Trick or Treat',
+				 tooltip = 'As reskin of [[Grampy]]' }
 		},
 	},
 }
