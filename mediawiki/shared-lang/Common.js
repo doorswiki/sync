@@ -1,7 +1,3 @@
-if ( mw.config.get( 'wgIsMainPage' ) ) {
-    importScript( 'MediaWiki:Main page.js' );
-}
-
 importScript('MediaWiki:AudioPlayer.js');
 
 mw.hook("wikipage.content").add(contents => {

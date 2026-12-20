@@ -1,0 +1,441 @@
+<script>
+	/* initial code from https://github.com/obbywiki/mediawiki-extensions-ObbyWikiHomePage. thank you! */
+	function initSpotlight() {
+		var MIN_COOLDOWN_MS = 150; // Minimum time allowed between slide transitions
+	
+		$( '.doorswiki-spotlight' ).not( '.is-initialized' ).each( function () {
+			var $spotlight = $( this );
+	
+			$spotlight.addClass( 'is-initialized' );
+	
+			var $track = $spotlight.find( '.doorswiki-spotlight__track' );
+			var $slides = $spotlight.find( '.doorswiki-spotlight__slide' );
+			var $bars = $spotlight.find( '.doorswiki-spotlight__bar' );
+			var $prevBtn = $spotlight.find( '.doorswiki-spotlight__arrow--prev' );
+			var $nextBtn = $spotlight.find( '.doorswiki-spotlight__arrow--next' );
+			var itemCount = $slides.length;
+	
+			if ( itemCount <= 1 ) return;
+	
+			var currentIndex = 0;
+			var lastTransitionTime = 0;
+			var autoplayTimer = null;
+			
+			function getCurrentDuration() {
+				var duration = parseInt(
+					$slides.eq( currentIndex ).attr( 'data-duration' ),
+					10
+				);
+			
+				return duration > 0 ? duration : 5000;
+			}
+	
+			/*
+			 * Autoplay timer management
+			 */
+			function stopAutoplay() {
+				if ( autoplayTimer !== null ) {
+					clearTimeout( autoplayTimer );
+					autoplayTimer = null;
+				}
+			}
+	
+			function startAutoplay() {
+				stopAutoplay();
+			
+				if ( itemCount <= 1 ) return;
+			
+				autoplayTimer = setTimeout( function () {
+					nextSlide();
+				}, getCurrentDuration() );
+			}
+	
+			/*
+			 * Progress bars accessibility & click/keyboard navigation
+			 */
+			$bars.each( function ( index ) {
+				var $bar = $( this );
+	
+				$bar.attr( {
+					role: 'button',
+					tabindex: '0',
+					'aria-label': 'Slide ' + ( index + 1 )
+				} );
+	
+				$bar.on( 'click', function ( e ) {
+					e.preventDefault();
+					e.stopPropagation();
+					stopAutoplay();
+					goToSlide( index );
+				} );
+	
+				$bar.on( 'keydown', function ( e ) {
+					if ( e.key === 'Enter' || e.key === ' ' ) {
+						e.preventDefault();
+						stopAutoplay();
+						goToSlide( index );
+					}
+				} );
+			} );
+	
+			function goToSlide( index ) {
+				var now = Date.now();
+	
+				/*
+				 * Guard against rapid-fire switching (cooldown lock)
+				 */
+				if ( now - lastTransitionTime < MIN_COOLDOWN_MS ) {
+					return;
+				}
+				lastTransitionTime = now;
+	
+				currentIndex = index;
+				updateCarousel();
+				startAutoplay();
+			}
+	
+			function updateCarousel() {
+				var translateX = -( currentIndex * 100 );
+				var duration = getCurrentDuration();
+			
+				// 1. Move track
+				$track.css(
+					'transform',
+					'translateX(' + translateX + '%)'
+				);
+			
+				// 2. Update active slide class
+				$slides.removeClass( 'doorswiki-spotlight__slide--active' );
+				$slides.eq( currentIndex ).addClass( 'doorswiki-spotlight__slide--active' );
+			
+				// 3. Update progress bars
+				$bars.each( function ( i ) {
+					var $bar = $( this );
+					var $fill = $bar.find( '.doorswiki-spotlight__bar-fill' );
+			
+					if ( i === currentIndex ) {
+						$bar.addClass( 'doorswiki-spotlight__bar--active' );
+			
+						if ( $fill.length ) {
+							$fill.css( 'animation', 'none' );
+							$fill.css( 'width', '0%' );
+			
+							// Force browser reflow before restarting animation
+							void $fill[ 0 ].offsetWidth;
+			
+							$fill.css(
+								'animation',
+								'doorswiki-bar-progress ' +
+								( duration / 1000 ) +
+								's linear forwards'
+							);
+			
+							$fill.css( 'animation-play-state', 'running' );
+						}
+					} else {
+						$bar.removeClass( 'doorswiki-spotlight__bar--active' );
+			
+						if ( $fill.length ) {
+							$fill.css( 'animation', 'none' );
+							$fill.css(
+								'width',
+								i < currentIndex ? '100%' : '0%'
+							);
+						}
+					}
+				} );
+			}
+	
+			function nextSlide() {
+				var nextIndex = ( currentIndex + 1 ) % itemCount;
+				goToSlide( nextIndex );
+			}
+	
+			function prevSlide() {
+				var prevIndex = ( currentIndex - 1 + itemCount ) % itemCount;
+				goToSlide( prevIndex );
+			}
+	
+			/*
+			 * Arrow Buttons
+			 */
+			if ( $nextBtn.length ) {
+				$nextBtn.on( 'click', function ( e ) {
+					e.preventDefault();
+					stopAutoplay();
+					nextSlide();
+				} );
+			}
+	
+			if ( $prevBtn.length ) {
+				$prevBtn.on( 'click', function ( e ) {
+					e.preventDefault();
+					stopAutoplay();
+					prevSlide();
+				} );
+			}
+	
+			/*
+			 * Hover pause
+			 */
+			if ( window.matchMedia( '(hover: hover)' ).matches ) {
+				$spotlight.on( 'mouseenter', function () {
+					stopAutoplay();
+					$spotlight
+						.find( '.doorswiki-spotlight__bar--active .doorswiki-spotlight__bar-fill' )
+						.css( 'animation-play-state', 'paused' );
+				} );
+	
+				$spotlight.on( 'mouseleave', function () {
+					$spotlight
+						.find( '.doorswiki-spotlight__bar--active .doorswiki-spotlight__bar-fill' )
+						.css( 'animation-play-state', 'running' );
+					startAutoplay();
+				} );
+			}
+	
+			/*
+			 * Keyboard Navigation
+			 */
+			$spotlight.on( 'keydown', function ( e ) {
+				if ( e.key === 'ArrowLeft' ) {
+					e.preventDefault();
+					stopAutoplay();
+					prevSlide();
+				} else if ( e.key === 'ArrowRight' ) {
+					e.preventDefault();
+					stopAutoplay();
+					nextSlide();
+				}
+			} );
+	
+			/*
+			 * Drag / Touch support
+			 */
+			var isDragging = false;
+			var startX = 0;
+	
+			$track.on( 'mousedown touchstart', dragStart );
+			$track.on( 'mouseup touchend', dragEnd );
+			$track.on( 'mousemove touchmove', dragAction );
+			$track.on( 'mouseleave', dragEnd );
+	
+			function getPositionX( event ) {
+				if ( event.type.includes( 'mouse' ) ) {
+					return event.pageX;
+				}
+	
+				if (
+					event.originalEvent &&
+					event.originalEvent.touches &&
+					event.originalEvent.touches[0]
+				) {
+					return event.originalEvent.touches[0].clientX;
+				}
+	
+				return 0;
+			}
+	
+			function dragStart( event ) {
+				isDragging = true;
+				startX = getPositionX( event );
+	
+				stopAutoplay();
+	
+				$spotlight.addClass( 'is-dragging' );
+				$track.css( 'transition', 'none' );
+	
+				$spotlight
+					.find( '.doorswiki-spotlight__bar--active .doorswiki-spotlight__bar-fill' )
+					.css( 'animation-play-state', 'paused' );
+			}
+	
+			function dragAction( event ) {
+				if ( !isDragging ) return;
+	
+				var currentX = getPositionX( event );
+				var diff = currentX - startX;
+	
+				var trackWidth = $spotlight.width();
+	
+				if ( trackWidth === 0 ) return;
+	
+				var translateOffset = ( diff / trackWidth ) * 100;
+				var currentPercentage = -( currentIndex * 100 ) + translateOffset;
+	
+				$track.css(
+					'transform',
+					'translateX(' + currentPercentage + '%)'
+				);
+			}
+	
+			function dragEnd( event ) {
+				if ( !isDragging ) return;
+	
+				isDragging = false;
+	
+				$spotlight.removeClass( 'is-dragging' );
+	
+				$track.css(
+					'transition',
+					'transform 0.65s cubic-bezier(0.25, 1, 0.5, 1)'
+				);
+	
+				var endX = startX;
+	
+				if ( event.type.includes( 'mouse' ) ) {
+					endX = event.pageX;
+				} else if (
+					event.originalEvent &&
+					event.originalEvent.changedTouches &&
+					event.originalEvent.changedTouches[0]
+				) {
+					endX = event.originalEvent.changedTouches[0].clientX;
+				}
+	
+				var diff = endX - startX;
+				var threshold = 50;
+	
+				if ( Math.abs( diff ) > threshold ) {
+					if ( diff > 0 ) {
+						prevSlide();
+					} else {
+						nextSlide();
+					}
+				} else {
+					updateCarousel();
+					startAutoplay();
+				}
+			}
+	
+			// Initial display & start autoplay
+			updateCarousel();
+			startAutoplay();
+		} );
+	}
+	
+	/*
+	 * Ensure initSpotlight only runs once per lifecycle.
+	 */
+	$( function () {
+		initSpotlight();
+	} );
+	
+	mw.hook( 'wikipage.content' ).add( function () {
+		initSpotlight();
+	} );
+	
+	
+	
+	
+	
+	
+	
+	// video autoplay 
+	$(function () {
+	    $('.doorswiki-floors-floor').each(function () {
+	        const $floor = $(this);
+	        const video = $floor.find('.doorswiki-floors-floor--video video')[0];
+	
+	        if (!video) return;
+	
+	        // wrap video in <a>
+	        const imageLink = $floor.find('.doorswiki-floors-floor--image a').first();
+	
+	        if (imageLink.length && !$(video).parent('a').length) {
+	            const $link = $('<a>', {
+	                href: imageLink.attr('href'),
+	                title: imageLink.attr('title') || ''
+	            });
+	
+	            $(video).wrap($link);
+	        }
+	
+	        // disable autoplay until hovered if somebody added it in main page
+	        video.autoplay = false;
+	        video.removeAttribute('autoplay');
+	        video.preload = 'none';
+	
+	        if (video.hasAttribute('src')) {
+	            video.dataset.src = video.getAttribute('src');
+	            video.removeAttribute('src');
+	        }
+	
+	        let loaded = false;
+	
+	        function loadVideo() {
+	            if (loaded) return;
+	
+	            const src = video.dataset.src;
+	            if (!src) return;
+	
+	            video.src = src;
+	            video.preload = 'auto';
+	            video.load();
+	            loaded = true;
+	        }
+	
+	        // preload???
+	        const observer = new IntersectionObserver(function (entries) {
+	            entries.forEach(function (entry) {
+	                if (entry.isIntersecting) {
+	                    loadVideo();
+	                    observer.disconnect();
+	                }
+	            });
+	        }, {
+	            rootMargin: '300px'
+	        });
+	
+	        observer.observe($floor[0]);
+	
+	        // play or resume when hvoered
+	        $floor.on('mouseenter', function () {
+	            loadVideo();
+	            video.play().catch(function () {});
+	        });
+	
+	        $floor.on('mouseleave', function () {
+	            video.pause();
+	        });
+	    });
+	    
+	    function setupSpotlightVideos() {
+		    $('.doorswiki-spotlight__slide video').each(function () {
+		        const video = this;
+		
+		        video.removeAttribute('controls');
+		        video.loop = true;
+		        video.autoplay = true;
+		        video.muted = true;
+		        video.defaultMuted = true;
+		        video.playsInline = true;
+		        video.preload = 'auto';
+		
+		        video.setAttribute('loop', '');
+		        video.setAttribute('autoplay', '');
+		        video.setAttribute('muted', '');
+		        video.setAttribute('playsinline', '');
+		        video.setAttribute('preload', 'auto');
+		
+		        // Reveal once the video has enough data to begin playback.
+		        const revealVideo = function () {
+		            video.classList.add('is-loaded');
+		        };
+		
+		        video.addEventListener('canplay', revealVideo, { once: true });
+		
+		        // Handle videos that have already loaded.
+		        if (video.readyState >= 3) {
+		            revealVideo();
+		        }
+		
+		        video.play().catch(function (error) {
+		            console.warn('Spotlight video autoplay failed:', error);
+		        });
+		    });
+		}
+		
+		setupSpotlightVideos();
+	});
+</script>

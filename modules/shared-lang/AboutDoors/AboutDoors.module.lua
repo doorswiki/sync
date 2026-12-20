@@ -193,7 +193,10 @@ function p.main(frame)
 
 	return frame:extensionTag{
 		name = 'templatestyles', args = { src = 'Module:AboutDoors/styles.css' }
-	} .. table.concat(html)
+	} .. frame:callParserFunction('#html', {
+        'AboutDoors',
+        once = 'last'
+    }) .. table.concat(html)
 end
 
 return p
