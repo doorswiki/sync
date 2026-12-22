@@ -4,6 +4,21 @@ return {
 	{
 		year  = 2026,
 		month = 12,
+		day   = 21,
+		skins = {
+			{ item = 'Lockpick', skin = 'Chicken Wing' },
+			{ item = 'Journal', skin = 'Basic Orange' },
+			{ item = 'Shears', skin = 'Basic Jade' },
+			{ item = 'Lighter', skin = 'Basic Purple' },
+			{ item = 'Flashlight', skin = 'Drakobloxxer' },
+			{ item = 'Boxing Gloves', skin = 'Basic Yellow' },
+			{ item = 'Flashlight', skin = 'Translucent' },
+			{ item = 'Bulklight', skin = 'Basic Blue' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
 		day   = 20,
 		skins = {
 			{ item = 'Straplight', skin = 'Makeshift' },
@@ -314,6 +329,66 @@ return {
 			{ item = 'Bulklight', skin = 'Basic Green' },
 			{ item = 'Bulklight', skin = 'Basic Orange' },
 			{ item = 'Bulklight', skin = 'Basic Purple' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 11,
+		day   = 29,
+		skins = {
+			{ item = 'Skeleton Key', skin = 'Bob' },
+			{ item = 'Vitamins', skin = 'Basic Yellow' },
+			{ item = 'Boxing Gloves', skin = 'Basic Orange' },
+			{ item = 'Vitamins', skin = 'Basic Purple' },
+			{ item = 'Gold Blaster', skin = 'Flame' },
+			{ item = 'Lighter', skin = 'Basic Jade' },
+			{ item = 'Straplight', skin = 'Camo' },
+			{ item = 'Boxing Gloves', skin = 'Basic Black' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 11,
+		day   = 28,
+		skins = {
+			{ item = 'Glowstick', skin = 'Gloombat' },
+			{ item = 'Lighter', skin = 'Camo' },
+			{ item = 'Straplight', skin = 'Basic Pink' },
+			{ item = 'Journal', skin = 'Basic Yellow' },
+			{ item = 'Gold Blaster', skin = 'Clipped' },
+			{ item = 'Bulklight', skin = 'Basic Magenta' },
+			{ item = 'Vitamins', skin = 'Basic Red' },
+			{ item = 'Lockpick', skin = 'Basic Blue' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 11,
+		day   = 27,
+		skins = {
+			{ item = 'Lockpick', skin = 'Chicken Wing' },
+			{ item = 'Shakelight', skin = 'Basic Magenta' },
+			{ item = 'Lighter', skin = 'Basic Magenta' },
+			{ item = 'Lockpick', skin = 'Basic Green' },
+			{ item = 'Lighter', skin = 'Retro Screech' },
+			{ item = 'Shakelight', skin = 'Basic Black' },
+			{ item = 'Lockpick', skin = 'Basic Cyan' },
+			{ item = 'Bulklight', skin = 'Color Camo' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 11,
+		day   = 26,
+		skins = {
+			{ item = 'Boxing Gloves', skin = 'Knuckleduster' },
+			{ item = 'Shears', skin = 'Basic Purple' },
+			{ item = 'Boxing Gloves', skin = 'Basic Pink' },
+			{ item = 'Shears', skin = 'Basic Orange' },
+			{ item = 'Flashlight', skin = 'Lucky' },
+			{ item = 'Crucifix', skin = 'L' },
+			{ item = 'Flashlight', skin = 'Basic Jade' },
+			{ item = 'Bulklight', skin = 'Basic Green' },
 		}
 	}
 }

@@ -915,14 +915,14 @@ local entities = {
 	['Portrait'] = {
 		floors = {
 			{'The Hotel',
-			 tooltip = 'Only if beckoned' },
+			 tooltip = 'Only if beckoned or if transported from The Archives' },
 			'The Archives',
 			{'The Outdoors',
-			 tooltip = 'Only if beckoned' },
+			 tooltip = 'Only if beckoned or if transported from The Archives' },
 			{'The Mines',
-			 tooltip = 'Only if beckoned' },
+			 tooltip = 'Only if beckoned or if transported from The Archives' },
 			{'The Stairwell',
-				 tooltip = 'Only if beckoned' }
+				 tooltip = 'Only if beckoned or if transported from The Archives' }
 		},
 		locations = {
 			'The Courtyard',
