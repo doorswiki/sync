@@ -3785,7 +3785,7 @@ return {
     icon = 'VerticoZ icon.png'
 },
 ['jasper_creations'] = {
-    icon = 'Jasper.creations Discord.png'
+    icon = 'Jasper\'s new pfp.png'
 },
 ['ItsThump'] = {
     icon = 'ItsThumpProfile.png'
