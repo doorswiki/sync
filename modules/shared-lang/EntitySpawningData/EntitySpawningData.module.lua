@@ -472,7 +472,7 @@ local entities = {
 	['Frozen Ambush'] = {
 		visions = {
 			{'Cringle\'s Workshop',
-				 tooltip = 'As reskin of [[Ambush]]' }
+				 tooltip = 'As rework of [[Ambush]]' }
 		},
 	},
 	['Giggle'] = {
