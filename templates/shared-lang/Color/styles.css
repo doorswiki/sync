@@ -1,10 +1,14 @@
 /*
-FOR DOCUMENTATION SEE [[Template:Color/styles.css/doc]]
+FOR MORE DOCUMENTATION SEE [[Template:Color/styles.css/doc]]
 Objects at [[Module:ObjectData]]
-color - text color
---gradient - text gradient
---stroke - text outline color 
---gradient2 - text outline gradient 
+
+"color: #fff"           - text color
+"--gradient: #fff"      - text gradient 
+"--stroke: #fff"        - stroke color
+"--gradient2: #fff"     - stroke gradient
+"--stroke-width: 0.5em" - stroke width (always use em/rem, don't use px)
+Default stroke is always present, found at [[MediaWiki:Common.css]] Template:Color section
+
 */
 
 /* General */
@@ -175,7 +179,8 @@ color - text color
 	--gradient: linear-gradient(175deg,rgba(255, 237, 181, 1) 0%, rgba(250, 50, 50, 1) 65%, rgba(252, 50, 50, 1) 100%);
 }
 .color-template_jasper_creations {
-	color: rgba(180,180,255,1)
+	color: rgba(180,180,255,1);
+	--stroke: rgba(50,35,85,1);
 }
 .color-template_verticoz {
 	color: #fff;
