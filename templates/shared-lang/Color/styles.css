@@ -175,7 +175,7 @@ color - text color
 	--gradient: linear-gradient(175deg,rgba(255, 237, 181, 1) 0%, rgba(250, 50, 50, 1) 65%, rgba(252, 50, 50, 1) 100%);
 }
 .color-template_jasper_creations {
-	color: #fff
+	color: rgba(180,180,255,1)
 }
 .color-template_verticoz {
 	color: #fff;
