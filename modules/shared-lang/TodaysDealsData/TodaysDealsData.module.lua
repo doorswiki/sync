@@ -1276,4 +1276,34 @@ return {
 			{ item = 'Bulklight', skin = 'Camo' },
 		}
 	},
+	{
+		year  = 2026,
+		month = 9,
+		day   = 29,
+		skins = {
+			{ item = 'Glowstick', skin = 'Gloombat' },
+			{ item = 'Journal', skin = 'Basic Purple' },
+			{ item = 'Journal', skin = 'Basic Yellow' },
+			{ item = 'Lighter', skin = 'Basic Black' },
+			{ item = 'Lighter', skin = 'Vampire' },
+			{ item = 'Lockpick', skin = 'Basic Green' },
+			{ item = 'Crucifix', skin = 'L' },
+			{ item = 'Straplight', skin = 'Camo' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 9,
+		day   = 28,
+		skins = {
+			{ item = 'Vitamins', skin = 'Lucky' },
+			{ item = 'Flashlight', skin = 'Basic Magenta' },
+			{ item = 'Boxing Gloves', skin = 'Basic Green' },
+			{ item = 'Vitamins', skin = 'Basic Black' },
+			{ item = 'Crucifix', skin = 'Chicky Nuggy' },
+			{ item = 'Straplight', skin = 'Basic Green' },
+			{ item = 'Boxing Gloves', skin = 'Basic Black' },
+			{ item = 'Shears', skin = 'Basic Jade' },
+		}
+	},
 }
