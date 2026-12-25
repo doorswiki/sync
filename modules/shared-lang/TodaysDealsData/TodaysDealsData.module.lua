@@ -4,6 +4,21 @@ return {
 	{
 		year  = 2026,
 		month = 12,
+		day   = 254,
+		skins = {
+			{ item = 'Vitamins', skin = 'Lucky' },
+			{ item = 'Lighter', skin = 'Basic Blue' },
+			{ item = 'Straplight', skin = 'Basic Purple' },
+			{ item = 'Shears', skin = 'Color Camo' },
+			{ item = 'Crucifix', skin = 'Activated' },
+			{ item = 'Lockpick', skin = 'Basic Green' },
+			{ item = 'Straplight', skin = 'Basic Red' },
+			{ item = 'Boxing Gloves', skin = 'Basic Yellow' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 12,
 		day   = 24,
 		skins = {
 			{ item = 'Shears', skin = 'Safety Scissors' },
