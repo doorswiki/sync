@@ -1351,10 +1351,13 @@ local entities = {
 			'The Mines'
 		},
 		visions = {
+			'Hotel-',
 			'Super Hard Mode',
-			'Cringle\'s Workshop',
+			{'Cringle\'s Workshop',
+			 tooltip = 'Reskinned as [[Snow Seek]]' },
 			'Chaos Mode',
-			'Rush Mode'
+			{'Rush Mode',
+			 tooltip = 'Reskinned as [[Rush Seek]]' }
 		},
 	},
 	['Seek Hands'] = {
@@ -1367,7 +1370,10 @@ local entities = {
 			'The Dam'
 		},
 		visions = {
-			'Super Hard Mode'
+			'Super Hard Mode',
+			'Hotel-',
+			'Rush Mode',
+			'Chaos Mode'
 		},
 	},
 	['Seek Sludge'] = {
@@ -1735,6 +1741,137 @@ local entities = {
 		visions = {
 			{'Trick or Treat',
 				 tooltip = 'As reskin of [[Grampy]]' }
+		},
+	},
+	-- Hazards
+	['Fallen Chandeliers'] = {
+		floors = {
+			'The Hotel'
+		},
+		visions = {
+			'Hotel-',
+			'Rush Mode',
+			'Super Hard Mode',
+			'Chaos Mode'
+		},
+	},
+	['Firedamp'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['Water'] = {
+		floors = {
+			'The Mines',
+			'The Outdoors',
+			{'The Stairwell',
+				 tooltip = 'Decorative in a room' }
+		},
+		visions = {
+			'Trick or Treat'
+		},
+	},
+	['Cave-ins'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['Stalagmite Pits'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['Gloombat Eggs'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['Minecart'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['Duck Boards'] = {
+		floors = {
+			'The Mines'
+		},
+	},
+	['The Vacuum'] = {
+		floors = {
+			'The Backdoor',
+			'The Hotel',
+			'The Mines',
+			'The Archives',
+			'The Outdoors',
+			'The Stairwell'
+		},
+		visions = {
+			'BATTLE Mode',
+			'Rush Mode',
+			'Trick or Treat',
+			'Chaos Mode',
+			'Daily Runs'
+		},
+	},
+	['Currents'] = {
+		floors = {
+			'The Archives',
+		},
+	},
+	['Fire Sprinklers'] = {
+		floors = {
+			'The Stairwell'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Crushers'] = {
+		floors = {
+			'The Stairwell'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Office Chair'] = {
+		floors = {
+			'The Archives',
+			'The Stairwell'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Shopping Cart'] = {
+		floors = {
+			'The Stairwell'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Television Set'] = {
+		floors = {
+			'The Stairwell'
+		},
+		visions = {
+			'The Candy Vault'
+		},
+	},
+	['Evil Key'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Banana Peel'] = {
+		visions = {
+			'Super Hard Mode'
+		},
+	},
+	['Lava'] = {
+		visions = {
+			'Retro Mode'
 		},
 	},
 }
