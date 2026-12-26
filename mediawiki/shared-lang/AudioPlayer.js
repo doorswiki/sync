@@ -12,7 +12,7 @@ mw.hook('wikipage.content').add(() => {
 		settings:   'https://static.wikitide.net/doorswiki/8/80/Settings_icon.svg',
 		save:       'https://static.wikitide.net/doorswiki/c/c3/Saves_icon.svg',
 		file:       'https://static.wikitide.net/doorswiki/d/d0/Magnifier_icon.svg',
-		upload:     'https://static.wikitide.net/doorswiki/1/10/DoorsWikiUI_Upload.svg',
+		upload:     'https://static.wikitide.net/doorswiki/c/c7/Upload_icon.svg',
 		speed:      'https://static.wikitide.net/doorswiki/a/a1/Hourglass_icon.svg',
 		loop:       'https://static.wikitide.net/doorswiki/9/9a/Loop_icon.svg',
 		volumePlay: 'https://static.wikitide.net/doorswiki/0/0b/Volume_play_icon.svg',

@@ -219,6 +219,28 @@ html:not(.doorswiki-mood-clientpref-0).skin-theme-clientpref-black {
     --black-bg: url("https://static.wikitide.net/doorswiki/9/95/Stairwell_theme_black_mode_background.webp"); /* [[File:Stairwell_theme_black_mode_background.webp]] */
 }
 
+/* Floor 3 theme */
+:root.doorswiki-mood-clientpref-6 {
+    &[class*="skin-theme-clientpref-"] {
+        --color-primary-oklch__h: 20!important;
+    }
+
+	&.skin-theme-clientpref-day {
+        --color-link-original: #2a327a!important;
+    }
+
+    &.skin-theme-clientpref-night,
+    &.skin-theme-clientpref-black {
+        --color-link-original: #939efa!important;
+    }
+
+    --color-link: var(--color-link-original)!important;
+    
+    --light-bg: url("https://static.wikitide.net/doorswiki/3/3d/Floor3_SneakPeak2_Frame7.png"); /* [[File:Stairwell_theme_light_mode_background.webp]] */
+    --dark-bg: url("https://static.wikitide.net/doorswiki/a/a1/Floor3_SneakPeak2_Frame6.png");   /* [[File:Stairwell_theme_dark_mode_background.webp]]  */
+    --black-bg: url("https://static.wikitide.net/doorswiki/d/dc/Blood_room_Castle_exterior.png"); /* [[File:Stairwell_theme_black_mode_background.webp]] */
+}
+
 /* Seasonal theme */
 :root.doorswiki-mood-clientpref-64 {
 	&[class*="skin-theme-clientpref-"] {

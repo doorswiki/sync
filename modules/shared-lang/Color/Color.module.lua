@@ -118,7 +118,7 @@ function p.render(class, opts)
 	                      or stf('[%s %s]', linkTarget, span)
 	end
 
-	return span .. templateStylesOnce{'Color/styles.css'}
+	return span .. templateStylesOnce{'Color/styles.css'} 
 end
 
 -- Entry point
@@ -133,7 +133,8 @@ function p.main(frame)
         link = args[3] or args.link,
     }
 
-    return p.render(class, opts)
+	local lockedcss = frame and frame:callParserFunction('#html', { 'Color template', once = 'last' }) or ''
+    return p.render(class, opts) .. lockedcss
 end
 
 

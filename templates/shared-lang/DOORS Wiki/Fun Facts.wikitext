@@ -18,7 +18,7 @@ This also applies to [[Figure]] and [[Jeff The Killer]] if spawned through the [
 [[Teller]] makes its aggro sound [[:File:Teller increase end.mp3|here]] one room early if it can't reach the door to the last room before you open it. When reaching the actual final door Teller then emits the [[:File:Teller increase.mp3|normal beeping sound]] instead.
 | 4=
 [[File:HonchoRender.png.png|frameless|center|180px|class=notpageimage|link=]] 
-If the player takes too long in [[The Mail Room]] and [[Honcho]] breaks down the door. There is no way to avoid him, as not only will he know the player's location, but even going in places [[Honcho]] cannot physically reach, similarly to [[Haste]], if it takes too long to reach the player, it will automatically trigger the jumpscare.
+If the player takes too long in [[The Mail Room]] and [[Honcho]] breaks down the door. There is no way to avoid it, as not only will it knowing the player's location, but even going in places [[Honcho]] cannot physically reach, similarly to [[Haste]], if it takes too long to reach the player, it will automatically trigger the jumpscare.
 | 5=
 [[File:Thestareman2_candyvault.png|center|220px|class=notpageimage|link=]] 
 Unlike inside [[The Stairwell]], you cannot insert a [[Disc]] into [[Sadako Noise|Noise’s]] [[Television Set|television]] to summon [[Sadako Hijack]] within [[The Candy Vault]]. Instead, [[Sadako Noise]] needs to be active, and [[Ransom]] must attack for Sadako Hijack to spawn.

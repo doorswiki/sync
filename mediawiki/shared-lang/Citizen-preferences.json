@@ -47,6 +47,10 @@
 				{
 					"value": 5,
 					"label": "Stairwell"
+				},
+				{
+					"value": 6,
+					"label": "Floor 3"
 				}
 			],
 			"default": "0",
