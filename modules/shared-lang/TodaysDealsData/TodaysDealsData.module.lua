@@ -4,7 +4,7 @@ return {
 	{
 		year  = 2026,
 		month = 12,
-		day   = 254,
+		day   = 25,
 		skins = {
 			{ item = 'Vitamins', skin = 'Lucky' },
 			{ item = 'Lighter', skin = 'Basic Blue' },
