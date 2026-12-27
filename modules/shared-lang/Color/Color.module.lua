@@ -118,7 +118,9 @@ function p.render(class, opts)
 	                      or stf('[%s %s]', linkTarget, span)
 	end
 
-	return span .. templateStylesOnce{'Color/styles.css'} 
+	local frame = mw.getCurrentFrame()
+	local lockedcss = frame and frame:callParserFunction('#html', { 'Color template', once = 'true' }) or ''
+	return span .. templateStylesOnce{'Color/styles.css'} .. lockedcss
 end
 
 -- Entry point
@@ -132,9 +134,8 @@ function p.main(frame)
         text = args[2],
         link = args[3] or args.link,
     }
-
-	local lockedcss = frame and frame:callParserFunction('#html', { 'Color template', once = 'last' }) or ''
-    return p.render(class, opts) .. lockedcss
+	
+    return p.render(class, opts)
 end
 
 
