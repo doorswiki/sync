@@ -2669,9 +2669,9 @@ Events = {
 {
 	title = 'Silent Night',
 	text = 'What a fright!',
-	directions = 'Complete the Vision of [[Cringle\'s Workshop Event|Cringle\'s Workshop]] during the 2025 holidays.',
+	directions = 'Complete the Vision of [[Cringle\'s Workshop]] during the 2025 holidays.',
 	tutorial = nil,
-	references = 'Achievement\'s name might be a reference to the \'\'achievement\'\' of the same name from [https://tagging.wiki/wiki/Untitled_Tag_Game untitled tag game].',
+	references = 'Achievement\'s name is a reference to a Christmas song of the same name.',
 	rewards = {
 		Knob = 250,
 		Revive = 1,

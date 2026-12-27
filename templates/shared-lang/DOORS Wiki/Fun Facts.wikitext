@@ -1429,7 +1429,7 @@ Encountering [[Honcho]] while having a [[Starlight Bottle]] in your inventory wi
 [[File:Gold5.png|frameless|center|200px|class=notpageimage|link=]] 
 The most expensive [[item]] according to the [[player]] is the [[Starlight Bottle]], as when they drink it, they state that “it tasted expensive” due to it costing 100 [[Gold]].<br/>
 
-In actuality though, the most expensive item is the [[NVCS-3000]] from [[Jeff Shop|Jeff's Shop]] in the [[SHM!!!]] vision costing 1,000 Gold, but excluding visions, the most expensive items are the [[Crucifix]] and  [[Multitool]] both costing 500 Gold.
+In actuality though, the most expensive item is the [[NVCS-3000]] from [[Jeff Shop|Jeff's Shop]] in the [[SHM!!!]] vision costing 1,000 Gold, but excluding visions, the most expensive item is the [[Starlight Jug]] costing 750 Gold.
 | 410=
 [[File:Haste sprite.png|frameless|center|245px|class=notpageimage|link=]] 
 No matter how far away from [[Haste]] you are, it will always kill you automatically after about 15 seconds after it spawned.
