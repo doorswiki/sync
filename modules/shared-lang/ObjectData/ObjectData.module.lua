@@ -1701,9 +1701,9 @@ return {
 	plural = 'Glitched Bandages',
 	color = false
 },
-['Potion'] = {
-	icon = 'Potion icon.png',
-	link = 'Removed_and_Scrapped_Content#tabber-Potion',
+['Among Us Potion'] = {
+	icon = 'Potionrendergobrrrr.png',
+	link = 'Removed_and_Scrapped_Content#tabber-Among_Us_Potion',
 	plural = 'Potions',
 	color = false
 },
@@ -1721,8 +1721,8 @@ return {
 },
 ['Honcho Mug'] = {
 	icon = 'Honcho Mug placeholder icon.png',
-	link = 'Removed_and_Scrapped_Content#tabber-Honcho Mug',
-	plural = 'Rush Bottles',
+	link = 'Honcho Mug',
+	plural = 'Honcho Mugs',
 	color = false
 },
 ['Mini-Shield Potion'] = {

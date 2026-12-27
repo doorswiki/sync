@@ -1764,11 +1764,16 @@ local entities = {
 		floors = {
 			'The Mines',
 			'The Outdoors',
+			{'The Archives',
+				 tooltip = 'In [[Z-50]]' },
 			{'The Stairwell',
 				 tooltip = 'Decorative in a room' }
 		},
 		visions = {
-			'Trick or Treat'
+			'BATTLE Mode',
+			'Daily Runs',
+			'Trick or Treat',
+			'The Candy Vault'
 		},
 	},
 	['Cave-ins'] = {
