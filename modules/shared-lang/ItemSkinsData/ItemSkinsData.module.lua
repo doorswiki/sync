@@ -3256,7 +3256,7 @@ local data = {
 		knobs = 1499,
 		bundle = 'Sought',
 		obtainable = true,
-		text = 'You can\'t hide',
+		text = 'You can\'t hide.',
 		description = 'Beams out 3 Seek eyes in red.',
 		color = '#943436',
 		designer = nil,
@@ -4480,27 +4480,27 @@ local data = {
 				{
 					name = 'Gunslinger',
 					color = '#fff790',
-					description = 'Crucifixion color is yellow.',
+					description = nil,
 				},
 				{
 					name = 'Ribbons',
 					color = '#ff95d8',
-					description = 'Crucifixion color is pink.',
+					description = nil,
 				},
 				{
 					name = 'Timeless',
 					color = '#fff5e8',
-					description = 'Crucifixion color is red.',
+					description = nil,
 				},
 				{
 					name = 'Warrior',
 					color = '#7e92ef',
-					description = 'Crucifixion color is blue.',
+					description = nil,
 				},
 				{
 					name = 'Witch',
 					color = '#8c6a90',
-					description = 'Crucifixion color is purple.',
+					description = nil,
 				},
 			}
 		},
@@ -5321,7 +5321,7 @@ local data = {
 		obtainable = true,
 		text = 'I banish thee!',
 		description = 'Some Chromas change the color of the crucifixion!',
-		color = '#fff',
+		color = '#3E4656',
 		designer = nil,
 		added = nil,
 		chroma = {
@@ -5800,27 +5800,27 @@ local data = {
 				{
 					name = 'Gunslinger',
 					color = '#fff790',
-					description = 'Crucifixion color is yellow.',
+					description = nil,
 				},
 				{
 					name = 'Ribbons',
 					color = '#ff95d8',
-					description = 'Crucifixion color is pink.',
+					description = nil,
 				},
 				{
 					name = 'Timeless',
 					color = '#fff5e8',
-					description = 'Crucifixion color is red.',
+					description = nil,
 				},
 				{
 					name = 'Warrior',
 					color = '#7e92ef',
-					description = 'Crucifixion color is blue.',
+					description = nil,
 				},
 				{
 					name = 'Witch',
 					color = '#8c6a90',
-					description = 'Crucifixion color is purple.',
+					description = nil,
 				},
 			}
 		},
@@ -7178,27 +7178,27 @@ local data = {
 			variants = {
 				{
 					name = 'Burnt',
-					color = '#fff',
+					color = '#53493F',
 					description = nil
 				},
 				{
 					name = 'Citrus',
-					color = '#fff',
+					color = '#DBF384',
 					description = nil
 				},
 				{
 					name = 'Cyan',
-					color = '#fff',
+					color = '#BDF1E5',
 					description = nil
 				},
 				{
 					name = 'Red Velvet',
-					color = '#fff',
+					color = '#CB626C',
 					description = nil
 				},
 				{
 					name = 'Strawberry',
-					color = '#fff',
+					color = '#FFDEED',
 					description = nil
 				},
 			}
@@ -7225,12 +7225,12 @@ local data = {
 			variants = {
 				{
 					name = 'Bloody Knuckles',
-					color = '#fff',
+					color = '#8F534B',
 					description = nil
 				},
 				{
 					name = 'Midas',
-					color = '#fff',
+					color = '#F9D76F',
 					description = nil
 				},
 			}
@@ -7604,7 +7604,7 @@ local data = {
 		obtainable = true,
 		text = 'Pling!',
 		description = 'Has fully unique animations. Yes, it does the sound.',
-		color = '#fff',
+		color = '#6F5723',
 		designer = 'jasper_creations',
 		added = nil,
 		chroma = {
@@ -8821,27 +8821,27 @@ local data = {
 				{
 					name = 'Gunslinger',
 					color = '#fff790',
-					description = 'Crucifixion color is yellow.',
+					description = nil,
 				},
 				{
 					name = 'Ribbons',
 					color = '#ff95d8',
-					description = 'Crucifixion color is pink.',
+					description = nil,
 				},
 				{
 					name = 'Timeless',
 					color = '#fff5e8',
-					description = 'Crucifixion color is red.',
+					description = nil,
 				},
 				{
 					name = 'Warrior',
 					color = '#7e92ef',
-					description = 'Crucifixion color is blue.',
+					description = nil,
 				},
 				{
 					name = 'Witch',
 					color = '#8c6a90',
-					description = 'Crucifixion color is purple.',
+					description = nil,
 				},
 			}
 		},
