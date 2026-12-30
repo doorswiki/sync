@@ -8405,7 +8405,7 @@ local data = {
 	},
 	{
 	    name = 'Lil Treat',
-		other = 'Unlock all items in the Halloween Pass (Buster Pass not required)',
+		other = 'Unlock all items in the [[Halloween \'26 pass]] (Buster Pass not required)',
 		bundle = nil,
 		obtainable = false,
 		text = 'You\'ve stolen candy and earned my trust. I\'ll help you on your journey, to escape I must!',
