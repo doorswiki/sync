@@ -1966,4 +1966,109 @@ return {
 			{ item = 'Flashlight', skin = 'Basic Orange' },
 		}
 	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 21,
+		skins = {
+			{ item = 'Gween Soda', skin = 'Voxel' },
+			{ item = 'Straplight', skin = 'Basic Green' },
+			{ item = 'Lockpick', skin = 'Sticks' },
+			{ item = 'Bulklight', skin = 'Basic Purple' },
+			{ item = 'Bulklight', skin = 'Makeshift' },
+			{ item = 'Lighter', skin = 'Basic Green' },
+			{ item = 'Flashlight', skin = 'Camo' },
+			{ item = 'Lockpick', skin = 'Basic Blue' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 20,
+		skins = {
+			{ item = 'Boxing Gloves', skin = 'Knuckleduster' },
+			{ item = 'Shakelight', skin = 'Basic Blue' },
+			{ item = 'Flashlight', skin = 'Basic Black' },
+			{ item = 'Boxing Gloves', skin = 'Color Camo' },
+			{ item = 'Flashlight', skin = 'Lucky' },
+			{ item = 'Shears', skin = 'Camo' },
+			{ item = 'Shears', skin = 'Basic Jade' },
+			{ item = 'Bandage Pack', skin = 'Crayons' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 19,
+		skins = {
+			{ item = 'Glowstick', skin = 'Fishstick' },
+			{ item = 'Straplight', skin = 'Basic Blue' },
+			{ item = 'Flashlight', skin = 'Basic Magenta' },
+			{ item = 'Shears', skin = 'Translucent' },
+			{ item = 'Boxing Gloves', skin = 'Gauntlets' },
+			{ item = 'Vitamins', skin = 'Basic Purple' },
+			{ item = 'Crucifix', skin = 'Sticks' },
+			{ item = 'Straplight', skin = 'Basic Cyan' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 18,
+		skins = {
+			{ item = 'Flashlight', skin = 'Voxel' },
+			{ item = 'Shakelight', skin = 'Basic Purple' },
+			{ item = 'Bulklight', skin = 'Basic Orange' },
+			{ item = 'Straplight', skin = 'Camo' },
+			{ item = 'Vitamins', skin = 'Makeshift' },
+			{ item = 'Lighter', skin = 'Color Camo' },
+			{ item = 'Shears', skin = 'Basic Green' },
+			{ item = 'Boxing Gloves', skin = 'Basic Orange' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 17,
+		skins = {
+			{ item = 'Crucifix', skin = 'Doodle' },
+			{ item = 'Shears', skin = 'Basic Blue' },
+			{ item = 'Straplight', skin = 'Translucent' },
+			{ item = 'Flashlight', skin = 'Camo' },
+			{ item = 'Bandage Pack', skin = 'Blood Bag' },
+			{ item = 'Shears', skin = 'Basic Cyan' },
+			{ item = 'Lockpick', skin = 'Basic Pink' },
+			{ item = 'Boxing Gloves', skin = 'Basic Orange' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 16,
+		skins = {
+			{ item = 'Crucifix', skin = 'Retro' },
+			{ item = 'Bandage Pack', skin = 'Crayons' },
+			{ item = 'Bulklight', skin = 'Log' },
+			{ item = 'Lockpick', skin = 'Basic Orange' },
+			{ item = 'Crucifix', skin = 'PowerUp' },
+			{ item = 'Shakelight', skin = 'Basic Orange' },
+			{ item = 'Lighter', skin = 'Basic Purple' },
+			{ item = 'Vitamins', skin = 'Basic Blue' },
+		}
+	},
+	{
+		year  = 2026,
+		month = 8,
+		day   = 15,
+		skins = {
+			{ item = 'Gween Soda', skin = 'Retro' },
+			{ item = 'Straplight', skin = 'Basic Pink' },
+			{ item = 'Bulklight', skin = 'Basic White' },
+			{ item = 'Lockpick', skin = 'Translucent' },
+			{ item = 'Flashlight', skin = 'Retro' },
+			{ item = 'Lockpick', skin = 'Bobby Pins' },
+			{ item = 'Crucifix', skin = 'L' },
+			{ item = 'Lighter', skin = 'Basic Black' },
+		}
+	},
 }
