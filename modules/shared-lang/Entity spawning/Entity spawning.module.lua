@@ -116,7 +116,7 @@ local function item(name, state, iconFile, page, note)
     end
     local marker = ''
     if note and note ~= '' then
-        tooltip = tooltip .. '<br><br>' .. note
+        tooltip = tooltip .. '<br>' .. note
         marker = ' <sup>[?]</sup>'
     end
     return '<div class="doorswiki-entity-floor-spawning-wrapper">'

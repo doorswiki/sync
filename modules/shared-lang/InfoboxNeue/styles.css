@@ -10,6 +10,12 @@
 	box-sizing: content-box;
 }
 
+@media screen and (min-width: 640px) {
+    .infobox {
+        margin-left: var(--space-lg)!important;
+    }
+}
+
 @media screen and (max-width: 500px) {
     div.infobox {
         max-width: unset!important;
