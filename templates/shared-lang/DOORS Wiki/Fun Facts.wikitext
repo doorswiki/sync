@@ -646,7 +646,7 @@ For almost two full years after ''DOORS'' [[release|released]], [[Hide]] was dep
 Since it did not have a physical appearance at the time prior to [[The Mines Update]], the developers simply stated that the appearance of Hide is up to the [[player|player's]] animation.
 | 187=
 [[File:Gween Cringle render.png|frameless|center|245px|class=notpageimage|link=]] 
-According to one of Gween Cringle's dialogues in The Candy Vault Vision, El Goblino smells horrible. According to one of [[Gween Cringle|Gween Cringle's]] dialogues in [[The Candy Vault]] [[vision]], [[El Goblino]] smells horrible.
+According to one of [[Gween Cringle]]'s dialogues in [[The Candy Vault]] [[vision]], [[El Goblino]] smells horrible.
 | 188=
 [[File:Crucifix_tp.png|frameless|center|185px|class=notpageimage|link=]] 
 When dying in [[subfloors]] with the [[Crucifix]] in your inventory, [[Starlight]] will say “That wooden vessel is useless here, It’s uninhabited, …And don’t even ask, I have no interest in occupying that.”

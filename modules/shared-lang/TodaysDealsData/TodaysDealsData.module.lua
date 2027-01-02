@@ -2,6 +2,21 @@
 -- [[Item Skins]] [[Item Skins/Today's Deals History]]
 return {
 	{
+		year  = 2027,
+		month = 1,
+		day   = 1,
+		skins = {
+			{ item = 'Smoothie', skin = 'Big Gulp' },
+			{ item = 'Bandage Pack', skin = 'Crayons' },
+			{ item = 'Flashlight', skin = 'Basic White' },
+			{ item = 'Shakelight', skin = 'Basic Purple' },
+			{ item = 'Crucifix', skin = 'Activated' },
+			{ item = 'Boxing Gloves', skin = 'Basic Pink' },
+			{ item = 'Straplight', skin = 'Basic Pink' },
+			{ item = 'Bulklight', skin = 'Basic Purple' },
+		}
+	},
+	{
 		year  = 2026,
 		month = 12,
 		day   = 31,
